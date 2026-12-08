@@ -1,27 +1,9 @@
 import { useEffect, useMemo, useState } from 'react'
 import { learnsets, moves, speciesById, typesJa } from '../../data'
 import { calcDamage, type CalcResult, type Conditions } from '../../engine/calc'
+import { loadCalc, saveCalc, type CalcState as State } from './storage'
 import { top20, v3Team, type Preset } from '../../presets'
 import { PokemonEditor } from './PokemonEditor'
-
-const STORAGE_KEY = 'calc-state-v1'
-
-interface State {
-  attacker: Preset
-  defender: Preset
-  cond: Conditions
-}
-
-const initial: State = { attacker: v3Team[0], defender: top20[0], cond: {} }
-
-function load(): State {
-  try {
-    const raw = localStorage.getItem(STORAGE_KEY)
-    return raw ? { ...initial, ...JSON.parse(raw) } : initial
-  } catch {
-    return initial
-  }
-}
 
 const presetGroups = [
   { label: 'v3 構築', list: v3Team },
@@ -88,9 +70,9 @@ function ResultRow({ moveId, result, error }: { moveId: string; result?: CalcRes
 }
 
 export function CalcPage() {
-  const [state, setState] = useState<State>(load)
+  const [state, setState] = useState<State>(loadCalc)
   const { attacker, defender, cond } = state
-  useEffect(() => localStorage.setItem(STORAGE_KEY, JSON.stringify(state)), [state])
+  useEffect(() => saveCalc(state), [state])
 
   const update = (patch: Partial<State>) => setState((s) => ({ ...s, ...patch }))
   const setCond = (patch: Partial<Conditions>) => update({ cond: { ...cond, ...patch } })
@@ -114,9 +96,7 @@ export function CalcPage() {
   })
 
   return (
-    <main>
-      <h1>チャンピオンズ ダメ計</h1>
-
+    <>
       <div className="presets">
         <label>
           攻撃側 <PresetSelect onPick={(p) => update({ attacker: p })} />
@@ -217,6 +197,6 @@ export function CalcPage() {
         </div>
       </section>
       <p className="sub">計算: @smogon/calc(Champions)/データ: Showdown・PokeAPI。使用率上位の型は推測を含む。きあいのタスキ・ばけのかわ等の耐え判定は確定数に含まない。</p>
-    </main>
+    </>
   )
 }
