@@ -61,3 +61,13 @@ describe('ダメ計', () => {
     expect(r.max).toBeGreaterThan(0)
   })
 })
+
+describe('確定数表記', () => {
+  it('5発以上は幅で表示(アクアジェット → ガブ)', () => {
+    const r = calcDamage(v3.primarina, v3.garchomp, 'aquajet')
+    expect(r.ko).toMatch(/^(確定\d+発|乱数\d+発〜確定\d+発)$/)
+  })
+  it('乱数はパーセント付き(アリア → ガブ)', () => {
+    expect(calcDamage(v3.primarina, v3.garchomp, 'sparklingaria').ko).toBe('乱数2発(85.2%)')
+  })
+})

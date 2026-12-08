@@ -1,0 +1,222 @@
+import { useEffect, useMemo, useState } from 'react'
+import { learnsets, moves, speciesById, typesJa } from '../../data'
+import { calcDamage, type CalcResult, type Conditions } from '../../engine/calc'
+import { top20, v3Team, type Preset } from '../../presets'
+import { PokemonEditor } from './PokemonEditor'
+
+const STORAGE_KEY = 'calc-state-v1'
+
+interface State {
+  attacker: Preset
+  defender: Preset
+  cond: Conditions
+}
+
+const initial: State = { attacker: v3Team[0], defender: top20[0], cond: {} }
+
+function load(): State {
+  try {
+    const raw = localStorage.getItem(STORAGE_KEY)
+    return raw ? { ...initial, ...JSON.parse(raw) } : initial
+  } catch {
+    return initial
+  }
+}
+
+const presetGroups = [
+  { label: 'v3 構築', list: v3Team },
+  { label: '使用率上位(型は推測含む)', list: top20 },
+]
+
+function PresetSelect({ onPick }: { onPick: (p: Preset) => void }) {
+  return (
+    <select
+      value=""
+      onChange={(e) => {
+        const [g, i] = e.target.value.split(':').map(Number)
+        const p = presetGroups[g]?.list[i]
+        if (p) onPick(structuredClone(p))
+      }}
+    >
+      <option value="">プリセットから選ぶ</option>
+      {presetGroups.map((g, gi) => (
+        <optgroup key={g.label} label={g.label}>
+          {g.list.map((p, i) => (
+            <option key={p.label} value={`${gi}:${i}`}>
+              {p.label}
+            </option>
+          ))}
+        </optgroup>
+      ))}
+    </select>
+  )
+}
+
+function ResultRow({ moveId, result, error }: { moveId: string; result?: CalcResult; error?: string }) {
+  const m = moves[moveId]
+  if (!m) return null
+  const pct = Math.min(100, result?.maxPct ?? 0)
+  const minPct = Math.min(100, result?.minPct ?? 0)
+  return (
+    <li className="result">
+      <div className="result-head">
+        <strong>{m.nameJa}</strong>
+        <span className="sub">
+          {typesJa[m.type]} {m.category === 'Physical' ? '物理' : '特殊'} 威力{m.basePower}
+        </span>
+      </div>
+      {error && <p className="error">{error}</p>}
+      {result && (
+        <>
+          <div className="bar" aria-hidden>
+            <div className="bar-max" style={{ width: `${pct}%` }} />
+            <div className="bar-min" style={{ width: `${minPct}%` }} />
+          </div>
+          <p>
+            {result.immune ? (
+              '無効'
+            ) : (
+              <>
+                {result.minPct}%〜{result.maxPct}%({result.min}〜{result.max}/{result.defenderHp}) <b>{result.ko}</b>
+              </>
+            )}
+          </p>
+        </>
+      )}
+    </li>
+  )
+}
+
+export function CalcPage() {
+  const [state, setState] = useState<State>(load)
+  const { attacker, defender, cond } = state
+  useEffect(() => localStorage.setItem(STORAGE_KEY, JSON.stringify(state)), [state])
+
+  const update = (patch: Partial<State>) => setState((s) => ({ ...s, ...patch }))
+  const setCond = (patch: Partial<Conditions>) => update({ cond: { ...cond, ...patch } })
+
+  const damaging = useMemo(
+    () =>
+      (learnsets[attacker.speciesId] ?? [])
+        .filter((id) => moves[id] && moves[id].category !== 'Status')
+        .sort((a, b) => moves[a].nameJa.localeCompare(moves[b].nameJa, 'ja')),
+    [attacker.speciesId],
+  )
+  const slots = [0, 1, 2, 3].map((i) => attacker.moves[i] ?? '')
+
+  const results = slots.map((id) => {
+    if (!id || moves[id]?.category === 'Status') return { id }
+    try {
+      return { id, result: calcDamage(attacker, defender, id, cond) }
+    } catch (e) {
+      return { id, error: (e as Error).message }
+    }
+  })
+
+  return (
+    <main>
+      <h1>チャンピオンズ ダメ計</h1>
+
+      <div className="presets">
+        <label>
+          攻撃側 <PresetSelect onPick={(p) => update({ attacker: p })} />
+        </label>
+        <label>
+          防御側 <PresetSelect onPick={(p) => update({ defender: p })} />
+        </label>
+        <button type="button" onClick={() => update({ attacker: defender, defender: attacker })}>
+          攻守入れ替え
+        </button>
+      </div>
+
+      <section className="card">
+        <h2>
+          {speciesById.get(attacker.speciesId)?.nameJa} → {speciesById.get(defender.speciesId)?.nameJa}
+        </h2>
+        <ul className="results">
+          {results.map((r, i) => (r.id ? <ResultRow key={i} moveId={r.id} result={r.result} error={r.error} /> : null))}
+        </ul>
+        <div className="row">
+          {slots.map((id, i) => (
+            <select
+              key={i}
+              value={id}
+              onChange={(e) => {
+                const next = [...slots]
+                next[i] = e.target.value
+                update({ attacker: { ...attacker, moves: next } })
+              }}
+            >
+              <option value="">技{i + 1}</option>
+              {id && !damaging.includes(id) && moves[id] && <option value={id}>{moves[id].nameJa}</option>}
+              {damaging.map((m) => (
+                <option key={m} value={m}>
+                  {moves[m].nameJa}
+                </option>
+              ))}
+            </select>
+          ))}
+        </div>
+      </section>
+
+      <PokemonEditor title="攻撃側" value={attacker} showBoost="atk" onChange={(v) => update({ attacker: v })} />
+      <PokemonEditor title="防御側" value={defender} showBoost="def" onChange={(v) => update({ defender: v })} />
+
+      <section className="card">
+        <h2>場</h2>
+        <div className="row">
+          <label>
+            天候
+            <select value={cond.weather ?? ''} onChange={(e) => setCond({ weather: (e.target.value || undefined) as Conditions['weather'] })}>
+              <option value="">なし</option>
+              <option value="Sun">はれ</option>
+              <option value="Rain">あめ</option>
+              <option value="Sand">すなあらし</option>
+              <option value="Snow">ゆき</option>
+            </select>
+          </label>
+          <label>
+            フィールド
+            <select value={cond.terrain ?? ''} onChange={(e) => setCond({ terrain: (e.target.value || undefined) as Conditions['terrain'] })}>
+              <option value="">なし</option>
+              <option value="Electric">エレキ</option>
+              <option value="Grassy">グラス</option>
+              <option value="Psychic">サイコ</option>
+              <option value="Misty">ミスト</option>
+            </select>
+          </label>
+        </div>
+        <div className="checks">
+          <label>
+            <input type="checkbox" checked={!!cond.crit} onChange={(e) => setCond({ crit: e.target.checked })} /> 急所
+          </label>
+          <label>
+            <input
+              type="checkbox"
+              checked={!!cond.defenderSide?.reflect}
+              onChange={(e) => setCond({ defenderSide: { ...cond.defenderSide, reflect: e.target.checked } })}
+            />{' '}
+            リフレクター
+          </label>
+          <label>
+            <input
+              type="checkbox"
+              checked={!!cond.defenderSide?.lightScreen}
+              onChange={(e) => setCond({ defenderSide: { ...cond.defenderSide, lightScreen: e.target.checked } })}
+            />{' '}
+            ひかりのかべ
+          </label>
+          <label>
+            <input
+              type="checkbox"
+              checked={!!cond.defenderSide?.stealthRock}
+              onChange={(e) => setCond({ defenderSide: { ...cond.defenderSide, stealthRock: e.target.checked } })}
+            />{' '}
+            ステロ込み確定数
+          </label>
+        </div>
+      </section>
+      <p className="sub">計算: @smogon/calc(Champions)/データ: Showdown・PokeAPI。使用率上位の型は推測を含む。きあいのタスキ・ばけのかわ等の耐え判定は確定数に含まない。</p>
+    </main>
+  )
+}
