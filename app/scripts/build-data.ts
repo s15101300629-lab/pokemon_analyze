@@ -165,6 +165,9 @@ const JA_MANUAL: Record<string, string> = {
   // 画像用 PokeAPI pokemon id(フォルム identifier → pokemon_id)
   const pokeapiId = new Map<string, number>()
   for (const r of await csv('pokemon_forms')) pokeapiId.set(toId(r[1]), Number(r[3]))
+  // 持ち物画像用: PokeAPI の identifier(例 choice-scarf)
+  const itemIdent = new Map<string, string>()
+  for (const r of await csv('items')) itemIdent.set(toId(r[1]), r[1])
   const moveJa = await identifierToJa('moves', 'move_names')
   const itemJa = await identifierToJa('items', 'item_names')
   const abilJa = await identifierToJa('abilities', 'ability_names')
@@ -243,6 +246,7 @@ const JA_MANUAL: Record<string, string> = {
       nameJa: ja(itemJa, id, it.name, 'item'),
       megaStone: it.megaStone ?? null,
       megaEvolves: it.megaEvolves ?? null,
+      sprite: itemIdent.get(id) ?? null,
     }
   }
   // 特性(誰かが持つもの)

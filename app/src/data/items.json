@@ -5,7 +5,8 @@
   "megaStone": {
    "Abomasnow": "Abomasnow-Mega"
   },
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "abomasite"
  },
  "absolite": {
   "name": "Absolite",
@@ -13,7 +14,8 @@
   "megaStone": {
    "Absol": "Absol-Mega"
   },
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "absolite"
  },
  "absolitez": {
   "name": "Absolite Z",
@@ -21,13 +23,15 @@
   "megaStone": {
    "Absol": "Absol-Mega-Z"
   },
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "absolite-z"
  },
  "adrenalineorb": {
   "name": "Adrenaline Orb",
   "nameJa": "ビビリだま",
   "megaStone": null,
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "adrenaline-orb"
  },
  "aerodactylite": {
   "name": "Aerodactylite",
@@ -35,7 +39,8 @@
   "megaStone": {
    "Aerodactyl": "Aerodactyl-Mega"
   },
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "aerodactylite"
  },
  "aggronite": {
   "name": "Aggronite",
@@ -43,13 +48,15 @@
   "megaStone": {
    "Aggron": "Aggron-Mega"
   },
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "aggronite"
  },
  "airballoon": {
   "name": "Air Balloon",
   "nameJa": "ふうせん",
   "megaStone": null,
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "air-balloon"
  },
  "alakazite": {
   "name": "Alakazite",
@@ -57,7 +64,8 @@
   "megaStone": {
    "Alakazam": "Alakazam-Mega"
   },
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "alakazite"
  },
  "altarianite": {
   "name": "Altarianite",
@@ -65,7 +73,8 @@
   "megaStone": {
    "Altaria": "Altaria-Mega"
   },
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "altarianite"
  },
  "ampharosite": {
   "name": "Ampharosite",
@@ -73,19 +82,22 @@
   "megaStone": {
    "Ampharos": "Ampharos-Mega"
   },
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "ampharosite"
  },
  "aspearberry": {
   "name": "Aspear Berry",
   "nameJa": "ナナシのみ",
   "megaStone": null,
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "aspear-berry"
  },
  "assaultvest": {
   "name": "Assault Vest",
   "nameJa": "とつげきチョッキ",
   "megaStone": null,
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "assault-vest"
  },
  "audinite": {
   "name": "Audinite",
@@ -93,13 +105,15 @@
   "megaStone": {
    "Audino": "Audino-Mega"
   },
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "audinite"
  },
  "babiriberry": {
   "name": "Babiri Berry",
   "nameJa": "リリバのみ",
   "megaStone": null,
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "babiri-berry"
  },
  "banettite": {
   "name": "Banettite",
@@ -107,7 +121,8 @@
   "megaStone": {
    "Banette": "Banette-Mega"
   },
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "banettite"
  },
  "barbaracite": {
   "name": "Barbaracite",
@@ -115,7 +130,8 @@
   "megaStone": {
    "Barbaracle": "Barbaracle-Mega"
   },
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "barbaracite"
  },
  "baxcalibrite": {
   "name": "Baxcalibrite",
@@ -123,7 +139,8 @@
   "megaStone": {
    "Baxcalibur": "Baxcalibur-Mega"
   },
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "baxcalibrite"
  },
  "beedrillite": {
   "name": "Beedrillite",
@@ -131,31 +148,36 @@
   "megaStone": {
    "Beedrill": "Beedrill-Mega"
   },
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "beedrillite"
  },
  "bigroot": {
   "name": "Big Root",
   "nameJa": "おおきなねっこ",
   "megaStone": null,
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "big-root"
  },
  "bindingband": {
   "name": "Binding Band",
   "nameJa": "しめつけバンド",
   "megaStone": null,
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "binding-band"
  },
  "blackbelt": {
   "name": "Black Belt",
   "nameJa": "くろおび",
   "megaStone": null,
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "black-belt"
  },
  "blackglasses": {
   "name": "Black Glasses",
   "nameJa": "くろいメガネ",
   "megaStone": null,
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "black-glasses"
  },
  "blastoisinite": {
   "name": "Blastoisinite",
@@ -163,7 +185,8 @@
   "megaStone": {
    "Blastoise": "Blastoise-Mega"
   },
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "blastoisinite"
  },
  "blazikenite": {
   "name": "Blazikenite",
@@ -171,13 +194,15 @@
   "megaStone": {
    "Blaziken": "Blaziken-Mega"
   },
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "blazikenite"
  },
  "brightpowder": {
   "name": "Bright Powder",
   "nameJa": "ひかりのこな",
   "megaStone": null,
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "bright-powder"
  },
  "cameruptite": {
   "name": "Cameruptite",
@@ -185,7 +210,8 @@
   "megaStone": {
    "Camerupt": "Camerupt-Mega"
   },
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "cameruptite"
  },
  "chandelurite": {
   "name": "Chandelurite",
@@ -193,13 +219,15 @@
   "megaStone": {
    "Chandelure": "Chandelure-Mega"
   },
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "chandelurite"
  },
  "charcoal": {
   "name": "Charcoal",
   "nameJa": "もくたん",
   "megaStone": null,
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "charcoal"
  },
  "charizarditex": {
   "name": "Charizardite X",
@@ -207,7 +235,8 @@
   "megaStone": {
    "Charizard": "Charizard-Mega-X"
   },
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "charizardite-x"
  },
  "charizarditey": {
   "name": "Charizardite Y",
@@ -215,19 +244,22 @@
   "megaStone": {
    "Charizard": "Charizard-Mega-Y"
   },
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "charizardite-y"
  },
  "chartiberry": {
   "name": "Charti Berry",
   "nameJa": "ヨロギのみ",
   "megaStone": null,
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "charti-berry"
  },
  "cheriberry": {
   "name": "Cheri Berry",
   "nameJa": "クラボのみ",
   "megaStone": null,
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "cheri-berry"
  },
  "chesnaughtite": {
   "name": "Chesnaughtite",
@@ -235,19 +267,22 @@
   "megaStone": {
    "Chesnaught": "Chesnaught-Mega"
   },
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "chesnaughtite"
  },
  "chestoberry": {
   "name": "Chesto Berry",
   "nameJa": "カゴのみ",
   "megaStone": null,
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "chesto-berry"
  },
  "chilanberry": {
   "name": "Chilan Berry",
   "nameJa": "ホズのみ",
   "megaStone": null,
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "chilan-berry"
  },
  "chimechite": {
   "name": "Chimechite",
@@ -255,31 +290,36 @@
   "megaStone": {
    "Chimecho": "Chimecho-Mega"
   },
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "chimechite"
  },
  "choiceband": {
   "name": "Choice Band",
   "nameJa": "こだわりハチマキ",
   "megaStone": null,
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "choice-band"
  },
  "choicescarf": {
   "name": "Choice Scarf",
   "nameJa": "こだわりスカーフ",
   "megaStone": null,
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "choice-scarf"
  },
  "choicespecs": {
   "name": "Choice Specs",
   "nameJa": "こだわりメガネ",
   "megaStone": null,
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "choice-specs"
  },
  "chopleberry": {
   "name": "Chople Berry",
   "nameJa": "ヨプのみ",
   "megaStone": null,
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "chople-berry"
  },
  "clefablite": {
   "name": "Clefablite",
@@ -287,19 +327,22 @@
   "megaStone": {
    "Clefable": "Clefable-Mega"
   },
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "clefablite"
  },
  "cobaberry": {
   "name": "Coba Berry",
   "nameJa": "バコウのみ",
   "megaStone": null,
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "coba-berry"
  },
  "colburberry": {
   "name": "Colbur Berry",
   "nameJa": "ナモのみ",
   "megaStone": null,
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "colbur-berry"
  },
  "crabominite": {
   "name": "Crabominite",
@@ -307,13 +350,15 @@
   "megaStone": {
    "Crabominable": "Crabominable-Mega"
   },
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "crabominite"
  },
  "damprock": {
   "name": "Damp Rock",
   "nameJa": "しめったいわ",
   "megaStone": null,
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "damp-rock"
  },
  "delphoxite": {
   "name": "Delphoxite",
@@ -321,7 +366,8 @@
   "megaStone": {
    "Delphox": "Delphox-Mega"
   },
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "delphoxite"
  },
  "dragalgite": {
   "name": "Dragalgite",
@@ -329,13 +375,15 @@
   "megaStone": {
    "Dragalge": "Dragalge-Mega"
   },
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "dragalgite"
  },
  "dragonfang": {
   "name": "Dragon Fang",
   "nameJa": "りゅうのキバ",
   "megaStone": null,
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "dragon-fang"
  },
  "dragoninite": {
   "name": "Dragoninite",
@@ -343,7 +391,8 @@
   "megaStone": {
    "Dragonite": "Dragonite-Mega"
   },
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "dragoninite"
  },
  "drampanite": {
   "name": "Drampanite",
@@ -351,7 +400,8 @@
   "megaStone": {
    "Drampa": "Drampa-Mega"
   },
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "drampanite"
  },
  "eelektrossite": {
   "name": "Eelektrossite",
@@ -359,19 +409,22 @@
   "megaStone": {
    "Eelektross": "Eelektross-Mega"
   },
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "eelektrossite"
  },
  "ejectbutton": {
   "name": "Eject Button",
   "nameJa": "だっしゅつボタン",
   "megaStone": null,
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "eject-button"
  },
  "electricseed": {
   "name": "Electric Seed",
   "nameJa": "エレキシード",
   "megaStone": null,
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "electric-seed"
  },
  "emboarite": {
   "name": "Emboarite",
@@ -379,7 +432,8 @@
   "megaStone": {
    "Emboar": "Emboar-Mega"
   },
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "emboarite"
  },
  "excadrite": {
   "name": "Excadrite",
@@ -387,19 +441,22 @@
   "megaStone": {
    "Excadrill": "Excadrill-Mega"
   },
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "excadrite"
  },
  "expertbelt": {
   "name": "Expert Belt",
   "nameJa": "たつじんのおび",
   "megaStone": null,
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "expert-belt"
  },
  "fairyfeather": {
   "name": "Fairy Feather",
   "nameJa": "ようせいのハネ",
   "megaStone": null,
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "fairy-feather"
  },
  "falinksite": {
   "name": "Falinksite",
@@ -407,7 +464,8 @@
   "megaStone": {
    "Falinks": "Falinks-Mega"
   },
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "falinksite"
  },
  "feraligite": {
   "name": "Feraligite",
@@ -415,13 +473,15 @@
   "megaStone": {
    "Feraligatr": "Feraligatr-Mega"
   },
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "feraligite"
  },
  "flameorb": {
   "name": "Flame Orb",
   "nameJa": "かえんだま",
   "megaStone": null,
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "flame-orb"
  },
  "floettite": {
   "name": "Floettite",
@@ -429,19 +489,22 @@
   "megaStone": {
    "Floette-Eternal": "Floette-Mega"
   },
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "floettite"
  },
  "focusband": {
   "name": "Focus Band",
   "nameJa": "きあいのハチマキ",
   "megaStone": null,
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "focus-band"
  },
  "focussash": {
   "name": "Focus Sash",
   "nameJa": "きあいのタスキ",
   "megaStone": null,
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "focus-sash"
  },
  "froslassite": {
   "name": "Froslassite",
@@ -449,7 +512,8 @@
   "megaStone": {
    "Froslass": "Froslass-Mega"
   },
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "froslassite"
  },
  "galladite": {
   "name": "Galladite",
@@ -457,7 +521,8 @@
   "megaStone": {
    "Gallade": "Gallade-Mega"
   },
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "galladite"
  },
  "garchompite": {
   "name": "Garchompite",
@@ -465,7 +530,8 @@
   "megaStone": {
    "Garchomp": "Garchomp-Mega"
   },
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "garchompite"
  },
  "garchompitez": {
   "name": "Garchompite Z",
@@ -473,7 +539,8 @@
   "megaStone": {
    "Garchomp": "Garchomp-Mega-Z"
   },
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "garchompite-z"
  },
  "gardevoirite": {
   "name": "Gardevoirite",
@@ -481,7 +548,8 @@
   "megaStone": {
    "Gardevoir": "Gardevoir-Mega"
   },
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "gardevoirite"
  },
  "gengarite": {
   "name": "Gengarite",
@@ -489,7 +557,8 @@
   "megaStone": {
    "Gengar": "Gengar-Mega"
   },
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "gengarite"
  },
  "glalitite": {
   "name": "Glalitite",
@@ -497,7 +566,8 @@
   "megaStone": {
    "Glalie": "Glalie-Mega"
   },
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "glalitite"
  },
  "glimmoranite": {
   "name": "Glimmoranite",
@@ -505,7 +575,8 @@
   "megaStone": {
    "Glimmora": "Glimmora-Mega"
   },
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "glimmoranite"
  },
  "golisopite": {
   "name": "Golisopite",
@@ -513,7 +584,8 @@
   "megaStone": {
    "Golisopod": "Golisopod-Mega"
   },
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "golisopite"
  },
  "golurkite": {
   "name": "Golurkite",
@@ -521,13 +593,15 @@
   "megaStone": {
    "Golurk": "Golurk-Mega"
   },
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "golurkite"
  },
  "grassyseed": {
   "name": "Grassy Seed",
   "nameJa": "グラスシード",
   "megaStone": null,
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "grassy-seed"
  },
  "greninjite": {
   "name": "Greninjite",
@@ -536,7 +610,8 @@
    "Greninja": "Greninja-Mega",
    "Greninja-Bond": "Greninja-Mega"
   },
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "greninjite"
  },
  "gyaradosite": {
   "name": "Gyaradosite",
@@ -544,19 +619,22 @@
   "megaStone": {
    "Gyarados": "Gyarados-Mega"
   },
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "gyaradosite"
  },
  "habanberry": {
   "name": "Haban Berry",
   "nameJa": "ハバンのみ",
   "megaStone": null,
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "haban-berry"
  },
  "hardstone": {
   "name": "Hard Stone",
   "nameJa": "かたいいし",
   "megaStone": null,
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "hard-stone"
  },
  "hawluchanite": {
   "name": "Hawluchanite",
@@ -564,7 +642,8 @@
   "megaStone": {
    "Hawlucha": "Hawlucha-Mega"
   },
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "hawluchanite"
  },
  "heatranite": {
   "name": "Heatranite",
@@ -572,13 +651,15 @@
   "megaStone": {
    "Heatran": "Heatran-Mega"
   },
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "heatranite"
  },
  "heatrock": {
   "name": "Heat Rock",
   "nameJa": "あついいわ",
   "megaStone": null,
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "heat-rock"
  },
  "heracronite": {
   "name": "Heracronite",
@@ -586,7 +667,8 @@
   "megaStone": {
    "Heracross": "Heracross-Mega"
   },
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "heracronite"
  },
  "houndoominite": {
   "name": "Houndoominite",
@@ -594,19 +676,22 @@
   "megaStone": {
    "Houndoom": "Houndoom-Mega"
   },
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "houndoominite"
  },
  "icyrock": {
   "name": "Icy Rock",
   "nameJa": "つめたいいわ",
   "megaStone": null,
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "icy-rock"
  },
  "ironball": {
   "name": "Iron Ball",
   "nameJa": "くろいてっきゅう",
   "megaStone": null,
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "iron-ball"
  },
  "kangaskhanite": {
   "name": "Kangaskhanite",
@@ -614,25 +699,29 @@
   "megaStone": {
    "Kangaskhan": "Kangaskhan-Mega"
   },
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "kangaskhanite"
  },
  "kasibberry": {
   "name": "Kasib Berry",
   "nameJa": "カシブのみ",
   "megaStone": null,
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "kasib-berry"
  },
  "kebiaberry": {
   "name": "Kebia Berry",
   "nameJa": "ビアーのみ",
   "megaStone": null,
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "kebia-berry"
  },
  "kingsrock": {
   "name": "King's Rock",
   "nameJa": "おうじゃのしるし",
   "megaStone": null,
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "kings-rock"
  },
  "latiasite": {
   "name": "Latiasite",
@@ -640,7 +729,8 @@
   "megaStone": {
    "Latias": "Latias-Mega"
   },
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "latiasite"
  },
  "latiosite": {
   "name": "Latiosite",
@@ -648,43 +738,50 @@
   "megaStone": {
    "Latios": "Latios-Mega"
   },
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "latiosite"
  },
  "leek": {
   "name": "Leek",
   "nameJa": "ながねぎ",
   "megaStone": null,
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": null
  },
  "leftovers": {
   "name": "Leftovers",
   "nameJa": "たべのこし",
   "megaStone": null,
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "leftovers"
  },
  "leppaberry": {
   "name": "Leppa Berry",
   "nameJa": "ヒメリのみ",
   "megaStone": null,
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "leppa-berry"
  },
  "lifeorb": {
   "name": "Life Orb",
   "nameJa": "いのちのたま",
   "megaStone": null,
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "life-orb"
  },
  "lightball": {
   "name": "Light Ball",
   "nameJa": "でんきだま",
   "megaStone": null,
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "light-ball"
  },
  "lightclay": {
   "name": "Light Clay",
   "nameJa": "ひかりのねんど",
   "megaStone": null,
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "light-clay"
  },
  "lopunnite": {
   "name": "Lopunnite",
@@ -692,7 +789,8 @@
   "megaStone": {
    "Lopunny": "Lopunny-Mega"
   },
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "lopunnite"
  },
  "lucarionite": {
   "name": "Lucarionite",
@@ -700,7 +798,8 @@
   "megaStone": {
    "Lucario": "Lucario-Mega"
   },
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "lucarionite"
  },
  "lucarionitez": {
   "name": "Lucarionite Z",
@@ -708,19 +807,22 @@
   "megaStone": {
    "Lucario": "Lucario-Mega-Z"
   },
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "lucarionite-z"
  },
  "lumberry": {
   "name": "Lum Berry",
   "nameJa": "ラムのみ",
   "megaStone": null,
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "lum-berry"
  },
  "magnet": {
   "name": "Magnet",
   "nameJa": "じしゃく",
   "megaStone": null,
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "magnet"
  },
  "malamarite": {
   "name": "Malamarite",
@@ -728,7 +830,8 @@
   "megaStone": {
    "Malamar": "Malamar-Mega"
   },
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "malamarite"
  },
  "manectite": {
   "name": "Manectite",
@@ -736,7 +839,8 @@
   "megaStone": {
    "Manectric": "Manectric-Mega"
   },
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "manectite"
  },
  "mawilite": {
   "name": "Mawilite",
@@ -744,7 +848,8 @@
   "megaStone": {
    "Mawile": "Mawile-Mega"
   },
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "mawilite"
  },
  "medichamite": {
   "name": "Medichamite",
@@ -752,7 +857,8 @@
   "megaStone": {
    "Medicham": "Medicham-Mega"
   },
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "medichamite"
  },
  "meganiumite": {
   "name": "Meganiumite",
@@ -760,13 +866,15 @@
   "megaStone": {
    "Meganium": "Meganium-Mega"
   },
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "meganiumite"
  },
  "mentalherb": {
   "name": "Mental Herb",
   "nameJa": "メンタルハーブ",
   "megaStone": null,
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "mental-herb"
  },
  "meowsticite": {
   "name": "Meowsticite",
@@ -775,7 +883,8 @@
    "Meowstic": "Meowstic-M-Mega",
    "Meowstic-F": "Meowstic-F-Mega"
   },
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "meowsticite"
  },
  "metagrossite": {
   "name": "Metagrossite",
@@ -783,97 +892,113 @@
   "megaStone": {
    "Metagross": "Metagross-Mega"
   },
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "metagrossite"
  },
  "metalcoat": {
   "name": "Metal Coat",
   "nameJa": "メタルコート",
   "megaStone": null,
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "metal-coat"
  },
  "metronome": {
   "name": "Metronome",
   "nameJa": "メトロノーム",
   "megaStone": null,
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "metronome"
  },
  "miracleseed": {
   "name": "Miracle Seed",
   "nameJa": "きせきのタネ",
   "megaStone": null,
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "miracle-seed"
  },
  "mirrorherb": {
   "name": "Mirror Herb",
   "nameJa": "ものまねハーブ",
   "megaStone": null,
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "mirror-herb"
  },
  "mistyseed": {
   "name": "Misty Seed",
   "nameJa": "ミストシード",
   "megaStone": null,
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "misty-seed"
  },
  "muscleband": {
   "name": "Muscle Band",
   "nameJa": "ちからのハチマキ",
   "megaStone": null,
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "muscle-band"
  },
  "mysticwater": {
   "name": "Mystic Water",
   "nameJa": "しんぴのしずく",
   "megaStone": null,
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "mystic-water"
  },
  "nevermeltice": {
   "name": "Never-Melt Ice",
   "nameJa": "とけないこおり",
   "megaStone": null,
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "never-melt-ice"
  },
  "normalgem": {
   "name": "Normal Gem",
   "nameJa": "ノーマルジュエル",
   "megaStone": null,
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "normal-gem"
  },
  "occaberry": {
   "name": "Occa Berry",
   "nameJa": "オッカのみ",
   "megaStone": null,
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "occa-berry"
  },
  "oranberry": {
   "name": "Oran Berry",
   "nameJa": "オレンのみ",
   "megaStone": null,
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "oran-berry"
  },
  "passhoberry": {
   "name": "Passho Berry",
   "nameJa": "イトケのみ",
   "megaStone": null,
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "passho-berry"
  },
  "payapaberry": {
   "name": "Payapa Berry",
   "nameJa": "ウタンのみ",
   "megaStone": null,
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "payapa-berry"
  },
  "pechaberry": {
   "name": "Pecha Berry",
   "nameJa": "モモンのみ",
   "megaStone": null,
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "pecha-berry"
  },
  "persimberry": {
   "name": "Persim Berry",
   "nameJa": "キーのみ",
   "megaStone": null,
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "persim-berry"
  },
  "pidgeotite": {
   "name": "Pidgeotite",
@@ -881,7 +1006,8 @@
   "megaStone": {
    "Pidgeot": "Pidgeot-Mega"
   },
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "pidgeotite"
  },
  "pinsirite": {
   "name": "Pinsirite",
@@ -889,19 +1015,22 @@
   "megaStone": {
    "Pinsir": "Pinsir-Mega"
   },
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "pinsirite"
  },
  "poisonbarb": {
   "name": "Poison Barb",
   "nameJa": "どくバリ",
   "megaStone": null,
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "poison-barb"
  },
  "psychicseed": {
   "name": "Psychic Seed",
   "nameJa": "サイコシード",
   "megaStone": null,
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "psychic-seed"
  },
  "pyroarite": {
   "name": "Pyroarite",
@@ -909,13 +1038,15 @@
   "megaStone": {
    "Pyroar": "Pyroar-Mega"
   },
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "pyroarite"
  },
  "quickclaw": {
   "name": "Quick Claw",
   "nameJa": "せんせいのツメ",
   "megaStone": null,
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "quick-claw"
  },
  "raichunitex": {
   "name": "Raichunite X",
@@ -923,7 +1054,8 @@
   "megaStone": {
    "Raichu": "Raichu-Mega-X"
   },
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "raichunite-x"
  },
  "raichunitey": {
   "name": "Raichunite Y",
@@ -931,37 +1063,43 @@
   "megaStone": {
    "Raichu": "Raichu-Mega-Y"
   },
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "raichunite-y"
  },
  "rawstberry": {
   "name": "Rawst Berry",
   "nameJa": "チーゴのみ",
   "megaStone": null,
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "rawst-berry"
  },
  "redcard": {
   "name": "Red Card",
   "nameJa": "レッドカード",
   "megaStone": null,
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "red-card"
  },
  "rindoberry": {
   "name": "Rindo Berry",
   "nameJa": "リンドのみ",
   "megaStone": null,
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "rindo-berry"
  },
  "rockyhelmet": {
   "name": "Rocky Helmet",
   "nameJa": "ゴツゴツメット",
   "megaStone": null,
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "rocky-helmet"
  },
  "roseliberry": {
   "name": "Roseli Berry",
   "nameJa": "ロゼルのみ",
   "megaStone": null,
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "roseli-berry"
  },
  "sablenite": {
   "name": "Sablenite",
@@ -969,7 +1107,8 @@
   "megaStone": {
    "Sableye": "Sableye-Mega"
   },
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "sablenite"
  },
  "salamencite": {
   "name": "Salamencite",
@@ -977,7 +1116,8 @@
   "megaStone": {
    "Salamence": "Salamence-Mega"
   },
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "salamencite"
  },
  "sceptilite": {
   "name": "Sceptilite",
@@ -985,7 +1125,8 @@
   "megaStone": {
    "Sceptile": "Sceptile-Mega"
   },
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "sceptilite"
  },
  "scizorite": {
   "name": "Scizorite",
@@ -993,7 +1134,8 @@
   "megaStone": {
    "Scizor": "Scizor-Mega"
   },
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "scizorite"
  },
  "scolipite": {
   "name": "Scolipite",
@@ -1001,13 +1143,15 @@
   "megaStone": {
    "Scolipede": "Scolipede-Mega"
   },
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "scolipite"
  },
  "scopelens": {
   "name": "Scope Lens",
   "nameJa": "ピントレンズ",
   "megaStone": null,
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "scope-lens"
  },
  "scovillainite": {
   "name": "Scovillainite",
@@ -1015,7 +1159,8 @@
   "megaStone": {
    "Scovillain": "Scovillain-Mega"
   },
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "scovillainite"
  },
  "scraftinite": {
   "name": "Scraftinite",
@@ -1023,13 +1168,15 @@
   "megaStone": {
    "Scrafty": "Scrafty-Mega"
   },
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "scraftinite"
  },
  "sharpbeak": {
   "name": "Sharp Beak",
   "nameJa": "するどいくちばし",
   "megaStone": null,
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "sharp-beak"
  },
  "sharpedonite": {
   "name": "Sharpedonite",
@@ -1037,43 +1184,50 @@
   "megaStone": {
    "Sharpedo": "Sharpedo-Mega"
   },
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "sharpedonite"
  },
  "shedshell": {
   "name": "Shed Shell",
   "nameJa": "きれいなぬけがら",
   "megaStone": null,
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "shed-shell"
  },
  "shellbell": {
   "name": "Shell Bell",
   "nameJa": "かいがらのすず",
   "megaStone": null,
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "shell-bell"
  },
  "shucaberry": {
   "name": "Shuca Berry",
   "nameJa": "シュカのみ",
   "megaStone": null,
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "shuca-berry"
  },
  "silkscarf": {
   "name": "Silk Scarf",
   "nameJa": "シルクのスカーフ",
   "megaStone": null,
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "silk-scarf"
  },
  "silverpowder": {
   "name": "Silver Powder",
   "nameJa": "ぎんのこな",
   "megaStone": null,
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "silver-powder"
  },
  "sitrusberry": {
   "name": "Sitrus Berry",
   "nameJa": "オボンのみ",
   "megaStone": null,
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "sitrus-berry"
  },
  "skarmorite": {
   "name": "Skarmorite",
@@ -1081,7 +1235,8 @@
   "megaStone": {
    "Skarmory": "Skarmory-Mega"
   },
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "skarmorite"
  },
  "slowbronite": {
   "name": "Slowbronite",
@@ -1089,25 +1244,29 @@
   "megaStone": {
    "Slowbro": "Slowbro-Mega"
   },
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "slowbronite"
  },
  "smoothrock": {
   "name": "Smooth Rock",
   "nameJa": "さらさらいわ",
   "megaStone": null,
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "smooth-rock"
  },
  "softsand": {
   "name": "Soft Sand",
   "nameJa": "やわらかいすな",
   "megaStone": null,
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "soft-sand"
  },
  "spelltag": {
   "name": "Spell Tag",
   "nameJa": "のろいのおふだ",
   "megaStone": null,
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "spell-tag"
  },
  "staraptite": {
   "name": "Staraptite",
@@ -1115,7 +1274,8 @@
   "megaStone": {
    "Staraptor": "Staraptor-Mega"
   },
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "staraptite"
  },
  "starminite": {
   "name": "Starminite",
@@ -1123,7 +1283,8 @@
   "megaStone": {
    "Starmie": "Starmie-Mega"
   },
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "starminite"
  },
  "steelixite": {
   "name": "Steelixite",
@@ -1131,7 +1292,8 @@
   "megaStone": {
    "Steelix": "Steelix-Mega"
   },
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "steelixite"
  },
  "swampertite": {
   "name": "Swampertite",
@@ -1139,13 +1301,15 @@
   "megaStone": {
    "Swampert": "Swampert-Mega"
   },
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "swampertite"
  },
  "tangaberry": {
   "name": "Tanga Berry",
   "nameJa": "タンガのみ",
   "megaStone": null,
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "tanga-berry"
  },
  "tatsugirinite": {
   "name": "Tatsugirinite",
@@ -1155,25 +1319,29 @@
    "Tatsugiri-Droopy": "Tatsugiri-Droopy-Mega",
    "Tatsugiri-Stretchy": "Tatsugiri-Stretchy-Mega"
   },
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "tatsugirinite"
  },
  "terrainextender": {
   "name": "Terrain Extender",
   "nameJa": "グランドコート",
   "megaStone": null,
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "terrain-extender"
  },
  "toxicorb": {
   "name": "Toxic Orb",
   "nameJa": "どくどくだま",
   "megaStone": null,
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "toxic-orb"
  },
  "twistedspoon": {
   "name": "Twisted Spoon",
   "nameJa": "まがったスプーン",
   "megaStone": null,
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "twisted-spoon"
  },
  "tyranitarite": {
   "name": "Tyranitarite",
@@ -1181,7 +1349,8 @@
   "megaStone": {
    "Tyranitar": "Tyranitar-Mega"
   },
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "tyranitarite"
  },
  "venusaurite": {
   "name": "Venusaurite",
@@ -1189,7 +1358,8 @@
   "megaStone": {
    "Venusaur": "Venusaur-Mega"
   },
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "venusaurite"
  },
  "victreebelite": {
   "name": "Victreebelite",
@@ -1197,48 +1367,56 @@
   "megaStone": {
    "Victreebel": "Victreebel-Mega"
   },
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "victreebelite"
  },
  "wacanberry": {
   "name": "Wacan Berry",
   "nameJa": "ソクノのみ",
   "megaStone": null,
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "wacan-berry"
  },
  "weaknesspolicy": {
   "name": "Weakness Policy",
   "nameJa": "じゃくてんほけん",
   "megaStone": null,
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "weakness-policy"
  },
  "whiteherb": {
   "name": "White Herb",
   "nameJa": "しろいハーブ",
   "megaStone": null,
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "white-herb"
  },
  "widelens": {
   "name": "Wide Lens",
   "nameJa": "こうかくレンズ",
   "megaStone": null,
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "wide-lens"
  },
  "wiseglasses": {
   "name": "Wise Glasses",
   "nameJa": "ものしりメガネ",
   "megaStone": null,
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "wise-glasses"
  },
  "yacheberry": {
   "name": "Yache Berry",
   "nameJa": "ヤチェのみ",
   "megaStone": null,
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "yache-berry"
  },
  "zoomlens": {
   "name": "Zoom Lens",
   "nameJa": "フォーカスレンズ",
   "megaStone": null,
-  "megaEvolves": null
+  "megaEvolves": null,
+  "sprite": "zoom-lens"
  }
 }
