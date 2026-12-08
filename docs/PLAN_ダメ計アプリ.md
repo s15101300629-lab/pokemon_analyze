@@ -41,6 +41,7 @@
 | 参考: ChampDex calc | 能力P・メガ対応済。Smogonと95%一致検証公開 | 自作の代替ではない | **答え合わせ用** |
 | Showdown champions mod(data/mods/champions) | **チャンピオンズ専用**。技調整・没収技・PP上限20・能力P式・使用可否(BSS Reg M-D)を収録 | Showdown更新待ちのラグ | **仕様の正**(M1で採用) |
 → 採用: Showdown champions mod+PokeAPI。ChampDex を検証の基準に使う。
+- M2 実績(12/8): @smogon/calc 0.12 に Champions 世代(gen 0、能力P式・Champions用計算)が入っていた → そのまま採用。calc 未収録の M-D 追加33体・技10個は生成データから overrides で補完。v3 全6体の実数値一致。
 - M1 実績(12/8): 使用可381体(メガ含)・技520・持ち物178・特性228。日本語名欠け0(手動補完11件)。CLAUDE.md 7章の技調整/没収/追加技は全て一致。
 
 ## 4. チャンピオンズ差分の扱い(M1以降: Showdown champions mod で大半カバー。下表は検証項目)

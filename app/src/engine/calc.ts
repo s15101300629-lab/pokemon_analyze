@@ -1,0 +1,139 @@
+/**
+ * ダメージ計算: @smogon/calc の Champions 世代(gen 0)を使う。
+ * - 能力P はそのまま evs として渡す(calc 側が Champions 式で実数値化)
+ * - calc に無いポケモン/技(M-D 追加分など)は生成データから overrides で補う
+ */
+import { calculate, Field, Generations, Move, Pokemon } from '@smogon/calc'
+import type { StatID } from '@smogon/calc'
+import { moves, natures, speciesById } from '../data'
+import type { Stats } from './stats'
+
+const gen = Generations.get(0 as Parameters<typeof Generations.get>[0])
+
+export type Weather = 'Sun' | 'Rain' | 'Sand' | 'Snow'
+export type Terrain = 'Electric' | 'Grassy' | 'Psychic' | 'Misty'
+export type Status = 'brn' | 'par' | 'psn' | 'tox' | 'slp' | 'frz'
+
+export interface PokemonSet {
+  speciesId: string
+  nature: string // natures.json の id(例 modest)
+  sp: Partial<Stats>
+  ability?: string // 英名
+  item?: string // 英名
+  boosts?: Partial<Record<Exclude<StatID, 'hp'>, number>>
+  status?: Status
+  hpPercent?: number // 現在HP%(既定100)
+}
+
+export interface Side {
+  reflect?: boolean
+  lightScreen?: boolean
+  auroraVeil?: boolean
+  stealthRock?: boolean
+}
+
+export interface Conditions {
+  weather?: Weather
+  terrain?: Terrain
+  attackerSide?: Side
+  defenderSide?: Side
+  crit?: boolean
+}
+
+export interface CalcResult {
+  rolls: number[] // 16段階
+  min: number
+  max: number
+  minPct: number
+  maxPct: number
+  defenderHp: number
+  ko: string // 確定数(日本語)
+  immune: boolean
+}
+
+function toPokemon(set: PokemonSet): Pokemon {
+  const s = speciesById.get(set.speciesId)
+  if (!s) throw new Error(`不明なポケモン: ${set.speciesId}`)
+  const known = gen.species.get(set.speciesId as Parameters<typeof gen.species.get>[0])
+  const nature = natures.find((n) => n.id === set.nature)?.name ?? 'Hardy'
+  const p = new Pokemon(gen, s.name, {
+    nature,
+    evs: set.sp,
+    ability: set.ability ?? s.abilities[0],
+    item: set.item,
+    boosts: set.boosts,
+    status: set.status,
+    overrides: known
+      ? undefined
+      : {
+          name: s.name,
+          types: s.types as [never],
+          baseStats: s.baseStats,
+          weightkg: s.weightkg,
+          abilities: { 0: s.abilities[0] },
+        } as never,
+  })
+  if (set.hpPercent !== undefined && set.hpPercent < 100) {
+    p.originalCurHP = Math.max(1, Math.floor((p.maxHP() * set.hpPercent) / 100))
+  }
+  return p
+}
+
+function toMove(moveId: string, crit: boolean): Move {
+  const m = moves[moveId]
+  if (!m) throw new Error(`不明な技: ${moveId}`)
+  const known = gen.moves.get(moveId as Parameters<typeof gen.moves.get>[0])
+  const sameAsData = known && known.basePower === m.basePower && known.type === m.type && known.category === m.category
+  return new Move(gen, m.name, {
+    isCrit: crit,
+    overrides: sameAsData
+      ? undefined
+      : ({ name: m.name, basePower: m.basePower, type: m.type, category: m.category, flags: Object.fromEntries(m.flags.map((f) => [f, 1])), target: m.target } as never),
+  })
+}
+
+function toSide(s: Side = {}) {
+  return { isReflect: s.reflect, isLightScreen: s.lightScreen, isAuroraVeil: s.auroraVeil, isSR: s.stealthRock }
+}
+
+/** 確定数の日本語表記 */
+export function koText(chance: number, n: number): string {
+  if (!n) return ''
+  if (chance >= 1) return `確定${n}発`
+  return `乱数${n}発(${(chance * 100).toFixed(1)}%)`
+}
+
+export function calcDamage(attacker: PokemonSet, defender: PokemonSet, moveId: string, cond: Conditions = {}): CalcResult {
+  const a = toPokemon(attacker)
+  const d = toPokemon(defender)
+  const field = new Field({
+    gameType: 'Singles',
+    weather: cond.weather,
+    terrain: cond.terrain,
+    attackerSide: toSide(cond.attackerSide),
+    defenderSide: toSide(cond.defenderSide),
+  })
+  const r = calculate(gen, a, d, toMove(moveId, cond.crit ?? false), field)
+  const dmg = r.damage
+  const rolls = (Array.isArray(dmg) ? (dmg as number[]).flat() : [dmg as number]) as number[]
+  const hp = d.maxHP()
+  const min = Math.min(...rolls)
+  const max = Math.max(...rolls)
+  const immune = max === 0
+  const ko = immune ? { chance: 0, n: 0 } : r.kochance(false)
+  return {
+    rolls,
+    min,
+    max,
+    minPct: Math.round((min / hp) * 1000) / 10,
+    maxPct: Math.round((max / hp) * 1000) / 10,
+    defenderHp: hp,
+    ko: immune ? '無効' : koText(ko.chance ?? 0, ko.n),
+    immune,
+  }
+}
+
+/** 実数値(calc で計算。メガ・overrides 込み) */
+export function calcStats(set: PokemonSet): Stats {
+  return { ...toPokemon(set).stats } as Stats
+}
