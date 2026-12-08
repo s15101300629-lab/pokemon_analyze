@@ -96,6 +96,25 @@ function toSide(s: Side = {}) {
   return { isReflect: s.reflect, isLightScreen: s.lightScreen, isAuroraVeil: s.auroraVeil, isSR: s.stealthRock }
 }
 
+const WEATHER_ABILITY: Record<string, Weather> = { Drought: 'Sun', Drizzle: 'Rain', 'Sand Stream': 'Sand', 'Snow Warning': 'Snow', 'Orichalcum Pulse': 'Sun' }
+const TERRAIN_ABILITY: Record<string, Terrain> = { 'Electric Surge': 'Electric', 'Grassy Surge': 'Grassy', 'Psychic Surge': 'Psychic', 'Misty Surge': 'Misty', 'Hadron Engine': 'Electric' }
+
+/** 天候・フィールド未指定のとき、特性から自動で決める(攻撃側を優先=後出し想定) */
+export function autoConditions(attacker: PokemonSet, defender: PokemonSet, cond: Conditions): Conditions & { auto: string[] } {
+  const auto: string[] = []
+  const out: Conditions = { ...cond }
+  const abil = (p: PokemonSet) => p.ability ?? speciesById.get(p.speciesId)?.abilities[0] ?? ''
+  if (!cond.weather) {
+    const w = WEATHER_ABILITY[abil(attacker)] ?? WEATHER_ABILITY[abil(defender)]
+    if (w) { out.weather = w; auto.push('weather') }
+  }
+  if (!cond.terrain) {
+    const t = TERRAIN_ABILITY[abil(attacker)] ?? TERRAIN_ABILITY[abil(defender)]
+    if (t) { out.terrain = t; auto.push('terrain') }
+  }
+  return { ...out, auto }
+}
+
 /** 確定数の日本語表記 */
 export function koText(chance: number, n: number): string {
   if (!n) return ''

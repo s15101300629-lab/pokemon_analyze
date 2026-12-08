@@ -24,7 +24,8 @@
    "Overgrow",
    "Chlorophyll"
   ],
-  "weightkg": 100
+  "weightkg": 100,
+  "spriteId": 3
  },
  {
   "id": "venusaurmega",
@@ -50,7 +51,8 @@
   "abilities": [
    "Thick Fat"
   ],
-  "weightkg": 155.5
+  "weightkg": 155.5,
+  "spriteId": 10033
  },
  {
   "id": "charizard",
@@ -77,7 +79,8 @@
    "Blaze",
    "Solar Power"
   ],
-  "weightkg": 90.5
+  "weightkg": 90.5,
+  "spriteId": 6
  },
  {
   "id": "charizardmegax",
@@ -103,7 +106,8 @@
   "abilities": [
    "Tough Claws"
   ],
-  "weightkg": 110.5
+  "weightkg": 110.5,
+  "spriteId": 10034
  },
  {
   "id": "charizardmegay",
@@ -129,7 +133,8 @@
   "abilities": [
    "Drought"
   ],
-  "weightkg": 100.5
+  "weightkg": 100.5,
+  "spriteId": 10035
  },
  {
   "id": "blastoise",
@@ -155,7 +160,8 @@
    "Torrent",
    "Rain Dish"
   ],
-  "weightkg": 85.5
+  "weightkg": 85.5,
+  "spriteId": 9
  },
  {
   "id": "blastoisemega",
@@ -180,7 +186,8 @@
   "abilities": [
    "Mega Launcher"
   ],
-  "weightkg": 101.1
+  "weightkg": 101.1,
+  "spriteId": 10036
  },
  {
   "id": "beedrill",
@@ -207,7 +214,8 @@
    "Swarm",
    "Sniper"
   ],
-  "weightkg": 29.5
+  "weightkg": 29.5,
+  "spriteId": 15
  },
  {
   "id": "beedrillmega",
@@ -233,7 +241,8 @@
   "abilities": [
    "Adaptability"
   ],
-  "weightkg": 40.5
+  "weightkg": 40.5,
+  "spriteId": 10090
  },
  {
   "id": "pidgeot",
@@ -261,7 +270,8 @@
    "Tangled Feet",
    "Big Pecks"
   ],
-  "weightkg": 39.5
+  "weightkg": 39.5,
+  "spriteId": 18
  },
  {
   "id": "pidgeotmega",
@@ -287,7 +297,8 @@
   "abilities": [
    "No Guard"
   ],
-  "weightkg": 50.5
+  "weightkg": 50.5,
+  "spriteId": 10073
  },
  {
   "id": "arbok",
@@ -314,7 +325,8 @@
    "Shed Skin",
    "Unnerve"
   ],
-  "weightkg": 65
+  "weightkg": 65,
+  "spriteId": 24
  },
  {
   "id": "pikachu",
@@ -340,7 +352,8 @@
    "Static",
    "Lightning Rod"
   ],
-  "weightkg": 6
+  "weightkg": 6,
+  "spriteId": 25
  },
  {
   "id": "raichu",
@@ -366,7 +379,8 @@
    "Static",
    "Lightning Rod"
   ],
-  "weightkg": 30
+  "weightkg": 30,
+  "spriteId": 26
  },
  {
   "id": "raichualola",
@@ -392,7 +406,8 @@
   "abilities": [
    "Surge Surfer"
   ],
-  "weightkg": 21
+  "weightkg": 21,
+  "spriteId": 10100
  },
  {
   "id": "raichumegax",
@@ -417,7 +432,8 @@
   "abilities": [
    "Electric Surge"
   ],
-  "weightkg": 38
+  "weightkg": 38,
+  "spriteId": 10304
  },
  {
   "id": "raichumegay",
@@ -442,7 +458,8 @@
   "abilities": [
    "No Guard"
   ],
-  "weightkg": 26
+  "weightkg": 26,
+  "spriteId": 10305
  },
  {
   "id": "clefable",
@@ -469,7 +486,8 @@
    "Magic Guard",
    "Unaware"
   ],
-  "weightkg": 40
+  "weightkg": 40,
+  "spriteId": 36
  },
  {
   "id": "clefablemega",
@@ -495,7 +513,8 @@
   "abilities": [
    "Magic Bounce"
   ],
-  "weightkg": 42.3
+  "weightkg": 42.3,
+  "spriteId": 10278
  },
  {
   "id": "ninetales",
@@ -521,7 +540,8 @@
    "Flash Fire",
    "Drought"
   ],
-  "weightkg": 19.9
+  "weightkg": 19.9,
+  "spriteId": 38
  },
  {
   "id": "ninetalesalola",
@@ -548,7 +568,8 @@
    "Snow Cloak",
    "Snow Warning"
   ],
-  "weightkg": 19.9
+  "weightkg": 19.9,
+  "spriteId": 10104
  },
  {
   "id": "wigglytuff",
@@ -576,7 +597,8 @@
    "Competitive",
    "Frisk"
   ],
-  "weightkg": 12
+  "weightkg": 12,
+  "spriteId": 40
  },
  {
   "id": "vileplume",
@@ -603,7 +625,8 @@
    "Chlorophyll",
    "Effect Spore"
   ],
-  "weightkg": 18.6
+  "weightkg": 18.6,
+  "spriteId": 45
  },
  {
   "id": "persian",
@@ -630,7 +653,8 @@
    "Technician",
    "Unnerve"
   ],
-  "weightkg": 32
+  "weightkg": 32,
+  "spriteId": 53
  },
  {
   "id": "persianalola",
@@ -657,7 +681,8 @@
    "Technician",
    "Rattled"
   ],
-  "weightkg": 33
+  "weightkg": 33,
+  "spriteId": 10108
  },
  {
   "id": "arcanine",
@@ -684,7 +709,8 @@
    "Flash Fire",
    "Justified"
   ],
-  "weightkg": 155
+  "weightkg": 155,
+  "spriteId": 59
  },
  {
   "id": "arcaninehisui",
@@ -712,7 +738,8 @@
    "Flash Fire",
    "Rock Head"
   ],
-  "weightkg": 168
+  "weightkg": 168,
+  "spriteId": 10230
  },
  {
   "id": "alakazam",
@@ -739,7 +766,8 @@
    "Inner Focus",
    "Magic Guard"
   ],
-  "weightkg": 48
+  "weightkg": 48,
+  "spriteId": 65
  },
  {
   "id": "alakazammega",
@@ -764,7 +792,8 @@
   "abilities": [
    "Trace"
   ],
-  "weightkg": 48
+  "weightkg": 48,
+  "spriteId": 10037
  },
  {
   "id": "machamp",
@@ -791,7 +820,8 @@
    "No Guard",
    "Steadfast"
   ],
-  "weightkg": 130
+  "weightkg": 130,
+  "spriteId": 68
  },
  {
   "id": "victreebel",
@@ -818,7 +848,8 @@
    "Chlorophyll",
    "Gluttony"
   ],
-  "weightkg": 15.5
+  "weightkg": 15.5,
+  "spriteId": 71
  },
  {
   "id": "victreebelmega",
@@ -844,7 +875,8 @@
   "abilities": [
    "Innards Out"
   ],
-  "weightkg": 125.5
+  "weightkg": 125.5,
+  "spriteId": 10279
  },
  {
   "id": "slowbro",
@@ -872,7 +904,8 @@
    "Own Tempo",
    "Regenerator"
   ],
-  "weightkg": 78.5
+  "weightkg": 78.5,
+  "spriteId": 80
  },
  {
   "id": "slowbrogalar",
@@ -900,7 +933,8 @@
    "Own Tempo",
    "Regenerator"
   ],
-  "weightkg": 70.5
+  "weightkg": 70.5,
+  "spriteId": 10165
  },
  {
   "id": "slowbromega",
@@ -926,7 +960,8 @@
   "abilities": [
    "Shell Armor"
   ],
-  "weightkg": 120
+  "weightkg": 120,
+  "spriteId": 10071
  },
  {
   "id": "farfetchd",
@@ -954,7 +989,8 @@
    "Inner Focus",
    "Defiant"
   ],
-  "weightkg": 15
+  "weightkg": 15,
+  "spriteId": 83
  },
  {
   "id": "gengar",
@@ -980,7 +1016,8 @@
   "abilities": [
    "Cursed Body"
   ],
-  "weightkg": 40.5
+  "weightkg": 40.5,
+  "spriteId": 94
  },
  {
   "id": "gengarmega",
@@ -1006,7 +1043,8 @@
   "abilities": [
    "Shadow Tag"
   ],
-  "weightkg": 40.5
+  "weightkg": 40.5,
+  "spriteId": 10038
  },
  {
   "id": "kangaskhan",
@@ -1033,7 +1071,8 @@
    "Scrappy",
    "Inner Focus"
   ],
-  "weightkg": 80
+  "weightkg": 80,
+  "spriteId": 115
  },
  {
   "id": "kangaskhanmega",
@@ -1058,7 +1097,8 @@
   "abilities": [
    "Parental Bond"
   ],
-  "weightkg": 100
+  "weightkg": 100,
+  "spriteId": 10039
  },
  {
   "id": "starmie",
@@ -1086,7 +1126,8 @@
    "Natural Cure",
    "Analytic"
   ],
-  "weightkg": 80
+  "weightkg": 80,
+  "spriteId": 121
  },
  {
   "id": "starmiemega",
@@ -1112,7 +1153,8 @@
   "abilities": [
    "Huge Power"
   ],
-  "weightkg": 80
+  "weightkg": 80,
+  "spriteId": 10280
  },
  {
   "id": "mrmime",
@@ -1140,7 +1182,8 @@
    "Filter",
    "Technician"
   ],
-  "weightkg": 54.5
+  "weightkg": 54.5,
+  "spriteId": 122
  },
  {
   "id": "pinsir",
@@ -1167,7 +1210,8 @@
    "Mold Breaker",
    "Moxie"
   ],
-  "weightkg": 55
+  "weightkg": 55,
+  "spriteId": 127
  },
  {
   "id": "pinsirmega",
@@ -1193,7 +1237,8 @@
   "abilities": [
    "Aerilate"
   ],
-  "weightkg": 59
+  "weightkg": 59,
+  "spriteId": 10040
  },
  {
   "id": "tauros",
@@ -1220,7 +1265,8 @@
    "Anger Point",
    "Sheer Force"
   ],
-  "weightkg": 88.4
+  "weightkg": 88.4,
+  "spriteId": 128
  },
  {
   "id": "taurospaldeaaqua",
@@ -1248,7 +1294,8 @@
    "Anger Point",
    "Cud Chew"
   ],
-  "weightkg": 110
+  "weightkg": 110,
+  "spriteId": 10252
  },
  {
   "id": "taurospaldeablaze",
@@ -1276,7 +1323,8 @@
    "Anger Point",
    "Cud Chew"
   ],
-  "weightkg": 85
+  "weightkg": 85,
+  "spriteId": 10251
  },
  {
   "id": "taurospaldeacombat",
@@ -1303,7 +1351,8 @@
    "Anger Point",
    "Cud Chew"
   ],
-  "weightkg": 115
+  "weightkg": 115,
+  "spriteId": 10250
  },
  {
   "id": "gyarados",
@@ -1330,7 +1379,8 @@
    "Intimidate",
    "Moxie"
   ],
-  "weightkg": 235
+  "weightkg": 235,
+  "spriteId": 130
  },
  {
   "id": "gyaradosmega",
@@ -1356,7 +1406,8 @@
   "abilities": [
    "Mold Breaker"
   ],
-  "weightkg": 305
+  "weightkg": 305,
+  "spriteId": 10041
  },
  {
   "id": "ditto",
@@ -1382,7 +1433,8 @@
    "Limber",
    "Imposter"
   ],
-  "weightkg": 4
+  "weightkg": 4,
+  "spriteId": 132
  },
  {
   "id": "vaporeon",
@@ -1408,7 +1460,8 @@
    "Water Absorb",
    "Hydration"
   ],
-  "weightkg": 29
+  "weightkg": 29,
+  "spriteId": 134
  },
  {
   "id": "jolteon",
@@ -1434,7 +1487,8 @@
    "Volt Absorb",
    "Quick Feet"
   ],
-  "weightkg": 24.5
+  "weightkg": 24.5,
+  "spriteId": 135
  },
  {
   "id": "flareon",
@@ -1460,7 +1514,8 @@
    "Flash Fire",
    "Guts"
   ],
-  "weightkg": 25
+  "weightkg": 25,
+  "spriteId": 136
  },
  {
   "id": "aerodactyl",
@@ -1488,7 +1543,8 @@
    "Pressure",
    "Unnerve"
   ],
-  "weightkg": 59
+  "weightkg": 59,
+  "spriteId": 142
  },
  {
   "id": "aerodactylmega",
@@ -1514,7 +1570,8 @@
   "abilities": [
    "Tough Claws"
   ],
-  "weightkg": 79
+  "weightkg": 79,
+  "spriteId": 10042
  },
  {
   "id": "snorlax",
@@ -1541,7 +1598,8 @@
    "Thick Fat",
    "Gluttony"
   ],
-  "weightkg": 460
+  "weightkg": 460,
+  "spriteId": 143
  },
  {
   "id": "dragonite",
@@ -1568,7 +1626,8 @@
    "Inner Focus",
    "Multiscale"
   ],
-  "weightkg": 210
+  "weightkg": 210,
+  "spriteId": 149
  },
  {
   "id": "dragonitemega",
@@ -1594,7 +1653,8 @@
   "abilities": [
    "Multiscale"
   ],
-  "weightkg": 290
+  "weightkg": 290,
+  "spriteId": 10281
  },
  {
   "id": "meganium",
@@ -1620,7 +1680,8 @@
    "Overgrow",
    "Leaf Guard"
   ],
-  "weightkg": 100.5
+  "weightkg": 100.5,
+  "spriteId": 154
  },
  {
   "id": "meganiummega",
@@ -1646,7 +1707,8 @@
   "abilities": [
    "Mega Sol"
   ],
-  "weightkg": 201
+  "weightkg": 201,
+  "spriteId": 10282
  },
  {
   "id": "typhlosion",
@@ -1672,7 +1734,8 @@
    "Blaze",
    "Flash Fire"
   ],
-  "weightkg": 79.5
+  "weightkg": 79.5,
+  "spriteId": 157
  },
  {
   "id": "typhlosionhisui",
@@ -1699,7 +1762,8 @@
    "Blaze",
    "Frisk"
   ],
-  "weightkg": 69.8
+  "weightkg": 69.8,
+  "spriteId": 10233
  },
  {
   "id": "feraligatr",
@@ -1725,7 +1789,8 @@
    "Torrent",
    "Sheer Force"
   ],
-  "weightkg": 88.8
+  "weightkg": 88.8,
+  "spriteId": 160
  },
  {
   "id": "feraligatrmega",
@@ -1751,7 +1816,8 @@
   "abilities": [
    "Dragonize"
   ],
-  "weightkg": 108.8
+  "weightkg": 108.8,
+  "spriteId": 10283
  },
  {
   "id": "ariados",
@@ -1779,7 +1845,8 @@
    "Insomnia",
    "Sniper"
   ],
-  "weightkg": 33.5
+  "weightkg": 33.5,
+  "spriteId": 168
  },
  {
   "id": "ampharos",
@@ -1805,7 +1872,8 @@
    "Static",
    "Plus"
   ],
-  "weightkg": 61.5
+  "weightkg": 61.5,
+  "spriteId": 181
  },
  {
   "id": "ampharosmega",
@@ -1831,7 +1899,8 @@
   "abilities": [
    "Mold Breaker"
   ],
-  "weightkg": 61.5
+  "weightkg": 61.5,
+  "spriteId": 10045
  },
  {
   "id": "azumarill",
@@ -1859,7 +1928,8 @@
    "Huge Power",
    "Sap Sipper"
   ],
-  "weightkg": 28.5
+  "weightkg": 28.5,
+  "spriteId": 184
  },
  {
   "id": "politoed",
@@ -1886,7 +1956,8 @@
    "Damp",
    "Drizzle"
   ],
-  "weightkg": 33.9
+  "weightkg": 33.9,
+  "spriteId": 186
  },
  {
   "id": "espeon",
@@ -1912,7 +1983,8 @@
    "Synchronize",
    "Magic Bounce"
   ],
-  "weightkg": 26.5
+  "weightkg": 26.5,
+  "spriteId": 196
  },
  {
   "id": "umbreon",
@@ -1938,7 +2010,8 @@
    "Synchronize",
    "Inner Focus"
   ],
-  "weightkg": 27
+  "weightkg": 27,
+  "spriteId": 197
  },
  {
   "id": "slowking",
@@ -1966,7 +2039,8 @@
    "Own Tempo",
    "Regenerator"
   ],
-  "weightkg": 79.5
+  "weightkg": 79.5,
+  "spriteId": 199
  },
  {
   "id": "slowkinggalar",
@@ -1994,7 +2068,8 @@
    "Own Tempo",
    "Regenerator"
   ],
-  "weightkg": 79.5
+  "weightkg": 79.5,
+  "spriteId": 10172
  },
  {
   "id": "forretress",
@@ -2021,7 +2096,8 @@
    "Sturdy",
    "Overcoat"
   ],
-  "weightkg": 125.8
+  "weightkg": 125.8,
+  "spriteId": 205
  },
  {
   "id": "steelix",
@@ -2049,7 +2125,8 @@
    "Sturdy",
    "Sheer Force"
   ],
-  "weightkg": 400
+  "weightkg": 400,
+  "spriteId": 208
  },
  {
   "id": "steelixmega",
@@ -2075,7 +2152,8 @@
   "abilities": [
    "Sand Force"
   ],
-  "weightkg": 740
+  "weightkg": 740,
+  "spriteId": 10072
  },
  {
   "id": "qwilfish",
@@ -2103,7 +2181,8 @@
    "Swift Swim",
    "Intimidate"
   ],
-  "weightkg": 3.9
+  "weightkg": 3.9,
+  "spriteId": 211
  },
  {
   "id": "scizor",
@@ -2131,7 +2210,8 @@
    "Technician",
    "Light Metal"
   ],
-  "weightkg": 118
+  "weightkg": 118,
+  "spriteId": 212
  },
  {
   "id": "scizormega",
@@ -2157,7 +2237,8 @@
   "abilities": [
    "Technician"
   ],
-  "weightkg": 125
+  "weightkg": 125,
+  "spriteId": 10046
  },
  {
   "id": "heracross",
@@ -2185,7 +2266,8 @@
    "Guts",
    "Moxie"
   ],
-  "weightkg": 54
+  "weightkg": 54,
+  "spriteId": 214
  },
  {
   "id": "heracrossmega",
@@ -2211,7 +2293,8 @@
   "abilities": [
    "Skill Link"
   ],
-  "weightkg": 62.5
+  "weightkg": 62.5,
+  "spriteId": 10047
  },
  {
   "id": "skarmory",
@@ -2239,7 +2322,8 @@
    "Sturdy",
    "Weak Armor"
   ],
-  "weightkg": 50.5
+  "weightkg": 50.5,
+  "spriteId": 227
  },
  {
   "id": "skarmorymega",
@@ -2265,7 +2349,8 @@
   "abilities": [
    "Stalwart"
   ],
-  "weightkg": 40.4
+  "weightkg": 40.4,
+  "spriteId": 10284
  },
  {
   "id": "houndoom",
@@ -2293,7 +2378,8 @@
    "Flash Fire",
    "Unnerve"
   ],
-  "weightkg": 35
+  "weightkg": 35,
+  "spriteId": 229
  },
  {
   "id": "houndoommega",
@@ -2319,7 +2405,8 @@
   "abilities": [
    "Solar Power"
   ],
-  "weightkg": 49.5
+  "weightkg": 49.5,
+  "spriteId": 10048
  },
  {
   "id": "tyranitar",
@@ -2346,7 +2433,8 @@
    "Sand Stream",
    "Unnerve"
   ],
-  "weightkg": 202
+  "weightkg": 202,
+  "spriteId": 248
  },
  {
   "id": "tyranitarmega",
@@ -2372,7 +2460,8 @@
   "abilities": [
    "Sand Stream"
   ],
-  "weightkg": 255
+  "weightkg": 255,
+  "spriteId": 10049
  },
  {
   "id": "sceptile",
@@ -2398,7 +2487,8 @@
    "Overgrow",
    "Unburden"
   ],
-  "weightkg": 52.2
+  "weightkg": 52.2,
+  "spriteId": 254
  },
  {
   "id": "sceptilemega",
@@ -2424,7 +2514,8 @@
   "abilities": [
    "Lightning Rod"
   ],
-  "weightkg": 55.2
+  "weightkg": 55.2,
+  "spriteId": 10065
  },
  {
   "id": "blaziken",
@@ -2451,7 +2542,8 @@
    "Blaze",
    "Speed Boost"
   ],
-  "weightkg": 52
+  "weightkg": 52,
+  "spriteId": 257
  },
  {
   "id": "blazikenmega",
@@ -2477,7 +2569,8 @@
   "abilities": [
    "Speed Boost"
   ],
-  "weightkg": 52
+  "weightkg": 52,
+  "spriteId": 10050
  },
  {
   "id": "swampert",
@@ -2504,7 +2597,8 @@
    "Torrent",
    "Damp"
   ],
-  "weightkg": 81.9
+  "weightkg": 81.9,
+  "spriteId": 260
  },
  {
   "id": "swampertmega",
@@ -2530,7 +2624,8 @@
   "abilities": [
    "Swift Swim"
   ],
-  "weightkg": 102
+  "weightkg": 102,
+  "spriteId": 10064
  },
  {
   "id": "pelipper",
@@ -2558,7 +2653,8 @@
    "Drizzle",
    "Rain Dish"
   ],
-  "weightkg": 28
+  "weightkg": 28,
+  "spriteId": 279
  },
  {
   "id": "gardevoir",
@@ -2586,7 +2682,8 @@
    "Trace",
    "Telepathy"
   ],
-  "weightkg": 48.4
+  "weightkg": 48.4,
+  "spriteId": 282
  },
  {
   "id": "gardevoirmega",
@@ -2612,7 +2709,8 @@
   "abilities": [
    "Pixilate"
   ],
-  "weightkg": 48.4
+  "weightkg": 48.4,
+  "spriteId": 10051
  },
  {
   "id": "sableye",
@@ -2640,7 +2738,8 @@
    "Stall",
    "Prankster"
   ],
-  "weightkg": 11
+  "weightkg": 11,
+  "spriteId": 302
  },
  {
   "id": "sableyemega",
@@ -2666,7 +2765,8 @@
   "abilities": [
    "Magic Bounce"
   ],
-  "weightkg": 161
+  "weightkg": 161,
+  "spriteId": 10066
  },
  {
   "id": "mawile",
@@ -2694,7 +2794,8 @@
    "Intimidate",
    "Sheer Force"
   ],
-  "weightkg": 11.5
+  "weightkg": 11.5,
+  "spriteId": 303
  },
  {
   "id": "mawilemega",
@@ -2720,7 +2821,8 @@
   "abilities": [
    "Huge Power"
   ],
-  "weightkg": 23.5
+  "weightkg": 23.5,
+  "spriteId": 10052
  },
  {
   "id": "aggron",
@@ -2748,7 +2850,8 @@
    "Rock Head",
    "Heavy Metal"
   ],
-  "weightkg": 360
+  "weightkg": 360,
+  "spriteId": 306
  },
  {
   "id": "aggronmega",
@@ -2773,7 +2876,8 @@
   "abilities": [
    "Filter"
   ],
-  "weightkg": 395
+  "weightkg": 395,
+  "spriteId": 10053
  },
  {
   "id": "medicham",
@@ -2800,7 +2904,8 @@
    "Pure Power",
    "Telepathy"
   ],
-  "weightkg": 31.5
+  "weightkg": 31.5,
+  "spriteId": 308
  },
  {
   "id": "medichammega",
@@ -2826,7 +2931,8 @@
   "abilities": [
    "Pure Power"
   ],
-  "weightkg": 31.5
+  "weightkg": 31.5,
+  "spriteId": 10054
  },
  {
   "id": "manectric",
@@ -2853,7 +2959,8 @@
    "Lightning Rod",
    "Minus"
   ],
-  "weightkg": 40.2
+  "weightkg": 40.2,
+  "spriteId": 310
  },
  {
   "id": "manectricmega",
@@ -2878,7 +2985,8 @@
   "abilities": [
    "Intimidate"
   ],
-  "weightkg": 44
+  "weightkg": 44,
+  "spriteId": 10055
  },
  {
   "id": "swalot",
@@ -2905,7 +3013,8 @@
    "Sticky Hold",
    "Gluttony"
   ],
-  "weightkg": 80
+  "weightkg": 80,
+  "spriteId": 317
  },
  {
   "id": "sharpedo",
@@ -2932,7 +3041,8 @@
    "Rough Skin",
    "Speed Boost"
   ],
-  "weightkg": 88.8
+  "weightkg": 88.8,
+  "spriteId": 319
  },
  {
   "id": "sharpedomega",
@@ -2958,7 +3068,8 @@
   "abilities": [
    "Strong Jaw"
   ],
-  "weightkg": 130.3
+  "weightkg": 130.3,
+  "spriteId": 10070
  },
  {
   "id": "camerupt",
@@ -2986,7 +3097,8 @@
    "Solid Rock",
    "Anger Point"
   ],
-  "weightkg": 220
+  "weightkg": 220,
+  "spriteId": 323
  },
  {
   "id": "cameruptmega",
@@ -3012,7 +3124,8 @@
   "abilities": [
    "Sheer Force"
   ],
-  "weightkg": 320.5
+  "weightkg": 320.5,
+  "spriteId": 10087
  },
  {
   "id": "torkoal",
@@ -3039,7 +3152,8 @@
    "Drought",
    "Shell Armor"
   ],
-  "weightkg": 80.4
+  "weightkg": 80.4,
+  "spriteId": 324
  },
  {
   "id": "grumpig",
@@ -3066,7 +3180,8 @@
    "Own Tempo",
    "Gluttony"
   ],
-  "weightkg": 71.5
+  "weightkg": 71.5,
+  "spriteId": 326
  },
  {
   "id": "flygon",
@@ -3092,7 +3207,8 @@
   "abilities": [
    "Levitate"
   ],
-  "weightkg": 82
+  "weightkg": 82,
+  "spriteId": 330
  },
  {
   "id": "altaria",
@@ -3119,7 +3235,8 @@
    "Natural Cure",
    "Cloud Nine"
   ],
-  "weightkg": 20.6
+  "weightkg": 20.6,
+  "spriteId": 334
  },
  {
   "id": "altariamega",
@@ -3145,7 +3262,8 @@
   "abilities": [
    "Pixilate"
   ],
-  "weightkg": 20.6
+  "weightkg": 20.6,
+  "spriteId": 10067
  },
  {
   "id": "zangoose",
@@ -3171,7 +3289,8 @@
    "Immunity",
    "Toxic Boost"
   ],
-  "weightkg": 40.3
+  "weightkg": 40.3,
+  "spriteId": 335
  },
  {
   "id": "seviper",
@@ -3197,7 +3316,8 @@
    "Shed Skin",
    "Infiltrator"
   ],
-  "weightkg": 52.5
+  "weightkg": 52.5,
+  "spriteId": 336
  },
  {
   "id": "milotic",
@@ -3224,7 +3344,8 @@
    "Competitive",
    "Cute Charm"
   ],
-  "weightkg": 162
+  "weightkg": 162,
+  "spriteId": 350
  },
  {
   "id": "castform",
@@ -3249,7 +3370,8 @@
   "abilities": [
    "Forecast"
   ],
-  "weightkg": 0.8
+  "weightkg": 0.8,
+  "spriteId": 351
  },
  {
   "id": "castformrainy",
@@ -3274,7 +3396,8 @@
   "abilities": [
    "Forecast"
   ],
-  "weightkg": 0.8
+  "weightkg": 0.8,
+  "spriteId": 10014
  },
  {
   "id": "castformsnowy",
@@ -3299,7 +3422,8 @@
   "abilities": [
    "Forecast"
   ],
-  "weightkg": 0.8
+  "weightkg": 0.8,
+  "spriteId": 10015
  },
  {
   "id": "castformsunny",
@@ -3324,7 +3448,8 @@
   "abilities": [
    "Forecast"
   ],
-  "weightkg": 0.8
+  "weightkg": 0.8,
+  "spriteId": 10013
  },
  {
   "id": "kecleon",
@@ -3350,7 +3475,8 @@
    "Color Change",
    "Protean"
   ],
-  "weightkg": 22
+  "weightkg": 22,
+  "spriteId": 352
  },
  {
   "id": "banette",
@@ -3377,7 +3503,8 @@
    "Frisk",
    "Cursed Body"
   ],
-  "weightkg": 12.5
+  "weightkg": 12.5,
+  "spriteId": 354
  },
  {
   "id": "banettemega",
@@ -3402,7 +3529,8 @@
   "abilities": [
    "Prankster"
   ],
-  "weightkg": 13
+  "weightkg": 13,
+  "spriteId": 10056
  },
  {
   "id": "chimecho",
@@ -3427,7 +3555,8 @@
   "abilities": [
    "Levitate"
   ],
-  "weightkg": 1
+  "weightkg": 1,
+  "spriteId": 358
  },
  {
   "id": "chimechomega",
@@ -3453,7 +3582,8 @@
   "abilities": [
    "Levitate"
   ],
-  "weightkg": 8
+  "weightkg": 8,
+  "spriteId": 10306
  },
  {
   "id": "absol",
@@ -3480,7 +3610,8 @@
    "Super Luck",
    "Justified"
   ],
-  "weightkg": 47
+  "weightkg": 47,
+  "spriteId": 359
  },
  {
   "id": "absolmega",
@@ -3505,7 +3636,8 @@
   "abilities": [
    "Magic Bounce"
   ],
-  "weightkg": 49
+  "weightkg": 49,
+  "spriteId": 10057
  },
  {
   "id": "absolmegaz",
@@ -3531,7 +3663,8 @@
   "abilities": [
    "Sharpness"
   ],
-  "weightkg": 49
+  "weightkg": 49,
+  "spriteId": 10307
  },
  {
   "id": "glalie",
@@ -3558,7 +3691,8 @@
    "Ice Body",
    "Moody"
   ],
-  "weightkg": 256.5
+  "weightkg": 256.5,
+  "spriteId": 362
  },
  {
   "id": "glaliemega",
@@ -3583,7 +3717,8 @@
   "abilities": [
    "Refrigerate"
   ],
-  "weightkg": 350.2
+  "weightkg": 350.2,
+  "spriteId": 10074
  },
  {
   "id": "salamence",
@@ -3610,7 +3745,8 @@
    "Intimidate",
    "Moxie"
   ],
-  "weightkg": 102.6
+  "weightkg": 102.6,
+  "spriteId": 373
  },
  {
   "id": "salamencemega",
@@ -3636,7 +3772,8 @@
   "abilities": [
    "Aerilate"
   ],
-  "weightkg": 112.6
+  "weightkg": 112.6,
+  "spriteId": 10089
  },
  {
   "id": "metagross",
@@ -3663,7 +3800,8 @@
    "Clear Body",
    "Light Metal"
   ],
-  "weightkg": 550
+  "weightkg": 550,
+  "spriteId": 376
  },
  {
   "id": "metagrossmega",
@@ -3689,7 +3827,8 @@
   "abilities": [
    "Tough Claws"
   ],
-  "weightkg": 942.9
+  "weightkg": 942.9,
+  "spriteId": 10076
  },
  {
   "id": "regirock",
@@ -3715,7 +3854,8 @@
    "Clear Body",
    "Sturdy"
   ],
-  "weightkg": 230
+  "weightkg": 230,
+  "spriteId": 377
  },
  {
   "id": "regice",
@@ -3741,7 +3881,8 @@
    "Clear Body",
    "Ice Body"
   ],
-  "weightkg": 175
+  "weightkg": 175,
+  "spriteId": 378
  },
  {
   "id": "registeel",
@@ -3767,7 +3908,8 @@
    "Clear Body",
    "Light Metal"
   ],
-  "weightkg": 205
+  "weightkg": 205,
+  "spriteId": 379
  },
  {
   "id": "latias",
@@ -3793,7 +3935,8 @@
   "abilities": [
    "Levitate"
   ],
-  "weightkg": 40
+  "weightkg": 40,
+  "spriteId": 380
  },
  {
   "id": "latiasmega",
@@ -3819,7 +3962,8 @@
   "abilities": [
    "Levitate"
   ],
-  "weightkg": 52
+  "weightkg": 52,
+  "spriteId": 10062
  },
  {
   "id": "latios",
@@ -3845,7 +3989,8 @@
   "abilities": [
    "Levitate"
   ],
-  "weightkg": 60
+  "weightkg": 60,
+  "spriteId": 381
  },
  {
   "id": "latiosmega",
@@ -3871,7 +4016,8 @@
   "abilities": [
    "Levitate"
   ],
-  "weightkg": 70
+  "weightkg": 70,
+  "spriteId": 10063
  },
  {
   "id": "torterra",
@@ -3898,7 +4044,8 @@
    "Overgrow",
    "Shell Armor"
   ],
-  "weightkg": 310
+  "weightkg": 310,
+  "spriteId": 389
  },
  {
   "id": "infernape",
@@ -3925,7 +4072,8 @@
    "Blaze",
    "Iron Fist"
   ],
-  "weightkg": 55
+  "weightkg": 55,
+  "spriteId": 392
  },
  {
   "id": "empoleon",
@@ -3952,7 +4100,8 @@
    "Torrent",
    "Competitive"
   ],
-  "weightkg": 84.5
+  "weightkg": 84.5,
+  "spriteId": 395
  },
  {
   "id": "staraptor",
@@ -3979,7 +4128,8 @@
    "Intimidate",
    "Reckless"
   ],
-  "weightkg": 24.9
+  "weightkg": 24.9,
+  "spriteId": 398
  },
  {
   "id": "staraptormega",
@@ -4005,7 +4155,8 @@
   "abilities": [
    "Contrary"
   ],
-  "weightkg": 50
+  "weightkg": 50,
+  "spriteId": 10308
  },
  {
   "id": "luxray",
@@ -4032,7 +4183,8 @@
    "Intimidate",
    "Guts"
   ],
-  "weightkg": 42
+  "weightkg": 42,
+  "spriteId": 405
  },
  {
   "id": "roserade",
@@ -4060,7 +4212,8 @@
    "Poison Point",
    "Technician"
   ],
-  "weightkg": 14.5
+  "weightkg": 14.5,
+  "spriteId": 407
  },
  {
   "id": "rampardos",
@@ -4086,7 +4239,8 @@
    "Mold Breaker",
    "Sheer Force"
   ],
-  "weightkg": 102.5
+  "weightkg": 102.5,
+  "spriteId": 409
  },
  {
   "id": "bastiodon",
@@ -4113,7 +4267,8 @@
    "Sturdy",
    "Soundproof"
   ],
-  "weightkg": 149.5
+  "weightkg": 149.5,
+  "spriteId": 411
  },
  {
   "id": "lopunny",
@@ -4140,7 +4295,8 @@
    "Klutz",
    "Limber"
   ],
-  "weightkg": 33.3
+  "weightkg": 33.3,
+  "spriteId": 428
  },
  {
   "id": "lopunnymega",
@@ -4166,7 +4322,8 @@
   "abilities": [
    "Scrappy"
   ],
-  "weightkg": 28.3
+  "weightkg": 28.3,
+  "spriteId": 10088
  },
  {
   "id": "spiritomb",
@@ -4193,7 +4350,8 @@
    "Pressure",
    "Infiltrator"
   ],
-  "weightkg": 108
+  "weightkg": 108,
+  "spriteId": 442
  },
  {
   "id": "garchomp",
@@ -4220,7 +4378,8 @@
    "Sand Veil",
    "Rough Skin"
   ],
-  "weightkg": 95
+  "weightkg": 95,
+  "spriteId": 445
  },
  {
   "id": "garchompmega",
@@ -4246,7 +4405,8 @@
   "abilities": [
    "Sand Force"
   ],
-  "weightkg": 95
+  "weightkg": 95,
+  "spriteId": 10058
  },
  {
   "id": "garchompmegaz",
@@ -4271,7 +4431,8 @@
   "abilities": [
    "Levitate"
   ],
-  "weightkg": 99
+  "weightkg": 99,
+  "spriteId": 10309
  },
  {
   "id": "lucario",
@@ -4299,7 +4460,8 @@
    "Inner Focus",
    "Justified"
   ],
-  "weightkg": 54
+  "weightkg": 54,
+  "spriteId": 448
  },
  {
   "id": "lucariomega",
@@ -4325,7 +4487,8 @@
   "abilities": [
    "Adaptability"
   ],
-  "weightkg": 57.5
+  "weightkg": 57.5,
+  "spriteId": 10059
  },
  {
   "id": "lucariomegaz",
@@ -4351,7 +4514,8 @@
   "abilities": [
    "Aura Guard"
   ],
-  "weightkg": 49.4
+  "weightkg": 49.4,
+  "spriteId": 10310
  },
  {
   "id": "hippowdon",
@@ -4377,7 +4541,8 @@
    "Sand Stream",
    "Sand Force"
   ],
-  "weightkg": 300
+  "weightkg": 300,
+  "spriteId": 450
  },
  {
   "id": "toxicroak",
@@ -4405,7 +4570,8 @@
    "Dry Skin",
    "Poison Touch"
   ],
-  "weightkg": 44.4
+  "weightkg": 44.4,
+  "spriteId": 454
  },
  {
   "id": "abomasnow",
@@ -4432,7 +4598,8 @@
    "Snow Warning",
    "Soundproof"
   ],
-  "weightkg": 135.5
+  "weightkg": 135.5,
+  "spriteId": 460
  },
  {
   "id": "abomasnowmega",
@@ -4458,7 +4625,8 @@
   "abilities": [
    "Snow Warning"
   ],
-  "weightkg": 185
+  "weightkg": 185,
+  "spriteId": 10060
  },
  {
   "id": "weavile",
@@ -4485,7 +4653,8 @@
    "Pressure",
    "Pickpocket"
   ],
-  "weightkg": 34
+  "weightkg": 34,
+  "spriteId": 461
  },
  {
   "id": "rhyperior",
@@ -4513,7 +4682,8 @@
    "Solid Rock",
    "Reckless"
   ],
-  "weightkg": 282.8
+  "weightkg": 282.8,
+  "spriteId": 464
  },
  {
   "id": "leafeon",
@@ -4539,7 +4709,8 @@
    "Leaf Guard",
    "Chlorophyll"
   ],
-  "weightkg": 25.5
+  "weightkg": 25.5,
+  "spriteId": 470
  },
  {
   "id": "glaceon",
@@ -4565,7 +4736,8 @@
    "Snow Cloak",
    "Ice Body"
   ],
-  "weightkg": 25.9
+  "weightkg": 25.9,
+  "spriteId": 471
  },
  {
   "id": "gliscor",
@@ -4593,7 +4765,8 @@
    "Sand Veil",
    "Poison Heal"
   ],
-  "weightkg": 42.5
+  "weightkg": 42.5,
+  "spriteId": 472
  },
  {
   "id": "mamoswine",
@@ -4621,7 +4794,8 @@
    "Snow Cloak",
    "Thick Fat"
   ],
-  "weightkg": 291
+  "weightkg": 291,
+  "spriteId": 473
  },
  {
   "id": "porygonz",
@@ -4648,7 +4822,8 @@
    "Download",
    "Analytic"
   ],
-  "weightkg": 34
+  "weightkg": 34,
+  "spriteId": 474
  },
  {
   "id": "gallade",
@@ -4676,7 +4851,8 @@
    "Sharpness",
    "Justified"
   ],
-  "weightkg": 52
+  "weightkg": 52,
+  "spriteId": 475
  },
  {
   "id": "gallademega",
@@ -4702,7 +4878,8 @@
   "abilities": [
    "Inner Focus"
   ],
-  "weightkg": 56.4
+  "weightkg": 56.4,
+  "spriteId": 10068
  },
  {
   "id": "froslass",
@@ -4729,7 +4906,8 @@
    "Snow Cloak",
    "Cursed Body"
   ],
-  "weightkg": 26.6
+  "weightkg": 26.6,
+  "spriteId": 478
  },
  {
   "id": "froslassmega",
@@ -4755,7 +4933,8 @@
   "abilities": [
    "Snow Warning"
   ],
-  "weightkg": 29.6
+  "weightkg": 29.6,
+  "spriteId": 10285
  },
  {
   "id": "rotom",
@@ -4781,7 +4960,8 @@
   "abilities": [
    "Levitate"
   ],
-  "weightkg": 0.3
+  "weightkg": 0.3,
+  "spriteId": 479
  },
  {
   "id": "rotomfan",
@@ -4807,7 +4987,8 @@
   "abilities": [
    "Levitate"
   ],
-  "weightkg": 0.3
+  "weightkg": 0.3,
+  "spriteId": 10011
  },
  {
   "id": "rotomfrost",
@@ -4833,7 +5014,8 @@
   "abilities": [
    "Levitate"
   ],
-  "weightkg": 0.3
+  "weightkg": 0.3,
+  "spriteId": 10010
  },
  {
   "id": "rotomheat",
@@ -4859,7 +5041,8 @@
   "abilities": [
    "Levitate"
   ],
-  "weightkg": 0.3
+  "weightkg": 0.3,
+  "spriteId": 10008
  },
  {
   "id": "rotommow",
@@ -4885,7 +5068,8 @@
   "abilities": [
    "Levitate"
   ],
-  "weightkg": 0.3
+  "weightkg": 0.3,
+  "spriteId": 10012
  },
  {
   "id": "rotomwash",
@@ -4911,7 +5095,8 @@
   "abilities": [
    "Levitate"
   ],
-  "weightkg": 0.3
+  "weightkg": 0.3,
+  "spriteId": 10009
  },
  {
   "id": "heatran",
@@ -4938,7 +5123,8 @@
    "Flash Fire",
    "Flame Body"
   ],
-  "weightkg": 430
+  "weightkg": 430,
+  "spriteId": 485
  },
  {
   "id": "heatranmega",
@@ -4964,7 +5150,8 @@
   "abilities": [
    "Water Compaction"
   ],
-  "weightkg": 570
+  "weightkg": 570,
+  "spriteId": 10311
  },
  {
   "id": "regigigas",
@@ -4989,7 +5176,8 @@
   "abilities": [
    "Slow Start"
   ],
-  "weightkg": 420
+  "weightkg": 420,
+  "spriteId": 486
  },
  {
   "id": "serperior",
@@ -5015,7 +5203,8 @@
    "Overgrow",
    "Contrary"
   ],
-  "weightkg": 63
+  "weightkg": 63,
+  "spriteId": 497
  },
  {
   "id": "emboar",
@@ -5042,7 +5231,8 @@
    "Blaze",
    "Reckless"
   ],
-  "weightkg": 150
+  "weightkg": 150,
+  "spriteId": 500
  },
  {
   "id": "emboarmega",
@@ -5068,7 +5258,8 @@
   "abilities": [
    "Mold Breaker"
   ],
-  "weightkg": 180.3
+  "weightkg": 180.3,
+  "spriteId": 10286
  },
  {
   "id": "samurott",
@@ -5094,7 +5285,8 @@
    "Torrent",
    "Shell Armor"
   ],
-  "weightkg": 94.6
+  "weightkg": 94.6,
+  "spriteId": 503
  },
  {
   "id": "samurotthisui",
@@ -5121,7 +5313,8 @@
    "Torrent",
    "Sharpness"
   ],
-  "weightkg": 58.2
+  "weightkg": 58.2,
+  "spriteId": 10236
  },
  {
   "id": "watchog",
@@ -5148,7 +5341,8 @@
    "Keen Eye",
    "Analytic"
   ],
-  "weightkg": 27
+  "weightkg": 27,
+  "spriteId": 505
  },
  {
   "id": "liepard",
@@ -5175,7 +5369,8 @@
    "Unburden",
    "Prankster"
   ],
-  "weightkg": 37.5
+  "weightkg": 37.5,
+  "spriteId": 510
  },
  {
   "id": "simisage",
@@ -5201,7 +5396,8 @@
    "Gluttony",
    "Overgrow"
   ],
-  "weightkg": 30.5
+  "weightkg": 30.5,
+  "spriteId": 512
  },
  {
   "id": "simisear",
@@ -5227,7 +5423,8 @@
    "Gluttony",
    "Blaze"
   ],
-  "weightkg": 28
+  "weightkg": 28,
+  "spriteId": 514
  },
  {
   "id": "simipour",
@@ -5253,7 +5450,8 @@
    "Gluttony",
    "Torrent"
   ],
-  "weightkg": 29
+  "weightkg": 29,
+  "spriteId": 516
  },
  {
   "id": "musharna",
@@ -5280,7 +5478,8 @@
    "Synchronize",
    "Telepathy"
   ],
-  "weightkg": 60.5
+  "weightkg": 60.5,
+  "spriteId": 518
  },
  {
   "id": "excadrill",
@@ -5308,7 +5507,8 @@
    "Sand Force",
    "Mold Breaker"
   ],
-  "weightkg": 40.4
+  "weightkg": 40.4,
+  "spriteId": 530
  },
  {
   "id": "excadrillmega",
@@ -5334,7 +5534,8 @@
   "abilities": [
    "Piercing Drill"
   ],
-  "weightkg": 60
+  "weightkg": 60,
+  "spriteId": 10287
  },
  {
   "id": "audino",
@@ -5361,7 +5562,8 @@
    "Regenerator",
    "Klutz"
   ],
-  "weightkg": 31
+  "weightkg": 31,
+  "spriteId": 531
  },
  {
   "id": "audinomega",
@@ -5387,7 +5589,8 @@
   "abilities": [
    "Healer"
   ],
-  "weightkg": 32
+  "weightkg": 32,
+  "spriteId": 10069
  },
  {
   "id": "conkeldurr",
@@ -5414,7 +5617,8 @@
    "Sheer Force",
    "Iron Fist"
   ],
-  "weightkg": 87
+  "weightkg": 87,
+  "spriteId": 534
  },
  {
   "id": "scolipede",
@@ -5442,7 +5646,8 @@
    "Swarm",
    "Speed Boost"
   ],
-  "weightkg": 200.5
+  "weightkg": 200.5,
+  "spriteId": 545
  },
  {
   "id": "scolipedemega",
@@ -5468,7 +5673,8 @@
   "abilities": [
    "Shell Armor"
   ],
-  "weightkg": 230.5
+  "weightkg": 230.5,
+  "spriteId": 10288
  },
  {
   "id": "whimsicott",
@@ -5496,7 +5702,8 @@
    "Infiltrator",
    "Chlorophyll"
   ],
-  "weightkg": 6.6
+  "weightkg": 6.6,
+  "spriteId": 547
  },
  {
   "id": "krookodile",
@@ -5524,7 +5731,8 @@
    "Moxie",
    "Anger Point"
   ],
-  "weightkg": 96.3
+  "weightkg": 96.3,
+  "spriteId": 553
  },
  {
   "id": "scrafty",
@@ -5552,7 +5760,8 @@
    "Moxie",
    "Intimidate"
   ],
-  "weightkg": 30
+  "weightkg": 30,
+  "spriteId": 560
  },
  {
   "id": "scraftymega",
@@ -5578,7 +5787,8 @@
   "abilities": [
    "Intimidate"
   ],
-  "weightkg": 31
+  "weightkg": 31,
+  "spriteId": 10289
  },
  {
   "id": "cofagrigus",
@@ -5603,7 +5813,8 @@
   "abilities": [
    "Mummy"
   ],
-  "weightkg": 76.5
+  "weightkg": 76.5,
+  "spriteId": 563
  },
  {
   "id": "garbodor",
@@ -5630,7 +5841,8 @@
    "Weak Armor",
    "Aftermath"
   ],
-  "weightkg": 107.3
+  "weightkg": 107.3,
+  "spriteId": 569
  },
  {
   "id": "zoroark",
@@ -5655,7 +5867,8 @@
   "abilities": [
    "Illusion"
   ],
-  "weightkg": 81.1
+  "weightkg": 81.1,
+  "spriteId": 571
  },
  {
   "id": "zoroarkhisui",
@@ -5681,7 +5894,8 @@
   "abilities": [
    "Illusion"
   ],
-  "weightkg": 73
+  "weightkg": 73,
+  "spriteId": 10239
  },
  {
   "id": "reuniclus",
@@ -5708,7 +5922,8 @@
    "Magic Guard",
    "Regenerator"
   ],
-  "weightkg": 20.1
+  "weightkg": 20.1,
+  "spriteId": 579
  },
  {
   "id": "vanilluxe",
@@ -5735,7 +5950,8 @@
    "Snow Warning",
    "Weak Armor"
   ],
-  "weightkg": 57.5
+  "weightkg": 57.5,
+  "spriteId": 584
  },
  {
   "id": "emolga",
@@ -5762,7 +5978,8 @@
    "Static",
    "Motor Drive"
   ],
-  "weightkg": 5
+  "weightkg": 5,
+  "spriteId": 587
  },
  {
   "id": "eelektross",
@@ -5787,7 +6004,8 @@
   "abilities": [
    "Levitate"
   ],
-  "weightkg": 80.5
+  "weightkg": 80.5,
+  "spriteId": 604
  },
  {
   "id": "eelektrossmega",
@@ -5812,7 +6030,8 @@
   "abilities": [
    "Eelevate"
   ],
-  "weightkg": 180
+  "weightkg": 180,
+  "spriteId": 10290
  },
  {
   "id": "chandelure",
@@ -5840,7 +6059,8 @@
    "Flame Body",
    "Infiltrator"
   ],
-  "weightkg": 34.3
+  "weightkg": 34.3,
+  "spriteId": 609
  },
  {
   "id": "chandeluremega",
@@ -5866,7 +6086,8 @@
   "abilities": [
    "Infiltrator"
   ],
-  "weightkg": 69.6
+  "weightkg": 69.6,
+  "spriteId": 10291
  },
  {
   "id": "beartic",
@@ -5893,7 +6114,8 @@
    "Slush Rush",
    "Swift Swim"
   ],
-  "weightkg": 260
+  "weightkg": 260,
+  "spriteId": 614
  },
  {
   "id": "cryogonal",
@@ -5918,7 +6140,8 @@
   "abilities": [
    "Levitate"
   ],
-  "weightkg": 148
+  "weightkg": 148,
+  "spriteId": 615
  },
  {
   "id": "stunfisk",
@@ -5946,7 +6169,8 @@
    "Limber",
    "Sand Veil"
   ],
-  "weightkg": 11
+  "weightkg": 11,
+  "spriteId": 618
  },
  {
   "id": "stunfiskgalar",
@@ -5972,7 +6196,8 @@
   "abilities": [
    "Mimicry"
   ],
-  "weightkg": 20.5
+  "weightkg": 20.5,
+  "spriteId": 10180
  },
  {
   "id": "golurk",
@@ -6000,7 +6225,8 @@
    "Klutz",
    "No Guard"
   ],
-  "weightkg": 330
+  "weightkg": 330,
+  "spriteId": 623
  },
  {
   "id": "golurkmega",
@@ -6026,7 +6252,8 @@
   "abilities": [
    "Unseen Fist"
   ],
-  "weightkg": 330
+  "weightkg": 330,
+  "spriteId": 10313
  },
  {
   "id": "hydreigon",
@@ -6052,7 +6279,8 @@
   "abilities": [
    "Levitate"
   ],
-  "weightkg": 160
+  "weightkg": 160,
+  "spriteId": 635
  },
  {
   "id": "volcarona",
@@ -6079,7 +6307,8 @@
    "Flame Body",
    "Swarm"
   ],
-  "weightkg": 46
+  "weightkg": 46,
+  "spriteId": 637
  },
  {
   "id": "cobalion",
@@ -6105,7 +6334,8 @@
   "abilities": [
    "Justified"
   ],
-  "weightkg": 250
+  "weightkg": 250,
+  "spriteId": 638
  },
  {
   "id": "terrakion",
@@ -6131,7 +6361,8 @@
   "abilities": [
    "Justified"
   ],
-  "weightkg": 260
+  "weightkg": 260,
+  "spriteId": 639
  },
  {
   "id": "virizion",
@@ -6157,7 +6388,8 @@
   "abilities": [
    "Justified"
   ],
-  "weightkg": 200
+  "weightkg": 200,
+  "spriteId": 640
  },
  {
   "id": "chesnaught",
@@ -6184,7 +6416,8 @@
    "Overgrow",
    "Bulletproof"
   ],
-  "weightkg": 90
+  "weightkg": 90,
+  "spriteId": 652
  },
  {
   "id": "chesnaughtmega",
@@ -6210,7 +6443,8 @@
   "abilities": [
    "Bulletproof"
   ],
-  "weightkg": 90
+  "weightkg": 90,
+  "spriteId": 10292
  },
  {
   "id": "delphox",
@@ -6237,7 +6471,8 @@
    "Blaze",
    "Magician"
   ],
-  "weightkg": 39
+  "weightkg": 39,
+  "spriteId": 655
  },
  {
   "id": "delphoxmega",
@@ -6263,7 +6498,8 @@
   "abilities": [
    "Levitate"
   ],
-  "weightkg": 39
+  "weightkg": 39,
+  "spriteId": 10293
  },
  {
   "id": "greninja",
@@ -6291,7 +6527,8 @@
    "Protean",
    "Battle Bond"
   ],
-  "weightkg": 40
+  "weightkg": 40,
+  "spriteId": 658
  },
  {
   "id": "greninjabond",
@@ -6317,7 +6554,8 @@
   "abilities": [
    "Battle Bond"
   ],
-  "weightkg": 40
+  "weightkg": 40,
+  "spriteId": 10116
  },
  {
   "id": "greninjamega",
@@ -6343,7 +6581,8 @@
   "abilities": [
    "Protean"
   ],
-  "weightkg": 40
+  "weightkg": 40,
+  "spriteId": 10294
  },
  {
   "id": "diggersby",
@@ -6371,7 +6610,8 @@
    "Cheek Pouch",
    "Huge Power"
   ],
-  "weightkg": 42.4
+  "weightkg": 42.4,
+  "spriteId": 660
  },
  {
   "id": "talonflame",
@@ -6398,7 +6638,8 @@
    "Flame Body",
    "Gale Wings"
   ],
-  "weightkg": 24.5
+  "weightkg": 24.5,
+  "spriteId": 663
  },
  {
   "id": "vivillon",
@@ -6426,7 +6667,8 @@
    "Compound Eyes",
    "Friend Guard"
   ],
-  "weightkg": 17
+  "weightkg": 17,
+  "spriteId": 666
  },
  {
   "id": "pyroar",
@@ -6454,7 +6696,8 @@
    "Unnerve",
    "Moxie"
   ],
-  "weightkg": 81.5
+  "weightkg": 81.5,
+  "spriteId": 668
  },
  {
   "id": "pyroarmega",
@@ -6480,7 +6723,8 @@
   "abilities": [
    "Fire Mane"
   ],
-  "weightkg": 93.3
+  "weightkg": 93.3,
+  "spriteId": 10295
  },
  {
   "id": "floetteeternal",
@@ -6506,7 +6750,8 @@
    "Flower Veil",
    "Symbiosis"
   ],
-  "weightkg": 0.9
+  "weightkg": 0.9,
+  "spriteId": 10061
  },
  {
   "id": "floettemega",
@@ -6531,7 +6776,8 @@
   "abilities": [
    "Fairy Aura"
   ],
-  "weightkg": 100.8
+  "weightkg": 100.8,
+  "spriteId": 10296
  },
  {
   "id": "florges",
@@ -6557,7 +6803,8 @@
    "Flower Veil",
    "Symbiosis"
   ],
-  "weightkg": 10
+  "weightkg": 10,
+  "spriteId": 671
  },
  {
   "id": "gogoat",
@@ -6583,7 +6830,8 @@
    "Sap Sipper",
    "Grass Pelt"
   ],
-  "weightkg": 91
+  "weightkg": 91,
+  "spriteId": 673
  },
  {
   "id": "pangoro",
@@ -6611,7 +6859,8 @@
    "Mold Breaker",
    "Scrappy"
   ],
-  "weightkg": 136
+  "weightkg": 136,
+  "spriteId": 675
  },
  {
   "id": "furfrou",
@@ -6636,7 +6885,8 @@
   "abilities": [
    "Fur Coat"
   ],
-  "weightkg": 28
+  "weightkg": 28,
+  "spriteId": 676
  },
  {
   "id": "meowstic",
@@ -6663,7 +6913,8 @@
    "Infiltrator",
    "Prankster"
   ],
-  "weightkg": 8.5
+  "weightkg": 8.5,
+  "spriteId": 678
  },
  {
   "id": "meowsticfmega",
@@ -6688,7 +6939,8 @@
   "abilities": [
    "Trace"
   ],
-  "weightkg": 10.1
+  "weightkg": 10.1,
+  "spriteId": 10326
  },
  {
   "id": "meowsticmmega",
@@ -6713,7 +6965,8 @@
   "abilities": [
    "Trace"
   ],
-  "weightkg": 10.1
+  "weightkg": 10.1,
+  "spriteId": 10314
  },
  {
   "id": "aegislash",
@@ -6739,7 +6992,8 @@
   "abilities": [
    "Stance Change"
   ],
-  "weightkg": 53
+  "weightkg": 53,
+  "spriteId": 681
  },
  {
   "id": "aegislashblade",
@@ -6765,7 +7019,8 @@
   "abilities": [
    "Stance Change"
   ],
-  "weightkg": 53
+  "weightkg": 53,
+  "spriteId": 10026
  },
  {
   "id": "aromatisse",
@@ -6791,7 +7046,8 @@
    "Healer",
    "Aroma Veil"
   ],
-  "weightkg": 15.5
+  "weightkg": 15.5,
+  "spriteId": 683
  },
  {
   "id": "slurpuff",
@@ -6817,7 +7073,8 @@
    "Sweet Veil",
    "Unburden"
   ],
-  "weightkg": 5
+  "weightkg": 5,
+  "spriteId": 685
  },
  {
   "id": "malamar",
@@ -6845,7 +7102,8 @@
    "Suction Cups",
    "Infiltrator"
   ],
-  "weightkg": 47
+  "weightkg": 47,
+  "spriteId": 687
  },
  {
   "id": "malamarmega",
@@ -6871,7 +7129,8 @@
   "abilities": [
    "Contrary"
   ],
-  "weightkg": 69.8
+  "weightkg": 69.8,
+  "spriteId": 10297
  },
  {
   "id": "barbaracle",
@@ -6899,7 +7158,8 @@
    "Sniper",
    "Pickpocket"
   ],
-  "weightkg": 96
+  "weightkg": 96,
+  "spriteId": 689
  },
  {
   "id": "barbaraclemega",
@@ -6925,7 +7185,8 @@
   "abilities": [
    "Tough Claws"
   ],
-  "weightkg": 100
+  "weightkg": 100,
+  "spriteId": 10298
  },
  {
   "id": "dragalge",
@@ -6953,7 +7214,8 @@
    "Poison Touch",
    "Adaptability"
   ],
-  "weightkg": 81.5
+  "weightkg": 81.5,
+  "spriteId": 691
  },
  {
   "id": "dragalgemega",
@@ -6979,7 +7241,8 @@
   "abilities": [
    "Regenerator"
   ],
-  "weightkg": 100.3
+  "weightkg": 100.3,
+  "spriteId": 10299
  },
  {
   "id": "clawitzer",
@@ -7004,7 +7267,8 @@
   "abilities": [
    "Mega Launcher"
   ],
-  "weightkg": 35.3
+  "weightkg": 35.3,
+  "spriteId": 693
  },
  {
   "id": "heliolisk",
@@ -7032,7 +7296,8 @@
    "Sand Veil",
    "Solar Power"
   ],
-  "weightkg": 21
+  "weightkg": 21,
+  "spriteId": 695
  },
  {
   "id": "tyrantrum",
@@ -7059,7 +7324,8 @@
    "Strong Jaw",
    "Rock Head"
   ],
-  "weightkg": 270
+  "weightkg": 270,
+  "spriteId": 697
  },
  {
   "id": "aurorus",
@@ -7086,7 +7352,8 @@
    "Refrigerate",
    "Snow Warning"
   ],
-  "weightkg": 225
+  "weightkg": 225,
+  "spriteId": 699
  },
  {
   "id": "sylveon",
@@ -7112,7 +7379,8 @@
    "Cute Charm",
    "Pixilate"
   ],
-  "weightkg": 23.5
+  "weightkg": 23.5,
+  "spriteId": 700
  },
  {
   "id": "hawlucha",
@@ -7140,7 +7408,8 @@
    "Unburden",
    "Mold Breaker"
   ],
-  "weightkg": 21.5
+  "weightkg": 21.5,
+  "spriteId": 701
  },
  {
   "id": "hawluchamega",
@@ -7166,7 +7435,8 @@
   "abilities": [
    "No Guard"
   ],
-  "weightkg": 25
+  "weightkg": 25,
+  "spriteId": 10300
  },
  {
   "id": "dedenne",
@@ -7194,7 +7464,8 @@
    "Pickup",
    "Plus"
   ],
-  "weightkg": 2.2
+  "weightkg": 2.2,
+  "spriteId": 702
  },
  {
   "id": "goodra",
@@ -7221,7 +7492,8 @@
    "Hydration",
    "Gooey"
   ],
-  "weightkg": 150.5
+  "weightkg": 150.5,
+  "spriteId": 706
  },
  {
   "id": "goodrahisui",
@@ -7249,7 +7521,8 @@
    "Shell Armor",
    "Gooey"
   ],
-  "weightkg": 334.1
+  "weightkg": 334.1,
+  "spriteId": 10242
  },
  {
   "id": "klefki",
@@ -7276,7 +7549,8 @@
    "Prankster",
    "Magician"
   ],
-  "weightkg": 3
+  "weightkg": 3,
+  "spriteId": 707
  },
  {
   "id": "trevenant",
@@ -7304,7 +7578,8 @@
    "Frisk",
    "Harvest"
   ],
-  "weightkg": 71
+  "weightkg": 71,
+  "spriteId": 709
  },
  {
   "id": "gourgeist",
@@ -7332,7 +7607,8 @@
    "Frisk",
    "Insomnia"
   ],
-  "weightkg": 12.5
+  "weightkg": 12.5,
+  "spriteId": 711
  },
  {
   "id": "gourgeistlarge",
@@ -7360,7 +7636,8 @@
    "Frisk",
    "Insomnia"
   ],
-  "weightkg": 14
+  "weightkg": 14,
+  "spriteId": 10031
  },
  {
   "id": "gourgeistsmall",
@@ -7388,7 +7665,8 @@
    "Frisk",
    "Insomnia"
   ],
-  "weightkg": 9.5
+  "weightkg": 9.5,
+  "spriteId": 10030
  },
  {
   "id": "gourgeistsuper",
@@ -7416,7 +7694,8 @@
    "Frisk",
    "Insomnia"
   ],
-  "weightkg": 39
+  "weightkg": 39,
+  "spriteId": 10032
  },
  {
   "id": "avalugg",
@@ -7443,7 +7722,8 @@
    "Ice Body",
    "Sturdy"
   ],
-  "weightkg": 505
+  "weightkg": 505,
+  "spriteId": 713
  },
  {
   "id": "avalugghisui",
@@ -7471,7 +7751,8 @@
    "Ice Body",
    "Sturdy"
   ],
-  "weightkg": 262.4
+  "weightkg": 262.4,
+  "spriteId": 10243
  },
  {
   "id": "noivern",
@@ -7499,7 +7780,8 @@
    "Infiltrator",
    "Telepathy"
   ],
-  "weightkg": 85
+  "weightkg": 85,
+  "spriteId": 715
  },
  {
   "id": "decidueye",
@@ -7526,7 +7808,8 @@
    "Overgrow",
    "Long Reach"
   ],
-  "weightkg": 36.6
+  "weightkg": 36.6,
+  "spriteId": 724
  },
  {
   "id": "decidueyehisui",
@@ -7553,7 +7836,8 @@
    "Overgrow",
    "Scrappy"
   ],
-  "weightkg": 37
+  "weightkg": 37,
+  "spriteId": 10244
  },
  {
   "id": "incineroar",
@@ -7580,7 +7864,8 @@
    "Blaze",
    "Intimidate"
   ],
-  "weightkg": 83
+  "weightkg": 83,
+  "spriteId": 727
  },
  {
   "id": "primarina",
@@ -7607,7 +7892,8 @@
    "Torrent",
    "Liquid Voice"
   ],
-  "weightkg": 44
+  "weightkg": 44,
+  "spriteId": 730
  },
  {
   "id": "toucannon",
@@ -7635,7 +7921,8 @@
    "Skill Link",
    "Sheer Force"
   ],
-  "weightkg": 26
+  "weightkg": 26,
+  "spriteId": 733
  },
  {
   "id": "crabominable",
@@ -7663,7 +7950,8 @@
    "Iron Fist",
    "Anger Point"
   ],
-  "weightkg": 180
+  "weightkg": 180,
+  "spriteId": 740
  },
  {
   "id": "crabominablemega",
@@ -7689,7 +7977,8 @@
   "abilities": [
    "Iron Fist"
   ],
-  "weightkg": 252.8
+  "weightkg": 252.8,
+  "spriteId": 10315
  },
  {
   "id": "lycanroc",
@@ -7716,7 +8005,8 @@
    "Sand Rush",
    "Steadfast"
   ],
-  "weightkg": 25
+  "weightkg": 25,
+  "spriteId": 745
  },
  {
   "id": "lycanrocdusk",
@@ -7741,7 +8031,8 @@
   "abilities": [
    "Tough Claws"
   ],
-  "weightkg": 25
+  "weightkg": 25,
+  "spriteId": 10152
  },
  {
   "id": "lycanrocmidnight",
@@ -7768,7 +8059,8 @@
    "Vital Spirit",
    "No Guard"
   ],
-  "weightkg": 25
+  "weightkg": 25,
+  "spriteId": 10126
  },
  {
   "id": "toxapex",
@@ -7796,7 +8088,8 @@
    "Limber",
    "Regenerator"
   ],
-  "weightkg": 14.5
+  "weightkg": 14.5,
+  "spriteId": 748
  },
  {
   "id": "mudsdale",
@@ -7823,7 +8116,8 @@
    "Stamina",
    "Inner Focus"
   ],
-  "weightkg": 920
+  "weightkg": 920,
+  "spriteId": 750
  },
  {
   "id": "araquanid",
@@ -7850,7 +8144,8 @@
    "Water Bubble",
    "Water Absorb"
   ],
-  "weightkg": 82
+  "weightkg": 82,
+  "spriteId": 752
  },
  {
   "id": "salazzle",
@@ -7877,7 +8172,8 @@
    "Corrosion",
    "Oblivious"
   ],
-  "weightkg": 22.2
+  "weightkg": 22.2,
+  "spriteId": 758
  },
  {
   "id": "tsareena",
@@ -7904,7 +8200,8 @@
    "Queenly Majesty",
    "Sweet Veil"
   ],
-  "weightkg": 21.4
+  "weightkg": 21.4,
+  "spriteId": 763
  },
  {
   "id": "oranguru",
@@ -7932,7 +8229,8 @@
    "Telepathy",
    "Symbiosis"
   ],
-  "weightkg": 76
+  "weightkg": 76,
+  "spriteId": 765
  },
  {
   "id": "passimian",
@@ -7958,7 +8256,8 @@
    "Receiver",
    "Defiant"
   ],
-  "weightkg": 82.8
+  "weightkg": 82.8,
+  "spriteId": 766
  },
  {
   "id": "golisopod",
@@ -7984,7 +8283,8 @@
   "abilities": [
    "Emergency Exit"
   ],
-  "weightkg": 108
+  "weightkg": 108,
+  "spriteId": 768
  },
  {
   "id": "golisopodmega",
@@ -8010,7 +8310,8 @@
   "abilities": [
    "Tough Claws"
   ],
-  "weightkg": 148
+  "weightkg": 148,
+  "spriteId": 10316
  },
  {
   "id": "mimikyu",
@@ -8036,7 +8337,8 @@
   "abilities": [
    "Disguise"
   ],
-  "weightkg": 0.7
+  "weightkg": 0.7,
+  "spriteId": 778
  },
  {
   "id": "drampa",
@@ -8064,7 +8366,8 @@
    "Sap Sipper",
    "Cloud Nine"
   ],
-  "weightkg": 185
+  "weightkg": 185,
+  "spriteId": 780
  },
  {
   "id": "drampamega",
@@ -8090,7 +8393,8 @@
   "abilities": [
    "Berserk"
   ],
-  "weightkg": 240.5
+  "weightkg": 240.5,
+  "spriteId": 10302
  },
  {
   "id": "kommoo",
@@ -8118,7 +8422,8 @@
    "Soundproof",
    "Overcoat"
   ],
-  "weightkg": 78.2
+  "weightkg": 78.2,
+  "spriteId": 784
  },
  {
   "id": "rillaboom",
@@ -8144,7 +8449,8 @@
    "Overgrow",
    "Grassy Surge"
   ],
-  "weightkg": 90
+  "weightkg": 90,
+  "spriteId": 812
  },
  {
   "id": "cinderace",
@@ -8170,7 +8476,8 @@
    "Blaze",
    "Libero"
   ],
-  "weightkg": 33
+  "weightkg": 33,
+  "spriteId": 815
  },
  {
   "id": "inteleon",
@@ -8196,7 +8503,8 @@
    "Torrent",
    "Sniper"
   ],
-  "weightkg": 45.2
+  "weightkg": 45.2,
+  "spriteId": 818
  },
  {
   "id": "corviknight",
@@ -8224,7 +8532,8 @@
    "Unnerve",
    "Mirror Armor"
   ],
-  "weightkg": 75
+  "weightkg": 75,
+  "spriteId": 823
  },
  {
   "id": "thievul",
@@ -8251,7 +8560,8 @@
    "Unburden",
    "Stakeout"
   ],
-  "weightkg": 19.9
+  "weightkg": 19.9,
+  "spriteId": 828
  },
  {
   "id": "flapple",
@@ -8279,7 +8589,8 @@
    "Gluttony",
    "Hustle"
   ],
-  "weightkg": 1
+  "weightkg": 1,
+  "spriteId": 841
  },
  {
   "id": "appletun",
@@ -8307,7 +8618,8 @@
    "Gluttony",
    "Thick Fat"
   ],
-  "weightkg": 13
+  "weightkg": 13,
+  "spriteId": 842
  },
  {
   "id": "sandaconda",
@@ -8334,7 +8646,8 @@
    "Shed Skin",
    "Sand Veil"
   ],
-  "weightkg": 65.5
+  "weightkg": 65.5,
+  "spriteId": 844
  },
  {
   "id": "toxtricity",
@@ -8362,7 +8675,8 @@
    "Plus",
    "Technician"
   ],
-  "weightkg": 40
+  "weightkg": 40,
+  "spriteId": 849
  },
  {
   "id": "toxtricitylowkey",
@@ -8390,7 +8704,8 @@
    "Minus",
    "Technician"
   ],
-  "weightkg": 40
+  "weightkg": 40,
+  "spriteId": 10184
  },
  {
   "id": "grapploct",
@@ -8416,7 +8731,8 @@
    "Limber",
    "Technician"
   ],
-  "weightkg": 39
+  "weightkg": 39,
+  "spriteId": 853
  },
  {
   "id": "polteageist",
@@ -8442,7 +8758,8 @@
    "Weak Armor",
    "Cursed Body"
   ],
-  "weightkg": 0.4
+  "weightkg": 0.4,
+  "spriteId": 855
  },
  {
   "id": "hatterene",
@@ -8470,7 +8787,8 @@
    "Anticipation",
    "Magic Bounce"
   ],
-  "weightkg": 5.1
+  "weightkg": 5.1,
+  "spriteId": 858
  },
  {
   "id": "grimmsnarl",
@@ -8498,7 +8816,8 @@
    "Frisk",
    "Pickpocket"
   ],
-  "weightkg": 61
+  "weightkg": 61,
+  "spriteId": 861
  },
  {
   "id": "perrserker",
@@ -8525,7 +8844,8 @@
    "Tough Claws",
    "Steely Spirit"
   ],
-  "weightkg": 28
+  "weightkg": 28,
+  "spriteId": 863
  },
  {
   "id": "sirfetchd",
@@ -8551,7 +8871,8 @@
    "Steadfast",
    "Scrappy"
   ],
-  "weightkg": 117
+  "weightkg": 117,
+  "spriteId": 865
  },
  {
   "id": "mrrime",
@@ -8579,7 +8900,8 @@
    "Screen Cleaner",
    "Ice Body"
   ],
-  "weightkg": 58.2
+  "weightkg": 58.2,
+  "spriteId": 866
  },
  {
   "id": "runerigus",
@@ -8605,7 +8927,8 @@
   "abilities": [
    "Wandering Spirit"
   ],
-  "weightkg": 66.6
+  "weightkg": 66.6,
+  "spriteId": 867
  },
  {
   "id": "alcremie",
@@ -8631,7 +8954,8 @@
    "Sweet Veil",
    "Aroma Veil"
   ],
-  "weightkg": 0.5
+  "weightkg": 0.5,
+  "spriteId": 869
  },
  {
   "id": "falinks",
@@ -8657,7 +8981,8 @@
    "Battle Armor",
    "Defiant"
   ],
-  "weightkg": 62
+  "weightkg": 62,
+  "spriteId": 870
  },
  {
   "id": "falinksmega",
@@ -8682,7 +9007,8 @@
   "abilities": [
    "Defiant"
   ],
-  "weightkg": 99
+  "weightkg": 99,
+  "spriteId": 10303
  },
  {
   "id": "pincurchin",
@@ -8708,7 +9034,8 @@
    "Lightning Rod",
    "Electric Surge"
   ],
-  "weightkg": 1
+  "weightkg": 1,
+  "spriteId": 871
  },
  {
   "id": "indeedee",
@@ -8736,7 +9063,8 @@
    "Synchronize",
    "Psychic Surge"
   ],
-  "weightkg": 28
+  "weightkg": 28,
+  "spriteId": 876
  },
  {
   "id": "indeedeef",
@@ -8764,7 +9092,8 @@
    "Synchronize",
    "Psychic Surge"
   ],
-  "weightkg": 28
+  "weightkg": 28,
+  "spriteId": 10186
  },
  {
   "id": "morpeko",
@@ -8790,7 +9119,8 @@
   "abilities": [
    "Hunger Switch"
   ],
-  "weightkg": 3
+  "weightkg": 3,
+  "spriteId": 877
  },
  {
   "id": "dragapult",
@@ -8818,7 +9148,8 @@
    "Infiltrator",
    "Cursed Body"
   ],
-  "weightkg": 50
+  "weightkg": 50,
+  "spriteId": 887
  },
  {
   "id": "regieleki",
@@ -8843,7 +9174,8 @@
   "abilities": [
    "Transistor"
   ],
-  "weightkg": 145
+  "weightkg": 145,
+  "spriteId": 894
  },
  {
   "id": "regidrago",
@@ -8868,7 +9200,8 @@
   "abilities": [
    "Dragon's Maw"
   ],
-  "weightkg": 200
+  "weightkg": 200,
+  "spriteId": 895
  },
  {
   "id": "wyrdeer",
@@ -8896,7 +9229,8 @@
    "Frisk",
    "Sap Sipper"
   ],
-  "weightkg": 95.1
+  "weightkg": 95.1,
+  "spriteId": 899
  },
  {
   "id": "kleavor",
@@ -8924,7 +9258,8 @@
    "Sheer Force",
    "Sharpness"
   ],
-  "weightkg": 89
+  "weightkg": 89,
+  "spriteId": 900
  },
  {
   "id": "basculegion",
@@ -8952,7 +9287,8 @@
    "Adaptability",
    "Mold Breaker"
   ],
-  "weightkg": 110
+  "weightkg": 110,
+  "spriteId": 902
  },
  {
   "id": "basculegionf",
@@ -8980,7 +9316,8 @@
    "Adaptability",
    "Mold Breaker"
   ],
-  "weightkg": 110
+  "weightkg": 110,
+  "spriteId": 10248
  },
  {
   "id": "sneasler",
@@ -9008,7 +9345,8 @@
    "Unburden",
    "Poison Touch"
   ],
-  "weightkg": 43
+  "weightkg": 43,
+  "spriteId": 903
  },
  {
   "id": "overqwil",
@@ -9036,7 +9374,8 @@
    "Swift Swim",
    "Intimidate"
   ],
-  "weightkg": 60.5
+  "weightkg": 60.5,
+  "spriteId": 904
  },
  {
   "id": "meowscarada",
@@ -9063,7 +9402,8 @@
    "Overgrow",
    "Protean"
   ],
-  "weightkg": 31.2
+  "weightkg": 31.2,
+  "spriteId": 908
  },
  {
   "id": "skeledirge",
@@ -9090,7 +9430,8 @@
    "Blaze",
    "Unaware"
   ],
-  "weightkg": 326.5
+  "weightkg": 326.5,
+  "spriteId": 911
  },
  {
   "id": "quaquaval",
@@ -9117,7 +9458,8 @@
    "Torrent",
    "Moxie"
   ],
-  "weightkg": 61.9
+  "weightkg": 61.9,
+  "spriteId": 914
  },
  {
   "id": "pawmot",
@@ -9145,7 +9487,8 @@
    "Natural Cure",
    "Iron Fist"
   ],
-  "weightkg": 41
+  "weightkg": 41,
+  "spriteId": 923
  },
  {
   "id": "maushold",
@@ -9172,7 +9515,8 @@
    "Cheek Pouch",
    "Technician"
   ],
-  "weightkg": 2.3
+  "weightkg": 2.3,
+  "spriteId": 925
  },
  {
   "id": "arboliva",
@@ -9199,7 +9543,8 @@
    "Seed Sower",
    "Harvest"
   ],
-  "weightkg": 48.2
+  "weightkg": 48.2,
+  "spriteId": 930
  },
  {
   "id": "squawkabilly",
@@ -9227,7 +9572,8 @@
    "Hustle",
    "Guts"
   ],
-  "weightkg": 2.4
+  "weightkg": 2.4,
+  "spriteId": 931
  },
  {
   "id": "squawkabillyblue",
@@ -9255,7 +9601,8 @@
    "Hustle",
    "Guts"
   ],
-  "weightkg": 2.4
+  "weightkg": 2.4,
+  "spriteId": 10260
  },
  {
   "id": "squawkabillywhite",
@@ -9283,7 +9630,8 @@
    "Hustle",
    "Sheer Force"
   ],
-  "weightkg": 2.4
+  "weightkg": 2.4,
+  "spriteId": 10262
  },
  {
   "id": "squawkabillyyellow",
@@ -9311,7 +9659,8 @@
    "Hustle",
    "Sheer Force"
   ],
-  "weightkg": 2.4
+  "weightkg": 2.4,
+  "spriteId": 10261
  },
  {
   "id": "garganacl",
@@ -9338,7 +9687,8 @@
    "Sturdy",
    "Clear Body"
   ],
-  "weightkg": 240
+  "weightkg": 240,
+  "spriteId": 934
  },
  {
   "id": "armarouge",
@@ -9365,7 +9715,8 @@
    "Flash Fire",
    "Weak Armor"
   ],
-  "weightkg": 85
+  "weightkg": 85,
+  "spriteId": 936
  },
  {
   "id": "ceruledge",
@@ -9392,7 +9743,8 @@
    "Flash Fire",
    "Weak Armor"
   ],
-  "weightkg": 62
+  "weightkg": 62,
+  "spriteId": 937
  },
  {
   "id": "bellibolt",
@@ -9419,7 +9771,8 @@
    "Static",
    "Damp"
   ],
-  "weightkg": 113
+  "weightkg": 113,
+  "spriteId": 939
  },
  {
   "id": "mabosstiff",
@@ -9446,7 +9799,8 @@
    "Guard Dog",
    "Stakeout"
   ],
-  "weightkg": 61
+  "weightkg": 61,
+  "spriteId": 943
  },
  {
   "id": "grafaiai",
@@ -9474,7 +9828,8 @@
    "Poison Touch",
    "Prankster"
   ],
-  "weightkg": 27.2
+  "weightkg": 27.2,
+  "spriteId": 945
  },
  {
   "id": "scovillain",
@@ -9502,7 +9857,8 @@
    "Insomnia",
    "Moody"
   ],
-  "weightkg": 15
+  "weightkg": 15,
+  "spriteId": 952
  },
  {
   "id": "scovillainmega",
@@ -9528,7 +9884,8 @@
   "abilities": [
    "Spicy Spray"
   ],
-  "weightkg": 22
+  "weightkg": 22,
+  "spriteId": 10320
  },
  {
   "id": "espathra",
@@ -9555,7 +9912,8 @@
    "Frisk",
    "Speed Boost"
   ],
-  "weightkg": 90
+  "weightkg": 90,
+  "spriteId": 956
  },
  {
   "id": "tinkaton",
@@ -9583,7 +9941,8 @@
    "Own Tempo",
    "Pickpocket"
   ],
-  "weightkg": 112.8
+  "weightkg": 112.8,
+  "spriteId": 959
  },
  {
   "id": "palafin",
@@ -9608,7 +9967,8 @@
   "abilities": [
    "Zero to Hero"
   ],
-  "weightkg": 60.2
+  "weightkg": 60.2,
+  "spriteId": 964
  },
  {
   "id": "orthworm",
@@ -9634,7 +9994,8 @@
    "Earth Eater",
    "Sand Veil"
   ],
-  "weightkg": 310
+  "weightkg": 310,
+  "spriteId": 968
  },
  {
   "id": "glimmora",
@@ -9661,7 +10022,8 @@
    "Toxic Debris",
    "Corrosion"
   ],
-  "weightkg": 45
+  "weightkg": 45,
+  "spriteId": 970
  },
  {
   "id": "glimmoramega",
@@ -9687,7 +10049,8 @@
   "abilities": [
    "Adaptability"
   ],
-  "weightkg": 77
+  "weightkg": 77,
+  "spriteId": 10321
  },
  {
   "id": "houndstone",
@@ -9713,7 +10076,8 @@
    "Sand Rush",
    "Fluffy"
   ],
-  "weightkg": 15
+  "weightkg": 15,
+  "spriteId": 972
  },
  {
   "id": "flamigo",
@@ -9741,7 +10105,8 @@
    "Tangled Feet",
    "Costar"
   ],
-  "weightkg": 37
+  "weightkg": 37,
+  "spriteId": 973
  },
  {
   "id": "dondozo",
@@ -9768,7 +10133,8 @@
    "Oblivious",
    "Water Veil"
   ],
-  "weightkg": 220
+  "weightkg": 220,
+  "spriteId": 977
  },
  {
   "id": "tatsugiri",
@@ -9795,7 +10161,8 @@
    "Commander",
    "Storm Drain"
   ],
-  "weightkg": 8
+  "weightkg": 8,
+  "spriteId": 978
  },
  {
   "id": "tatsugiricurlymega",
@@ -9821,7 +10188,8 @@
   "abilities": [
    "Special Order"
   ],
-  "weightkg": 24
+  "weightkg": 24,
+  "spriteId": 10322
  },
  {
   "id": "tatsugiridroopy",
@@ -9848,7 +10216,8 @@
    "Commander",
    "Storm Drain"
   ],
-  "weightkg": 8
+  "weightkg": 8,
+  "spriteId": 10258
  },
  {
   "id": "tatsugiridroopymega",
@@ -9874,7 +10243,8 @@
   "abilities": [
    "Special Order"
   ],
-  "weightkg": 24
+  "weightkg": 24,
+  "spriteId": 10323
  },
  {
   "id": "tatsugiristretchy",
@@ -9901,7 +10271,8 @@
    "Commander",
    "Storm Drain"
   ],
-  "weightkg": 8
+  "weightkg": 8,
+  "spriteId": 10259
  },
  {
   "id": "tatsugiristretchymega",
@@ -9927,7 +10298,8 @@
   "abilities": [
    "Special Order"
   ],
-  "weightkg": 24
+  "weightkg": 24,
+  "spriteId": 10324
  },
  {
   "id": "annihilape",
@@ -9955,7 +10327,8 @@
    "Inner Focus",
    "Defiant"
   ],
-  "weightkg": 56
+  "weightkg": 56,
+  "spriteId": 979
  },
  {
   "id": "farigiraf",
@@ -9983,7 +10356,8 @@
    "Armor Tail",
    "Sap Sipper"
   ],
-  "weightkg": 160
+  "weightkg": 160,
+  "spriteId": 981
  },
  {
   "id": "kingambit",
@@ -10011,7 +10385,8 @@
    "Supreme Overlord",
    "Pressure"
   ],
-  "weightkg": 120
+  "weightkg": 120,
+  "spriteId": 983
  },
  {
   "id": "baxcalibur",
@@ -10038,7 +10413,8 @@
    "Thermal Exchange",
    "Ice Body"
   ],
-  "weightkg": 210
+  "weightkg": 210,
+  "spriteId": 998
  },
  {
   "id": "baxcaliburmega",
@@ -10064,7 +10440,8 @@
   "abilities": [
    "Thermal Exchange"
   ],
-  "weightkg": 315
+  "weightkg": 315,
+  "spriteId": 10325
  },
  {
   "id": "gholdengo",
@@ -10090,7 +10467,8 @@
   "abilities": [
    "Good as Gold"
   ],
-  "weightkg": 30
+  "weightkg": 30,
+  "spriteId": 1000
  },
  {
   "id": "sinistcha",
@@ -10117,7 +10495,8 @@
    "Hospitality",
    "Heatproof"
   ],
-  "weightkg": 2.2
+  "weightkg": 2.2,
+  "spriteId": 1013
  },
  {
   "id": "archaludon",
@@ -10145,7 +10524,8 @@
    "Sturdy",
    "Stalwart"
   ],
-  "weightkg": 60
+  "weightkg": 60,
+  "spriteId": 1018
  },
  {
   "id": "hydrapple",
@@ -10173,6 +10553,7 @@
    "Regenerator",
    "Sticky Hold"
   ],
-  "weightkg": 93
+  "weightkg": 93,
+  "spriteId": 1019
  }
 ]

@@ -1,6 +1,7 @@
 import { useMemo, useState } from 'react'
 import { species, speciesById, typesJa, type Species } from '../../data'
 import { searchSpecies } from './search'
+import { PokeImage } from '../PokeImage'
 
 interface Props {
   value: string // species id
@@ -17,7 +18,11 @@ export function SpeciesPicker({ value, onPick }: Props) {
   return (
     <div className="picker">
       <button type="button" className="picker-current" onClick={() => setOpen(!open)}>
-        {current?.nameJa ?? '選ぶ'} <span className="sub">▼ 変更</span>
+        <span className="picker-name">
+          {current && <PokeImage speciesId={current.id} size={40} />}
+          {current?.nameJa ?? '選ぶ'}
+        </span>
+        <span className="sub">▼ 変更</span>
       </button>
       {open && (
         <div className="picker-panel">
@@ -38,7 +43,10 @@ export function SpeciesPicker({ value, onPick }: Props) {
                     setQ('')
                   }}
                 >
-                  <span>{s.nameJa}</span>
+                  <span className="picker-name">
+                    <PokeImage speciesId={s.id} size={32} />
+                    {s.nameJa}
+                  </span>
                   <span className="sub">{s.types.map((t) => typesJa[t]).join('/')}</span>
                 </button>
               </li>

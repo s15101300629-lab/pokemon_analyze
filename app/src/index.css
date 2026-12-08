@@ -79,3 +79,10 @@ textarea { width: 100%; font: 13px ui-monospace, monospace; color: var(--text); 
 .brand { display: flex; justify-content: center; margin: 4px 0 8px; }
 .brand img { height: 72px; width: auto; mix-blend-mode: multiply; }
 @media (prefers-color-scheme: dark) { .brand img { mix-blend-mode: normal; background: #fff; border-radius: 12px; padding: 4px 8px; } }
+.poke-img { object-fit: contain; flex: none; }
+.poke-img-fallback { display: inline-flex; align-items: center; justify-content: center; border-radius: 50%; background: var(--border); color: var(--sub); font-weight: 700; }
+.picker-current, .picker-list button { align-items: center; gap: 8px; }
+.picker-name { display: flex; align-items: center; gap: 8px; }
+.vs { display: flex; align-items: center; justify-content: center; gap: 8px; margin-bottom: 4px; }
+.vs .arrow { color: var(--sub); font-size: 1.2rem; }
+.member-head { display: flex; align-items: center; gap: 8px; }

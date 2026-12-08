@@ -21,6 +21,7 @@ export interface Species {
   baseStats: Stats
   abilities: string[]
   weightkg: number
+  spriteId: number // PokeAPI pokemon id(画像用)
 }
 export interface Move {
   name: string

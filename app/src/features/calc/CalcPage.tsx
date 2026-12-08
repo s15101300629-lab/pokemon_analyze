@@ -1,9 +1,10 @@
 import { useEffect, useMemo, useState } from 'react'
 import { learnsets, moves, speciesById, typesJa } from '../../data'
-import { calcDamage, type CalcResult, type Conditions } from '../../engine/calc'
+import { autoConditions, calcDamage, type CalcResult, type Conditions } from '../../engine/calc'
 import { loadCalc, saveCalc, type CalcState as State } from './storage'
 import { top20, v3Team, type Preset } from '../../presets'
 import { PokemonEditor } from './PokemonEditor'
+import { PokeImage } from '../PokeImage'
 
 const presetGroups = [
   { label: 'v3 構築', list: v3Team },
@@ -86,10 +87,17 @@ export function CalcPage() {
   )
   const slots = [0, 1, 2, 3].map((i) => attacker.moves[i] ?? '')
 
+  const eff = autoConditions(attacker, defender, cond)
+  const WEATHER_JA: Record<string, string> = { Sun: 'はれ', Rain: 'あめ', Sand: 'すなあらし', Snow: 'ゆき' }
+  const TERRAIN_JA: Record<string, string> = { Electric: 'エレキ', Grassy: 'グラス', Psychic: 'サイコ', Misty: 'ミスト' }
+  const autoNote = [
+    eff.auto.includes('weather') && `天候「${WEATHER_JA[eff.weather!]}」`,
+    eff.auto.includes('terrain') && `${TERRAIN_JA[eff.terrain!]}フィールド`,
+  ].filter(Boolean)
   const results = slots.map((id) => {
-    if (!id || moves[id]?.category === 'Status') return { id }
+    if (!id || moves[id]?.category === 'Status') return { id: '' }
     try {
-      return { id, result: calcDamage(attacker, defender, id, cond) }
+      return { id, result: calcDamage(attacker, defender, id, eff) }
     } catch (e) {
       return { id, error: (e as Error).message }
     }
@@ -110,9 +118,15 @@ export function CalcPage() {
       </div>
 
       <section className="card">
+        <div className="vs" aria-hidden>
+          <PokeImage speciesId={attacker.speciesId} size={72} />
+          <span className="arrow">→</span>
+          <PokeImage speciesId={defender.speciesId} size={72} />
+        </div>
         <h2>
           {speciesById.get(attacker.speciesId)?.nameJa} → {speciesById.get(defender.speciesId)?.nameJa}
         </h2>
+        {autoNote.length > 0 && <p className="sub">特性で自動: {autoNote.join('・')}(場の設定で上書き可)</p>}
         <ul className="results">
           {results.map((r, i) => (r.id ? <ResultRow key={i} moveId={r.id} result={r.result} error={r.error} /> : null))}
         </ul>
