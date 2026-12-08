@@ -1,23 +1,12 @@
-import { abilities, items, moves, natures, speciesById, typesJa } from '../../data'
+import { abilities, items, moves, natures, speciesById } from '../../data'
 import type { StatKey } from '../../engine/stats'
 import type { Preset } from '../../presets'
 import { PokeImage } from '../PokeImage'
 import { useState } from 'react'
-import { TYPE_CHAR, TYPE_COLOR } from './typeStyle'
+import { TYPE_COLOR } from './typeStyle'
+import { TypeIcon } from './TypeIcon'
 
 const toId = (s: string) => s.toLowerCase().replace(/[^a-z0-9]/g, '')
-
-export function TypeBadge({ type, size = 22 }: { type: string; size?: number }) {
-  return (
-    <span
-      className="type-badge"
-      title={typesJa[type]}
-      style={{ background: TYPE_COLOR[type] ?? '#888', width: size, height: size, fontSize: size * 0.58 }}
-    >
-      {TYPE_CHAR[type] ?? '?'}
-    </span>
-  )
-}
 
 const ITEM_BASE = 'https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items'
 
@@ -59,7 +48,7 @@ export function PartyCard({ member: m, index, editing, onEdit, onSend, onRemove 
     <div className={`pcard${s.isMega ? ' mega' : ''}`} style={{ ['--tc' as string]: TYPE_COLOR[s.types[0]] }}>
       <PokeImage speciesId={s.id} size={120} />
       <div className="pcard-item">
-        {m.item ? <ItemIcon itemId={m.item} size={34} /> : null}
+        {m.item ? <ItemIcon itemId={m.item} size={45} /> : null}
         {m.item && !items[m.item]?.sprite && <span className="sub">{items[m.item]?.nameJa}</span>}
       </div>
       <div className="pcard-body">
@@ -68,7 +57,7 @@ export function PartyCard({ member: m, index, editing, onEdit, onSend, onRemove 
         </h3>
         <div className="pcard-types">
           {s.types.map((t) => (
-            <TypeBadge key={t} type={t} />
+            <TypeIcon key={t} type={t} size={22} />
           ))}
           {s.isMega && <span className="mega-tag">MEGA</span>}
         </div>
@@ -78,7 +67,7 @@ export function PartyCard({ member: m, index, editing, onEdit, onSend, onRemove 
             const mv = m.moves[i] ? moves[m.moves[i]] : undefined
             return (
               <li key={i}>
-                {mv ? <TypeBadge type={mv.type} size={20} /> : <span className="type-badge empty" />}
+                {mv ? <TypeIcon type={mv.type} size={20} /> : <span className="type-icon-empty" />}
                 <span>{mv?.nameJa ?? '—'}</span>
               </li>
             )
