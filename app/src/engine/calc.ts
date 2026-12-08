@@ -5,7 +5,7 @@
  */
 import { calculate, Field, Generations, Move, Pokemon } from '@smogon/calc'
 import type { StatID } from '@smogon/calc'
-import { moves, natures, speciesById } from '../data'
+import { items, moves, natures, speciesById } from '../data'
 import type { Stats } from './stats'
 
 const gen = Generations.get(0 as Parameters<typeof Generations.get>[0])
@@ -19,7 +19,7 @@ export interface PokemonSet {
   nature: string // natures.json の id(例 modest)
   sp: Partial<Stats>
   ability?: string // 英名
-  item?: string // 英名
+  item?: string // items.json の id(英名も可)
   boosts?: Partial<Record<Exclude<StatID, 'hp'>, number>>
   status?: Status
   hpPercent?: number // 現在HP%(既定100)
@@ -60,7 +60,7 @@ function toPokemon(set: PokemonSet): Pokemon {
     nature,
     evs: set.sp,
     ability: set.ability ?? s.abilities[0],
-    item: set.item,
+    item: set.item ? (items[set.item]?.name ?? set.item) : undefined,
     boosts: set.boosts,
     status: set.status,
     overrides: known
@@ -103,6 +103,13 @@ export function koText(chance: number, n: number): string {
   return `乱数${n}発(${(chance * 100).toFixed(1)}%)`
 }
 
+/** calc が確率を出さない多発数(5発以上など)の表記 */
+function roughKo(hp: number, min: number, max: number): string {
+  const best = Math.ceil(hp / max)
+  const worst = Math.ceil(hp / min)
+  return best === worst ? `確定${best}発` : `乱数${best}発〜確定${worst}発`
+}
+
 export function calcDamage(attacker: PokemonSet, defender: PokemonSet, moveId: string, cond: Conditions = {}): CalcResult {
   const a = toPokemon(attacker)
   const d = toPokemon(defender)
@@ -128,7 +135,7 @@ export function calcDamage(attacker: PokemonSet, defender: PokemonSet, moveId: s
     minPct: Math.round((min / hp) * 1000) / 10,
     maxPct: Math.round((max / hp) * 1000) / 10,
     defenderHp: hp,
-    ko: immune ? '無効' : koText(ko.chance ?? 0, ko.n),
+    ko: immune ? '無効' : ko.chance === undefined ? roughKo(d.curHP(), min, max) : koText(ko.chance, ko.n),
     immune,
   }
 }
