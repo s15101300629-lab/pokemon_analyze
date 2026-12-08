@@ -144,3 +144,13 @@ tr.mine th, tr.mine td { font-weight: 700; color: var(--accent); }
 .sp-label .arrow { position: absolute; top: -5px; right: -3px; font-style: normal; font-size: 9px; width: 12px; height: 12px; line-height: 12px; border-radius: 50%; background: #fff; color: #333; box-shadow: 0 0 2px rgba(0,0,0,0.4); }
 .pcard-actions { position: relative; z-index: 1; display: grid; grid-template-columns: 1.4fr 1fr 1fr 1.2fr; gap: 3px; margin-top: 6px; }
 .pcard-actions button { padding: 4px 0; font-size: 12px; border-radius: 6px; }
+
+/* 結果: 画面下に固定 */
+.result-bar { position: fixed; left: 0; right: 0; bottom: 0; z-index: 20; padding: 6px 12px calc(6px + env(safe-area-inset-bottom)); background: var(--card, #1d1d24); border-top: 1px solid rgba(255,255,255,.15); box-shadow: 0 -4px 16px rgba(0,0,0,.4); }
+.result-bar .results { margin: 0; padding: 0; list-style: none; max-width: 720px; margin-inline: auto; }
+.result-bar .result { padding: 4px 0; border: 0; }
+.result-bar .result + .result { border-top: 1px solid rgba(255,255,255,.1); }
+.result-bar .result-head strong { font-size: 14px; }
+.result-bar .result p { margin: 2px 0 0; font-size: 13px; }
+.result-bar .bar { height: 6px; margin: 2px 0; }
+.result-spacer { height: 250px; }

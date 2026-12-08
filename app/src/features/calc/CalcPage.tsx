@@ -4,7 +4,6 @@ import { autoConditions, calcDamage, type CalcResult, type Conditions } from '..
 import { loadCalc, saveCalc, type CalcState as State } from './storage'
 import { top20, v3Team, type Preset } from '../../presets'
 import { PokemonEditor } from './PokemonEditor'
-import { PokeImage } from '../PokeImage'
 
 const presetGroups = [
   { label: 'v3 構築', list: v3Team },
@@ -45,7 +44,7 @@ function ResultRow({ moveId, result, error }: { moveId: string; result?: CalcRes
       <div className="result-head">
         <strong>{m.nameJa}</strong>
         <span className="sub">
-          {typesJa[m.type]} {m.category === 'Physical' ? '物理' : '特殊'} 威力{m.basePower}
+          {typesJa[m.type]} {m.category === 'Physical' ? '物理' : '特殊'} {m.basePower}
         </span>
       </div>
       {error && <p className="error">{error}</p>}
@@ -118,18 +117,10 @@ export function CalcPage() {
       </div>
 
       <section className="card">
-        <div className="vs" aria-hidden>
-          <PokeImage speciesId={attacker.speciesId} size={72} />
-          <span className="arrow">→</span>
-          <PokeImage speciesId={defender.speciesId} size={72} />
-        </div>
         <h2>
           {speciesById.get(attacker.speciesId)?.nameJa} → {speciesById.get(defender.speciesId)?.nameJa}
         </h2>
         {autoNote.length > 0 && <p className="sub">特性で自動: {autoNote.join('・')}(場の設定で上書き可)</p>}
-        <ul className="results">
-          {results.map((r, i) => (r.id ? <ResultRow key={i} moveId={r.id} result={r.result} error={r.error} /> : null))}
-        </ul>
         <div className="row">
           {slots.map((id, i) => (
             <select
@@ -211,6 +202,13 @@ export function CalcPage() {
         </div>
       </section>
       <p className="sub">計算: @smogon/calc(Champions)/データ: Showdown・PokeAPI。使用率上位の型は推測を含む。きあいのタスキ・ばけのかわ等の耐え判定は確定数に含まない。</p>
+      <div className="result-spacer" aria-hidden />
+      <aside className="result-bar" aria-label="ダメージ結果">
+        <ul className="results">
+          {results.map((r, i) => (r.id ? <ResultRow key={i} moveId={r.id} result={r.result} error={r.error} /> : null))}
+        </ul>
+        {results.every((r) => !r.id) && <p className="sub">技を選ぶと結果が出る</p>}
+      </aside>
     </>
   )
 }
