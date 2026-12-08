@@ -87,6 +87,21 @@ const NATURES: [string, string | null, string | null][] = [
 const TYPES = ['Normal', 'Fire', 'Water', 'Electric', 'Grass', 'Ice', 'Fighting', 'Poison', 'Ground',
   'Flying', 'Psychic', 'Bug', 'Rock', 'Ghost', 'Dragon', 'Dark', 'Steel', 'Fairy']
 
+// Showdown id → PokeAPI フォルム identifier(id 化)の食い違い
+const SPRITE_ALIAS: Record<string, string> = {
+  taurospaldeacombat: 'taurospaldeacombatbreed',
+  taurospaldeablaze: 'taurospaldeablazebreed',
+  taurospaldeaaqua: 'taurospaldeaaquabreed',
+  greninjabond: 'greninjabattlebond',
+  meowsticmmega: 'meowsticmalemega',
+  meowsticfmega: 'meowsticfemalemega',
+  indeedeef: 'indeedeefemale',
+  basculegionf: 'basculegionfemale',
+  squawkabillyblue: 'squawkabillyblueplumage',
+  squawkabillyyellow: 'squawkabillyyellowplumage',
+  squawkabillywhite: 'squawkabillywhiteplumage',
+}
+
 async function main() {
   const [pokedex, formats, baseMoves, modMoves, baseItems, modItems, baseAbil, modAbil, baseLearn, modLearn] =
     await Promise.all([
@@ -147,6 +162,9 @@ const JA_MANUAL: Record<string, string> = {
     if (f && base) return `${base}(${f})`
     return undefined
   }
+  // 画像用 PokeAPI pokemon id(フォルム identifier → pokemon_id)
+  const pokeapiId = new Map<string, number>()
+  for (const r of await csv('pokemon_forms')) pokeapiId.set(toId(r[1]), Number(r[3]))
   const moveJa = await identifierToJa('moves', 'move_names')
   const itemJa = await identifierToJa('items', 'item_names')
   const abilJa = await identifierToJa('abilities', 'ability_names')
@@ -181,6 +199,8 @@ const JA_MANUAL: Record<string, string> = {
       baseStats: s.baseStats,
       abilities: Object.values(s.abilities),
       weightkg: s.weightkg,
+      // 画像: フォルムが PokeAPI に無ければ図鑑No(通常の姿)
+      spriteId: pokeapiId.get(id) ?? pokeapiId.get(SPRITE_ALIAS[id] ?? '') ?? s.num,
     })
   }
   species.sort((a, b) => a.num - b.num || a.id.localeCompare(b.id))

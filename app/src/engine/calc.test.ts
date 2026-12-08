@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { calcDamage, calcStats, type PokemonSet } from './calc'
+import { autoConditions, calcDamage, calcStats, type PokemonSet } from './calc'
 
 // v3 構築(analysis/M9_最終構築v3_2026-12-06.md)
 const v3: Record<string, PokemonSet> = {
@@ -69,5 +69,18 @@ describe('確定数表記', () => {
   })
   it('乱数はパーセント付き(アリア → ガブ)', () => {
     expect(calcDamage(v3.primarina, v3.garchomp, 'sparklingaria').ko).toBe('乱数2発(85.2%)')
+  })
+})
+
+describe('特性による天候の自動適用', () => {
+  it('ひでり: 天候未指定ならはれ扱い', () => {
+    const c = autoConditions(v3.charizardY, v3.corviknight, {})
+    expect(c.weather).toBe('Sun')
+    expect(calcDamage(v3.charizardY, v3.corviknight, 'flamethrower', c).max).toBeGreaterThan(
+      calcDamage(v3.charizardY, v3.corviknight, 'flamethrower', {}).max,
+    )
+  })
+  it('明示した天候は上書きしない', () => {
+    expect(autoConditions(v3.charizardY, v3.corviknight, { weather: 'Rain' }).weather).toBe('Rain')
   })
 })

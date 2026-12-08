@@ -5,6 +5,7 @@ import { exportParty, importParty } from '../../engine/showdown'
 import { v3Team, type Preset } from '../../presets'
 import { PokemonEditor } from '../calc/PokemonEditor'
 import { sendToCalc } from '../calc/storage'
+import { PokeImage } from '../PokeImage'
 
 const KEY = 'parties-v1'
 
@@ -143,9 +144,12 @@ export function PartyPage({ onOpenCalc }: { onOpenCalc: () => void }) {
               {m && s ? (
                 <>
                   <div className="result-head">
-                    <strong>
-                      {i + 1}. {s.nameJa}
-                    </strong>
+                    <span className="member-head">
+                      <PokeImage speciesId={s.id} size={48} />
+                      <strong>
+                        {i + 1}. {s.nameJa}
+                      </strong>
+                    </span>
                     <span className="sub">{m.item ? items[m.item]?.nameJa : '持ち物なし'}</span>
                   </div>
                   <p className="sub">{m.moves.map((x) => moves[x]?.nameJa ?? x).join(' / ') || '技なし'}</p>
