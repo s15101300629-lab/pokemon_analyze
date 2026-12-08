@@ -21,7 +21,7 @@ interface Props {
   title: string
   value: Preset
   onChange: (v: Preset) => void
-  showBoost: 'atk' | 'def'
+  showBoost: 'atk' | 'def' | 'none'
 }
 
 export function PokemonEditor({ title, value, onChange, showBoost }: Props) {
@@ -129,6 +129,7 @@ export function PokemonEditor({ title, value, onChange, showBoost }: Props) {
         能力P {spTotal}/{SP_TOTAL_MAX}
         {spTotal > SP_TOTAL_MAX && '(超過)'}
       </p>
+      {showBoost !== 'none' && (
       <div className="row">
         {boostKeys.map((k) => (
           <label key={k}>
@@ -168,6 +169,7 @@ export function PokemonEditor({ title, value, onChange, showBoost }: Props) {
           </label>
         )}
       </div>
+      )}
     </section>
   )
 }
