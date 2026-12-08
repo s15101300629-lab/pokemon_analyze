@@ -1,0 +1,8 @@
+{
+ "builtAt": "2026-12-08",
+ "sources": [
+  "https://raw.githubusercontent.com/smogon/pokemon-showdown/master/data/mods/champions",
+  "https://raw.githubusercontent.com/PokeAPI/pokeapi/master/data/v2/csv"
+ ],
+ "missingJa": []
+}
