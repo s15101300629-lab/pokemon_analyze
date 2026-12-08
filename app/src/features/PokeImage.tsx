@@ -1,9 +1,9 @@
 import { useState } from 'react'
 import { speciesById } from '../data'
 
-// 画像: PokeAPI sprites(GitHub)。HOME → 公式アートの順に試し、両方だめなら名前の頭文字
+// 画像: PokeAPI sprites(GitHub)。公式アート → HOME の順に試し、両方だめなら名前の頭文字
 const BASE = 'https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other'
-const SOURCES = ['home', 'official-artwork']
+const SOURCES = ['official-artwork', 'home']
 
 export function PokeImage({ speciesId, size = 48 }: { speciesId: string; size?: number }) {
   const s = speciesById.get(speciesId)
