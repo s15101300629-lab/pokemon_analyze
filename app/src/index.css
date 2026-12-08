@@ -77,5 +77,5 @@ textarea { width: 100%; font: 13px ui-monospace, monospace; color: var(--text); 
 .picker-list { list-style: none; margin: 8px 0 0; padding: 0; max-height: 320px; overflow-y: auto; }
 .picker-list button { background: transparent; color: var(--text); text-align: left; display: flex; justify-content: space-between; border-radius: 0; border-bottom: 1px solid var(--border); padding: 10px 4px; }
 .brand { display: flex; justify-content: center; margin: 4px 0 8px; }
-.brand img { height: 72px; width: auto; }
-@media (prefers-color-scheme: dark) { .brand img { background: #fff; border-radius: 12px; padding: 4px 8px; } }
+.brand img { height: 72px; width: auto; mix-blend-mode: multiply; }
+@media (prefers-color-scheme: dark) { .brand img { mix-blend-mode: normal; background: #fff; border-radius: 12px; padding: 4px 8px; } }
