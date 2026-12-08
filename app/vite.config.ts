@@ -1,8 +1,7 @@
 import react from '@vitejs/plugin-react'
 import { defineConfig } from 'vite'
 
-// GitHub Pages: https://<user>.github.io/pokemon_analyze/
+// 配信: Vercel(ルートの vercel.json)
 export default defineConfig({
-  base: '/pokemon_analyze/',
   plugins: [react()],
 })
