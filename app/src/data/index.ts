@@ -39,7 +39,7 @@ export interface Move {
   drain: number[] | null
   secondaryChance: number | null
 }
-export interface Item { name: string; nameJa: string; megaStone: string | Record<string, string> | null; megaEvolves: string | null }
+export interface Item { name: string; nameJa: string; megaStone: string | Record<string, string> | null; megaEvolves: string | null; sprite: string | null }
 export interface Nature { id: string; name: string; nameJa: string; plus: string | null; minus: string | null }
 
 export const species = speciesJson as Species[]

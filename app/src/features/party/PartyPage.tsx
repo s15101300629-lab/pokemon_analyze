@@ -1,12 +1,12 @@
-import { useEffect, useMemo, useState } from 'react'
-import { items, learnsets, moves, speciesById } from '../../data'
+import { Fragment, useEffect, useMemo, useState } from 'react'
+import { learnsets, moves, speciesById } from '../../data'
 import { checkParty } from '../../engine/rules'
 import { exportParty, importParty } from '../../engine/showdown'
 import type { Preset } from '../../presets'
 import { emptyMembers as empty, loadParties as load, saveParties, type Party, type PartyStore as Store } from './storage'
 import { PokemonEditor } from '../calc/PokemonEditor'
+import { PartyCard } from './PartyCard'
 import { sendToCalc } from '../calc/storage'
-import { PokeImage } from '../PokeImage'
 
 const blank: Preset = { label: 'ガブリアス', speciesId: 'garchomp', nature: 'jolly', sp: {}, moves: [], ability: 'Rough Skin' }
 
@@ -113,42 +113,23 @@ export function PartyPage({ onOpenCalc }: { onOpenCalc: () => void }) {
         )}
       </section>
 
-      <ul className="party">
-        {party.members.map((m, i) => {
-          const s = m ? speciesById.get(m.speciesId) : undefined
-          return (
-            <li key={i} className="card member">
-              {m && s ? (
-                <>
-                  <div className="result-head">
-                    <span className="member-head">
-                      <PokeImage speciesId={s.id} size={48} />
-                      <strong>
-                        {i + 1}. {s.nameJa}
-                      </strong>
-                    </span>
-                    <span className="sub">{m.item ? items[m.item]?.nameJa : '持ち物なし'}</span>
-                  </div>
-                  <p className="sub">{m.moves.map((x) => moves[x]?.nameJa ?? x).join(' / ') || '技なし'}</p>
-                  <div className="row buttons">
-                    <button type="button" onClick={() => setEditing(editing === i ? null : i)}>
-                      {editing === i ? '閉じる' : '編集'}
-                    </button>
-                    <button type="button" onClick={() => send(m, 'attacker')}>
-                      攻撃側でダメ計
-                    </button>
-                    <button type="button" onClick={() => send(m, 'defender')}>
-                      防御側でダメ計
-                    </button>
-                    <button type="button" className="ghost" onClick={() => setMember(i, null)}>
-                      外す
-                    </button>
-                  </div>
-                </>
+      <ul className="party-grid">
+        {party.members.map((m, i) => (
+          <Fragment key={i}>
+            <li className="party-slot">
+              {m && speciesById.get(m.speciesId) ? (
+                <PartyCard
+                  member={m}
+                  index={i}
+                  editing={editing === i}
+                  onEdit={() => setEditing(editing === i ? null : i)}
+                  onSend={(side) => send(m, side)}
+                  onRemove={() => setMember(i, null)}
+                />
               ) : (
                 <button
                   type="button"
-                  className="ghost"
+                  className="ghost add-slot"
                   onClick={() => {
                     setMember(i, structuredClone(blank))
                     setEditing(i)
@@ -157,15 +138,15 @@ export function PartyPage({ onOpenCalc }: { onOpenCalc: () => void }) {
                   {i + 1}. ＋ 追加
                 </button>
               )}
-              {editing === i && m && (
-                <div className="nested">
-                  <PokemonEditor title="個体" value={m} showBoost="none" onChange={(v) => setMember(i, v)} />
-                  <MoveSlots value={m} onChange={(v) => setMember(i, v)} />
-                </div>
-              )}
             </li>
-          )
-        })}
+            {editing === i && m && (
+              <li className="editor-row">
+                <PokemonEditor title={`${i + 1}. 個体の編集`} value={m} showBoost="none" onChange={(v) => setMember(i, v)} />
+                <MoveSlots value={m} onChange={(v) => setMember(i, v)} />
+              </li>
+            )}
+          </Fragment>
+        ))}
       </ul>
 
       <section className="card">
