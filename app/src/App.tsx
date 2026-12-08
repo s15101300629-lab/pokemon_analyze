@@ -1,8 +1,9 @@
 import { useState } from 'react'
 import { CalcPage } from './features/calc/CalcPage'
 import { PartyPage } from './features/party/PartyPage'
+import { AnalysisPage } from './features/analysis/AnalysisPage'
 
-type Tab = 'calc' | 'party'
+type Tab = 'calc' | 'party' | 'analysis'
 
 export default function App() {
   const [tab, setTab] = useState<Tab>(() => (localStorage.getItem('tab') as Tab) ?? 'calc')
@@ -23,8 +24,13 @@ export default function App() {
         <button type="button" className={tab === 'party' ? 'active' : ''} onClick={() => go('party')}>
           パーティ
         </button>
+        <button type="button" className={tab === 'analysis' ? 'active' : ''} onClick={() => go('analysis')}>
+          分析
+        </button>
       </nav>
-      {tab === 'calc' ? <CalcPage /> : <PartyPage onOpenCalc={() => go('calc')} />}
+      {tab === 'calc' && <CalcPage />}
+      {tab === 'party' && <PartyPage onOpenCalc={() => go('calc')} />}
+      {tab === 'analysis' && <AnalysisPage />}
     </main>
   )
 }

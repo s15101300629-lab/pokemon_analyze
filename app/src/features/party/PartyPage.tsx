@@ -2,34 +2,11 @@ import { useEffect, useMemo, useState } from 'react'
 import { items, learnsets, moves, speciesById } from '../../data'
 import { checkParty } from '../../engine/rules'
 import { exportParty, importParty } from '../../engine/showdown'
-import { v3Team, type Preset } from '../../presets'
+import type { Preset } from '../../presets'
+import { emptyMembers as empty, loadParties as load, saveParties, type Party, type PartyStore as Store } from './storage'
 import { PokemonEditor } from '../calc/PokemonEditor'
 import { sendToCalc } from '../calc/storage'
 import { PokeImage } from '../PokeImage'
-
-const KEY = 'parties-v1'
-
-interface Party {
-  name: string
-  members: (Preset | null)[]
-}
-
-interface Store {
-  parties: Party[]
-  current: number
-}
-
-const empty = (): (Preset | null)[] => [null, null, null, null, null, null]
-const initial: Store = { parties: [{ name: 'M-9 v3', members: structuredClone(v3Team) }], current: 0 }
-
-function load(): Store {
-  try {
-    const raw = localStorage.getItem(KEY)
-    return raw ? JSON.parse(raw) : initial
-  } catch {
-    return initial
-  }
-}
 
 const blank: Preset = { label: 'ガブリアス', speciesId: 'garchomp', nature: 'jolly', sp: {}, moves: [], ability: 'Rough Skin' }
 
@@ -72,7 +49,7 @@ export function PartyPage({ onOpenCalc }: { onOpenCalc: () => void }) {
   const [editing, setEditing] = useState<number | null>(null)
   const [text, setText] = useState<string | null>(null)
   const [importMsg, setImportMsg] = useState<string[]>([])
-  useEffect(() => localStorage.setItem(KEY, JSON.stringify(store)), [store])
+  useEffect(() => saveParties(store), [store])
 
   const party = store.parties[store.current] ?? store.parties[0]
   const issues = checkParty(party.members)
