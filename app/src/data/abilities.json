@@ -1,0 +1,914 @@
+{
+ "adaptability": {
+  "name": "Adaptability",
+  "nameJa": "てきおうりょく"
+ },
+ "aerilate": {
+  "name": "Aerilate",
+  "nameJa": "スカイスキン"
+ },
+ "aftermath": {
+  "name": "Aftermath",
+  "nameJa": "ゆうばく"
+ },
+ "analytic": {
+  "name": "Analytic",
+  "nameJa": "アナライズ"
+ },
+ "angerpoint": {
+  "name": "Anger Point",
+  "nameJa": "いかりのつぼ"
+ },
+ "anticipation": {
+  "name": "Anticipation",
+  "nameJa": "きけんよち"
+ },
+ "armortail": {
+  "name": "Armor Tail",
+  "nameJa": "テイルアーマー"
+ },
+ "aromaveil": {
+  "name": "Aroma Veil",
+  "nameJa": "アロマベール"
+ },
+ "auraguard": {
+  "name": "Aura Guard",
+  "nameJa": "はどうのぼうご"
+ },
+ "battlearmor": {
+  "name": "Battle Armor",
+  "nameJa": "カブトアーマー"
+ },
+ "battlebond": {
+  "name": "Battle Bond",
+  "nameJa": "きずなへんげ"
+ },
+ "berserk": {
+  "name": "Berserk",
+  "nameJa": "ぎゃくじょう"
+ },
+ "bigpecks": {
+  "name": "Big Pecks",
+  "nameJa": "はとむね"
+ },
+ "blaze": {
+  "name": "Blaze",
+  "nameJa": "もうか"
+ },
+ "bulletproof": {
+  "name": "Bulletproof",
+  "nameJa": "ぼうだん"
+ },
+ "cheekpouch": {
+  "name": "Cheek Pouch",
+  "nameJa": "ほおぶくろ"
+ },
+ "chlorophyll": {
+  "name": "Chlorophyll",
+  "nameJa": "ようりょくそ"
+ },
+ "clearbody": {
+  "name": "Clear Body",
+  "nameJa": "クリアボディ"
+ },
+ "cloudnine": {
+  "name": "Cloud Nine",
+  "nameJa": "ノーてんき"
+ },
+ "colorchange": {
+  "name": "Color Change",
+  "nameJa": "へんしょく"
+ },
+ "commander": {
+  "name": "Commander",
+  "nameJa": "しれいとう"
+ },
+ "competitive": {
+  "name": "Competitive",
+  "nameJa": "かちき"
+ },
+ "compoundeyes": {
+  "name": "Compound Eyes",
+  "nameJa": "ふくがん"
+ },
+ "contrary": {
+  "name": "Contrary",
+  "nameJa": "あまのじゃく"
+ },
+ "corrosion": {
+  "name": "Corrosion",
+  "nameJa": "ふしょく"
+ },
+ "costar": {
+  "name": "Costar",
+  "nameJa": "きょうえん"
+ },
+ "cudchew": {
+  "name": "Cud Chew",
+  "nameJa": "はんすう"
+ },
+ "curiousmedicine": {
+  "name": "Curious Medicine",
+  "nameJa": "きみょうなくすり"
+ },
+ "cursedbody": {
+  "name": "Cursed Body",
+  "nameJa": "のろわれボディ"
+ },
+ "cutecharm": {
+  "name": "Cute Charm",
+  "nameJa": "メロメロボディ"
+ },
+ "damp": {
+  "name": "Damp",
+  "nameJa": "しめりけ"
+ },
+ "defiant": {
+  "name": "Defiant",
+  "nameJa": "まけんき"
+ },
+ "disguise": {
+  "name": "Disguise",
+  "nameJa": "ばけのかわ"
+ },
+ "download": {
+  "name": "Download",
+  "nameJa": "ダウンロード"
+ },
+ "dragonize": {
+  "name": "Dragonize",
+  "nameJa": "ドラゴンスキン"
+ },
+ "dragonsmaw": {
+  "name": "Dragon's Maw",
+  "nameJa": "りゅうのあぎと"
+ },
+ "drizzle": {
+  "name": "Drizzle",
+  "nameJa": "あめふらし"
+ },
+ "drought": {
+  "name": "Drought",
+  "nameJa": "ひでり"
+ },
+ "dryskin": {
+  "name": "Dry Skin",
+  "nameJa": "かんそうはだ"
+ },
+ "earlybird": {
+  "name": "Early Bird",
+  "nameJa": "はやおき"
+ },
+ "eartheater": {
+  "name": "Earth Eater",
+  "nameJa": "どしょく"
+ },
+ "eelevate": {
+  "name": "Eelevate",
+  "nameJa": "うなぎのぼり"
+ },
+ "effectspore": {
+  "name": "Effect Spore",
+  "nameJa": "ほうし"
+ },
+ "electricsurge": {
+  "name": "Electric Surge",
+  "nameJa": "エレキメイカー"
+ },
+ "electromorphosis": {
+  "name": "Electromorphosis",
+  "nameJa": "でんきにかえる"
+ },
+ "emergencyexit": {
+  "name": "Emergency Exit",
+  "nameJa": "ききかいひ"
+ },
+ "fairyaura": {
+  "name": "Fairy Aura",
+  "nameJa": "フェアリーオーラ"
+ },
+ "filter": {
+  "name": "Filter",
+  "nameJa": "フィルター"
+ },
+ "firemane": {
+  "name": "Fire Mane",
+  "nameJa": "ほのおのたてがみ"
+ },
+ "flamebody": {
+  "name": "Flame Body",
+  "nameJa": "ほのおのからだ"
+ },
+ "flashfire": {
+  "name": "Flash Fire",
+  "nameJa": "もらいび"
+ },
+ "flowerveil": {
+  "name": "Flower Veil",
+  "nameJa": "フラワーベール"
+ },
+ "fluffy": {
+  "name": "Fluffy",
+  "nameJa": "もふもふ"
+ },
+ "forecast": {
+  "name": "Forecast",
+  "nameJa": "てんきや"
+ },
+ "forewarn": {
+  "name": "Forewarn",
+  "nameJa": "よちむ"
+ },
+ "friendguard": {
+  "name": "Friend Guard",
+  "nameJa": "フレンドガード"
+ },
+ "frisk": {
+  "name": "Frisk",
+  "nameJa": "おみとおし"
+ },
+ "furcoat": {
+  "name": "Fur Coat",
+  "nameJa": "ファーコート"
+ },
+ "galewings": {
+  "name": "Gale Wings",
+  "nameJa": "はやてのつばさ"
+ },
+ "gluttony": {
+  "name": "Gluttony",
+  "nameJa": "くいしんぼう"
+ },
+ "goodasgold": {
+  "name": "Good as Gold",
+  "nameJa": "おうごんのからだ"
+ },
+ "gooey": {
+  "name": "Gooey",
+  "nameJa": "ぬめぬめ"
+ },
+ "grasspelt": {
+  "name": "Grass Pelt",
+  "nameJa": "くさのけがわ"
+ },
+ "grassysurge": {
+  "name": "Grassy Surge",
+  "nameJa": "グラスメイカー"
+ },
+ "guarddog": {
+  "name": "Guard Dog",
+  "nameJa": "ばんけん"
+ },
+ "guts": {
+  "name": "Guts",
+  "nameJa": "こんじょう"
+ },
+ "harvest": {
+  "name": "Harvest",
+  "nameJa": "しゅうかく"
+ },
+ "healer": {
+  "name": "Healer",
+  "nameJa": "いやしのこころ"
+ },
+ "heatproof": {
+  "name": "Heatproof",
+  "nameJa": "たいねつ"
+ },
+ "heavymetal": {
+  "name": "Heavy Metal",
+  "nameJa": "ヘヴィメタル"
+ },
+ "hospitality": {
+  "name": "Hospitality",
+  "nameJa": "おもてなし"
+ },
+ "hugepower": {
+  "name": "Huge Power",
+  "nameJa": "ちからもち"
+ },
+ "hungerswitch": {
+  "name": "Hunger Switch",
+  "nameJa": "はらぺこスイッチ"
+ },
+ "hustle": {
+  "name": "Hustle",
+  "nameJa": "はりきり"
+ },
+ "hydration": {
+  "name": "Hydration",
+  "nameJa": "うるおいボディ"
+ },
+ "hypercutter": {
+  "name": "Hyper Cutter",
+  "nameJa": "かいりきバサミ"
+ },
+ "icebody": {
+  "name": "Ice Body",
+  "nameJa": "アイスボディ"
+ },
+ "illuminate": {
+  "name": "Illuminate",
+  "nameJa": "はっこう"
+ },
+ "illusion": {
+  "name": "Illusion",
+  "nameJa": "イリュージョン"
+ },
+ "immunity": {
+  "name": "Immunity",
+  "nameJa": "めんえき"
+ },
+ "imposter": {
+  "name": "Imposter",
+  "nameJa": "かわりもの"
+ },
+ "infiltrator": {
+  "name": "Infiltrator",
+  "nameJa": "すりぬけ"
+ },
+ "innardsout": {
+  "name": "Innards Out",
+  "nameJa": "とびだすなかみ"
+ },
+ "innerfocus": {
+  "name": "Inner Focus",
+  "nameJa": "せいしんりょく"
+ },
+ "insomnia": {
+  "name": "Insomnia",
+  "nameJa": "ふみん"
+ },
+ "intimidate": {
+  "name": "Intimidate",
+  "nameJa": "いかく"
+ },
+ "ironfist": {
+  "name": "Iron Fist",
+  "nameJa": "てつのこぶし"
+ },
+ "justified": {
+  "name": "Justified",
+  "nameJa": "せいぎのこころ"
+ },
+ "keeneye": {
+  "name": "Keen Eye",
+  "nameJa": "するどいめ"
+ },
+ "klutz": {
+  "name": "Klutz",
+  "nameJa": "ぶきよう"
+ },
+ "leafguard": {
+  "name": "Leaf Guard",
+  "nameJa": "リーフガード"
+ },
+ "levitate": {
+  "name": "Levitate",
+  "nameJa": "ふゆう"
+ },
+ "libero": {
+  "name": "Libero",
+  "nameJa": "リベロ"
+ },
+ "lightmetal": {
+  "name": "Light Metal",
+  "nameJa": "ライトメタル"
+ },
+ "lightningrod": {
+  "name": "Lightning Rod",
+  "nameJa": "ひらいしん"
+ },
+ "limber": {
+  "name": "Limber",
+  "nameJa": "じゅうなん"
+ },
+ "liquidooze": {
+  "name": "Liquid Ooze",
+  "nameJa": "ヘドロえき"
+ },
+ "liquidvoice": {
+  "name": "Liquid Voice",
+  "nameJa": "うるおいボイス"
+ },
+ "longreach": {
+  "name": "Long Reach",
+  "nameJa": "えんかく"
+ },
+ "magicbounce": {
+  "name": "Magic Bounce",
+  "nameJa": "マジックミラー"
+ },
+ "magicguard": {
+  "name": "Magic Guard",
+  "nameJa": "マジックガード"
+ },
+ "magician": {
+  "name": "Magician",
+  "nameJa": "マジシャン"
+ },
+ "magmaarmor": {
+  "name": "Magma Armor",
+  "nameJa": "マグマのよろい"
+ },
+ "marvelscale": {
+  "name": "Marvel Scale",
+  "nameJa": "ふしぎなうろこ"
+ },
+ "megalauncher": {
+  "name": "Mega Launcher",
+  "nameJa": "メガランチャー"
+ },
+ "megasol": {
+  "name": "Mega Sol",
+  "nameJa": "メガソーラー"
+ },
+ "merciless": {
+  "name": "Merciless",
+  "nameJa": "ひとでなし"
+ },
+ "mimicry": {
+  "name": "Mimicry",
+  "nameJa": "ぎたい"
+ },
+ "minus": {
+  "name": "Minus",
+  "nameJa": "マイナス"
+ },
+ "mirrorarmor": {
+  "name": "Mirror Armor",
+  "nameJa": "ミラーアーマー"
+ },
+ "moldbreaker": {
+  "name": "Mold Breaker",
+  "nameJa": "かたやぶり"
+ },
+ "moody": {
+  "name": "Moody",
+  "nameJa": "ムラっけ"
+ },
+ "motordrive": {
+  "name": "Motor Drive",
+  "nameJa": "でんきエンジン"
+ },
+ "moxie": {
+  "name": "Moxie",
+  "nameJa": "じしんかじょう"
+ },
+ "multiscale": {
+  "name": "Multiscale",
+  "nameJa": "マルチスケイル"
+ },
+ "mummy": {
+  "name": "Mummy",
+  "nameJa": "ミイラ"
+ },
+ "naturalcure": {
+  "name": "Natural Cure",
+  "nameJa": "しぜんかいふく"
+ },
+ "noguard": {
+  "name": "No Guard",
+  "nameJa": "ノーガード"
+ },
+ "oblivious": {
+  "name": "Oblivious",
+  "nameJa": "どんかん"
+ },
+ "opportunist": {
+  "name": "Opportunist",
+  "nameJa": "びんじょう"
+ },
+ "overcoat": {
+  "name": "Overcoat",
+  "nameJa": "ぼうじん"
+ },
+ "overgrow": {
+  "name": "Overgrow",
+  "nameJa": "しんりょく"
+ },
+ "owntempo": {
+  "name": "Own Tempo",
+  "nameJa": "マイペース"
+ },
+ "parentalbond": {
+  "name": "Parental Bond",
+  "nameJa": "おやこあい"
+ },
+ "pickpocket": {
+  "name": "Pickpocket",
+  "nameJa": "わるいてぐせ"
+ },
+ "pickup": {
+  "name": "Pickup",
+  "nameJa": "ものひろい"
+ },
+ "piercingdrill": {
+  "name": "Piercing Drill",
+  "nameJa": "かんつうドリル"
+ },
+ "pixilate": {
+  "name": "Pixilate",
+  "nameJa": "フェアリースキン"
+ },
+ "plus": {
+  "name": "Plus",
+  "nameJa": "プラス"
+ },
+ "poisonheal": {
+  "name": "Poison Heal",
+  "nameJa": "ポイズンヒール"
+ },
+ "poisonpoint": {
+  "name": "Poison Point",
+  "nameJa": "どくのトゲ"
+ },
+ "poisontouch": {
+  "name": "Poison Touch",
+  "nameJa": "どくしゅ"
+ },
+ "prankster": {
+  "name": "Prankster",
+  "nameJa": "いたずらごころ"
+ },
+ "pressure": {
+  "name": "Pressure",
+  "nameJa": "プレッシャー"
+ },
+ "protean": {
+  "name": "Protean",
+  "nameJa": "へんげんじざい"
+ },
+ "psychicsurge": {
+  "name": "Psychic Surge",
+  "nameJa": "サイコメイカー"
+ },
+ "punkrock": {
+  "name": "Punk Rock",
+  "nameJa": "パンクロック"
+ },
+ "purepower": {
+  "name": "Pure Power",
+  "nameJa": "ヨガパワー"
+ },
+ "purifyingsalt": {
+  "name": "Purifying Salt",
+  "nameJa": "きよめのしお"
+ },
+ "queenlymajesty": {
+  "name": "Queenly Majesty",
+  "nameJa": "じょおうのいげん"
+ },
+ "quickdraw": {
+  "name": "Quick Draw",
+  "nameJa": "クイックドロウ"
+ },
+ "quickfeet": {
+  "name": "Quick Feet",
+  "nameJa": "はやあし"
+ },
+ "raindish": {
+  "name": "Rain Dish",
+  "nameJa": "あめうけざら"
+ },
+ "rattled": {
+  "name": "Rattled",
+  "nameJa": "びびり"
+ },
+ "receiver": {
+  "name": "Receiver",
+  "nameJa": "レシーバー"
+ },
+ "reckless": {
+  "name": "Reckless",
+  "nameJa": "すてみ"
+ },
+ "refrigerate": {
+  "name": "Refrigerate",
+  "nameJa": "フリーズスキン"
+ },
+ "regenerator": {
+  "name": "Regenerator",
+  "nameJa": "さいせいりょく"
+ },
+ "ripen": {
+  "name": "Ripen",
+  "nameJa": "じゅくせい"
+ },
+ "rivalry": {
+  "name": "Rivalry",
+  "nameJa": "とうそうしん"
+ },
+ "rockhead": {
+  "name": "Rock Head",
+  "nameJa": "いしあたま"
+ },
+ "roughskin": {
+  "name": "Rough Skin",
+  "nameJa": "さめはだ"
+ },
+ "runaway": {
+  "name": "Run Away",
+  "nameJa": "にげあし"
+ },
+ "sandforce": {
+  "name": "Sand Force",
+  "nameJa": "すなのちから"
+ },
+ "sandrush": {
+  "name": "Sand Rush",
+  "nameJa": "すなかき"
+ },
+ "sandspit": {
+  "name": "Sand Spit",
+  "nameJa": "すなはき"
+ },
+ "sandstream": {
+  "name": "Sand Stream",
+  "nameJa": "すなおこし"
+ },
+ "sandveil": {
+  "name": "Sand Veil",
+  "nameJa": "すながくれ"
+ },
+ "sapsipper": {
+  "name": "Sap Sipper",
+  "nameJa": "そうしょく"
+ },
+ "scrappy": {
+  "name": "Scrappy",
+  "nameJa": "きもったま"
+ },
+ "screencleaner": {
+  "name": "Screen Cleaner",
+  "nameJa": "バリアフリー"
+ },
+ "seedsower": {
+  "name": "Seed Sower",
+  "nameJa": "こぼれダネ"
+ },
+ "shadowtag": {
+  "name": "Shadow Tag",
+  "nameJa": "かげふみ"
+ },
+ "sharpness": {
+  "name": "Sharpness",
+  "nameJa": "きれあじ"
+ },
+ "shedskin": {
+  "name": "Shed Skin",
+  "nameJa": "だっぴ"
+ },
+ "sheerforce": {
+  "name": "Sheer Force",
+  "nameJa": "ちからずく"
+ },
+ "shellarmor": {
+  "name": "Shell Armor",
+  "nameJa": "シェルアーマー"
+ },
+ "shielddust": {
+  "name": "Shield Dust",
+  "nameJa": "りんぷん"
+ },
+ "skilllink": {
+  "name": "Skill Link",
+  "nameJa": "スキルリンク"
+ },
+ "slowstart": {
+  "name": "Slow Start",
+  "nameJa": "スロースタート"
+ },
+ "slushrush": {
+  "name": "Slush Rush",
+  "nameJa": "ゆきかき"
+ },
+ "sniper": {
+  "name": "Sniper",
+  "nameJa": "スナイパー"
+ },
+ "snowcloak": {
+  "name": "Snow Cloak",
+  "nameJa": "ゆきがくれ"
+ },
+ "snowwarning": {
+  "name": "Snow Warning",
+  "nameJa": "ゆきふらし"
+ },
+ "solarpower": {
+  "name": "Solar Power",
+  "nameJa": "サンパワー"
+ },
+ "solidrock": {
+  "name": "Solid Rock",
+  "nameJa": "ハードロック"
+ },
+ "soundproof": {
+  "name": "Soundproof",
+  "nameJa": "ぼうおん"
+ },
+ "specialorder": {
+  "name": "Special Order",
+  "nameJa": "とくじょう"
+ },
+ "speedboost": {
+  "name": "Speed Boost",
+  "nameJa": "かそく"
+ },
+ "spicyspray": {
+  "name": "Spicy Spray",
+  "nameJa": "とびだすハバネロ"
+ },
+ "stakeout": {
+  "name": "Stakeout",
+  "nameJa": "はりこみ"
+ },
+ "stall": {
+  "name": "Stall",
+  "nameJa": "あとだし"
+ },
+ "stalwart": {
+  "name": "Stalwart",
+  "nameJa": "すじがねいり"
+ },
+ "stamina": {
+  "name": "Stamina",
+  "nameJa": "じきゅうりょく"
+ },
+ "stancechange": {
+  "name": "Stance Change",
+  "nameJa": "バトルスイッチ"
+ },
+ "static": {
+  "name": "Static",
+  "nameJa": "せいでんき"
+ },
+ "steadfast": {
+  "name": "Steadfast",
+  "nameJa": "ふくつのこころ"
+ },
+ "steelyspirit": {
+  "name": "Steely Spirit",
+  "nameJa": "はがねのせいしん"
+ },
+ "stench": {
+  "name": "Stench",
+  "nameJa": "あくしゅう"
+ },
+ "stickyhold": {
+  "name": "Sticky Hold",
+  "nameJa": "ねんちゃく"
+ },
+ "stormdrain": {
+  "name": "Storm Drain",
+  "nameJa": "よびみず"
+ },
+ "strongjaw": {
+  "name": "Strong Jaw",
+  "nameJa": "がんじょうあご"
+ },
+ "sturdy": {
+  "name": "Sturdy",
+  "nameJa": "がんじょう"
+ },
+ "suctioncups": {
+  "name": "Suction Cups",
+  "nameJa": "きゅうばん"
+ },
+ "superluck": {
+  "name": "Super Luck",
+  "nameJa": "きょううん"
+ },
+ "supersweetsyrup": {
+  "name": "Supersweet Syrup",
+  "nameJa": "かんろなミツ"
+ },
+ "supremeoverlord": {
+  "name": "Supreme Overlord",
+  "nameJa": "そうだいしょう"
+ },
+ "surgesurfer": {
+  "name": "Surge Surfer",
+  "nameJa": "サーフテール"
+ },
+ "swarm": {
+  "name": "Swarm",
+  "nameJa": "むしのしらせ"
+ },
+ "sweetveil": {
+  "name": "Sweet Veil",
+  "nameJa": "スイートベール"
+ },
+ "swiftswim": {
+  "name": "Swift Swim",
+  "nameJa": "すいすい"
+ },
+ "symbiosis": {
+  "name": "Symbiosis",
+  "nameJa": "きょうせい"
+ },
+ "synchronize": {
+  "name": "Synchronize",
+  "nameJa": "シンクロ"
+ },
+ "tangledfeet": {
+  "name": "Tangled Feet",
+  "nameJa": "ちどりあし"
+ },
+ "technician": {
+  "name": "Technician",
+  "nameJa": "テクニシャン"
+ },
+ "telepathy": {
+  "name": "Telepathy",
+  "nameJa": "テレパシー"
+ },
+ "thermalexchange": {
+  "name": "Thermal Exchange",
+  "nameJa": "ねつこうかん"
+ },
+ "thickfat": {
+  "name": "Thick Fat",
+  "nameJa": "あついしぼう"
+ },
+ "torrent": {
+  "name": "Torrent",
+  "nameJa": "げきりゅう"
+ },
+ "toughclaws": {
+  "name": "Tough Claws",
+  "nameJa": "かたいツメ"
+ },
+ "toxicboost": {
+  "name": "Toxic Boost",
+  "nameJa": "どくぼうそう"
+ },
+ "toxicdebris": {
+  "name": "Toxic Debris",
+  "nameJa": "どくげしょう"
+ },
+ "trace": {
+  "name": "Trace",
+  "nameJa": "トレース"
+ },
+ "transistor": {
+  "name": "Transistor",
+  "nameJa": "トランジスタ"
+ },
+ "unaware": {
+  "name": "Unaware",
+  "nameJa": "てんねん"
+ },
+ "unburden": {
+  "name": "Unburden",
+  "nameJa": "かるわざ"
+ },
+ "unnerve": {
+  "name": "Unnerve",
+  "nameJa": "きんちょうかん"
+ },
+ "unseenfist": {
+  "name": "Unseen Fist",
+  "nameJa": "ふかしのこぶし"
+ },
+ "vitalspirit": {
+  "name": "Vital Spirit",
+  "nameJa": "やるき"
+ },
+ "voltabsorb": {
+  "name": "Volt Absorb",
+  "nameJa": "ちくでん"
+ },
+ "wanderingspirit": {
+  "name": "Wandering Spirit",
+  "nameJa": "さまようたましい"
+ },
+ "waterabsorb": {
+  "name": "Water Absorb",
+  "nameJa": "ちょすい"
+ },
+ "waterbubble": {
+  "name": "Water Bubble",
+  "nameJa": "すいほう"
+ },
+ "watercompaction": {
+  "name": "Water Compaction",
+  "nameJa": "みずがため"
+ },
+ "waterveil": {
+  "name": "Water Veil",
+  "nameJa": "みずのベール"
+ },
+ "weakarmor": {
+  "name": "Weak Armor",
+  "nameJa": "くだけるよろい"
+ },
+ "whitesmoke": {
+  "name": "White Smoke",
+  "nameJa": "しろいけむり"
+ },
+ "zerotohero": {
+  "name": "Zero to Hero",
+  "nameJa": "マイティチェンジ"
+ }
+}

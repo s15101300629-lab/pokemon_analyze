@@ -5,7 +5,7 @@
 - 形: **Webアプリ(PWA)**。スマホ・PCのブラウザで動く。サーバー不要。
 - 技術: **TypeScript + React + Vite**。保存は端末内(localStorage)。
 - 計算エンジン: **@smogon/calc(MIT)を土台**+チャンピオンズ差分を自前で上書き。
-- データ: **PokeAPI=日本語名**、**Showdown データ=種族値/技/メガ**、**自前JSON=チャンピオンズ固有仕様**。
+- データ: **Showdown の champions mod=チャンピオンズ仕様そのもの**(種族値・技調整・覚える技・使用可否)、**PokeAPI=日本語名**。自前補正は最小限。
 - 実行時にAPIを叩かない。ビルド時にJSON化して同梱(速い・オフライン可・API障害の影響なし)。
 
 ## 2. 要件
@@ -39,9 +39,11 @@
 | バトルデータベース(champs.pokedb.tokyo) | 使用率・型・構築記事 | 公開APIなし。CORS/プロキシで直取得不可 | 環境データ(手動/定期タスクでJSON化) |
 | 自前 overrides.json | チャンピオンズ固有を正確に管理 | 手作業で保守 | 技調整・没収技・追加技・新メガ・状態異常 |
 | 参考: ChampDex calc | 能力P・メガ対応済。Smogonと95%一致検証公開 | 自作の代替ではない | **答え合わせ用** |
-→ 採用: PokeAPI+Showdown+overrides。ChampDex を検証の基準に使う。
+| Showdown champions mod(data/mods/champions) | **チャンピオンズ専用**。技調整・没収技・PP上限20・能力P式・使用可否(BSS Reg M-D)を収録 | Showdown更新待ちのラグ | **仕様の正**(M1で採用) |
+→ 採用: Showdown champions mod+PokeAPI。ChampDex を検証の基準に使う。
+- M1 実績(12/8): 使用可381体(メガ含)・技520・持ち物178・特性228。日本語名欠け0(手動補完11件)。CLAUDE.md 7章の技調整/没収/追加技は全て一致。
 
-## 4. チャンピオンズ差分の扱い(overrides.json)
+## 4. チャンピオンズ差分の扱い(M1以降: Showdown champions mod で大半カバー。下表は検証項目)
 | 項目 | 方法 |
 |---|---|
 | 能力P | EV変換 EV=8P−4(P≥1、0P=0)で Lv50 実数値が一致。合計が旧上限510超(例 32/32/2=516)になる場合は実数値を直接注入。M2でテスト |
