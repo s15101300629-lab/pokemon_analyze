@@ -54,7 +54,7 @@ button { background: var(--accent); color: #fff; border: none; cursor: pointer; 
 .checks { display: grid; grid-template-columns: 1fr 1fr; }
 .checks label { flex-direction: row; align-items: center; color: var(--text); font-size: 0.9rem; }
 .checks input { width: auto; }
-.tabs { display: grid; grid-template-columns: 1fr 1fr; gap: 0; margin-bottom: 12px; position: sticky; top: 0; z-index: 2; background: var(--bg); padding: 4px 0; }
+.tabs { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 0; margin-bottom: 12px; position: sticky; top: 0; z-index: 2; background: var(--bg); padding: 4px 0; }
 .tabs button { border-radius: 0; background: var(--card); color: var(--sub); border: 1px solid var(--border); }
 .tabs button:first-child { border-radius: 8px 0 0 8px; }
 .tabs button:last-child { border-radius: 0 8px 8px 0; }
@@ -86,3 +86,27 @@ textarea { width: 100%; font: 13px ui-monospace, monospace; color: var(--text); 
 .vs { display: flex; align-items: center; justify-content: center; gap: 8px; margin-bottom: 4px; }
 .vs .arrow { color: var(--sub); font-size: 1.2rem; }
 .member-head { display: flex; align-items: center; gap: 8px; }
+details.card > summary { list-style: none; cursor: pointer; }
+details.card > summary::-webkit-details-marker { display: none; }
+details.card > summary h2 { display: inline; }
+details.card > summary::after { content: ' ▼'; color: var(--sub); font-size: 0.8rem; }
+details[open].card > summary::after { content: ' ▲'; }
+h3 { font-size: 0.95rem; margin: 12px 0 4px; }
+.scroll { overflow-x: auto; }
+table.grid { border-collapse: collapse; font-size: 12px; font-variant-numeric: tabular-nums; }
+table.grid.wide { width: 100%; }
+table.grid th, table.grid td { border: 1px solid var(--border); padding: 4px; text-align: center; white-space: nowrap; }
+table.grid th { font-weight: 600; background: var(--bg); }
+table.grid.wide td:nth-child(2), table.grid.wide td:nth-child(3) { white-space: normal; text-align: left; }
+.m4 { background: #f4b4b4; color: #000; } .m2 { background: #fbdcdc; color: #000; }
+.mres { background: #dbe8fb; color: #000; } .m0 { background: #b9cff5; color: #000; }
+td.good { background: #d6f2df; color: #000; } td.bad { background: #fbdcdc; color: #000; }
+tr.mine th, tr.mine td { font-weight: 700; color: var(--accent); }
+.opp-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+.opp-grid .picker-panel { grid-column: span 2; }
+.picks { padding-left: 20px; margin: 0 0 8px; }
+.picks li { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-bottom: 6px; }
+.pick { display: inline-flex; align-items: center; gap: 2px; font-weight: 600; }
+.opp-grid .picker-current { font-size: 14px; padding: 6px; }
+.opp-grid .picker-current > .sub { display: none; }
+.opp-grid .picker-current .poke-img { width: 32px !important; height: 32px !important; }
