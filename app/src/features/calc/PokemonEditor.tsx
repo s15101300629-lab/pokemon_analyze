@@ -94,23 +94,43 @@ export function PokemonEditor({ title, value, onChange, showBoost }: Props) {
         </select>
       </label>
       <div className="sp">
-        {STAT_KEYS.map((k) => (
-          <label key={k}>
-            {STAT_LABEL[k]}
-            <input
-              type="number"
-              inputMode="numeric"
-              min={0}
-              max={SP_STAT_MAX}
-              value={value.sp[k] ?? 0}
-              onChange={(e) => {
-                const v = Math.max(0, Math.min(SP_STAT_MAX, Number(e.target.value) || 0))
-                set({ sp: { ...value.sp, [k]: v } })
-              }}
-            />
-            <span className="stat">{stats?.[k] ?? '-'}</span>
-          </label>
-        ))}
+        {STAT_KEYS.map((k) => {
+          const cur = value.sp[k] ?? 0
+          const setSp = (v: number) => set({ sp: { ...value.sp, [k]: Math.max(0, Math.min(SP_STAT_MAX, v)) } })
+          return (
+            <div key={k} className="sp-col">
+              <span className="sp-name">{STAT_LABEL[k]}</span>
+              <button
+                type="button"
+                className="step"
+                aria-label={`${STAT_LABEL[k]}の能力Pを増やす`}
+                disabled={cur >= SP_STAT_MAX || spTotal >= SP_TOTAL_MAX}
+                onClick={() => setSp(cur + 1)}
+              >
+                ＋
+              </button>
+              <input
+                type="number"
+                inputMode="numeric"
+                min={0}
+                max={SP_STAT_MAX}
+                value={cur}
+                aria-label={`${STAT_LABEL[k]}の能力P`}
+                onChange={(e) => setSp(Number(e.target.value) || 0)}
+              />
+              <button
+                type="button"
+                className="step"
+                aria-label={`${STAT_LABEL[k]}の能力Pを減らす`}
+                disabled={cur <= 0}
+                onClick={() => setSp(cur - 1)}
+              >
+                −
+              </button>
+              <span className="stat">{stats?.[k] ?? '-'}</span>
+            </div>
+          )
+        })}
       </div>
       <p className={spTotal > SP_TOTAL_MAX ? 'sub error' : 'sub'}>
         能力P {spTotal}/{SP_TOTAL_MAX}

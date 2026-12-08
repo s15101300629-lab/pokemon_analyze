@@ -14,9 +14,6 @@ export default function App() {
   }
   return (
     <main>
-      <header className="brand">
-        <img src={`${import.meta.env.BASE_URL}logo.png`} alt="POKE ANALYTICS" />
-      </header>
       <nav className="tabs">
         <button type="button" className={tab === 'calc' ? 'active' : ''} onClick={() => go('calc')}>
           ダメ計

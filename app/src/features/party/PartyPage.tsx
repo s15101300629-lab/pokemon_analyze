@@ -1,6 +1,5 @@
 import { Fragment, useEffect, useMemo, useState } from 'react'
 import { learnsets, moves, speciesById } from '../../data'
-import { checkParty } from '../../engine/rules'
 import { exportParty, importParty } from '../../engine/showdown'
 import type { Preset } from '../../presets'
 import { emptyMembers as empty, loadParties as load, saveParties, type Party, type PartyStore as Store } from './storage'
@@ -52,7 +51,6 @@ export function PartyPage({ onOpenCalc }: { onOpenCalc: () => void }) {
   useEffect(() => saveParties(store), [store])
 
   const party = store.parties[store.current] ?? store.parties[0]
-  const issues = checkParty(party.members)
   const setParty = (p: Party) =>
     setStore((s) => ({ ...s, parties: s.parties.map((x, i) => (i === s.current ? p : x)) }))
   const setMember = (i: number, m: Preset | null) =>
@@ -97,21 +95,6 @@ export function PartyPage({ onOpenCalc }: { onOpenCalc: () => void }) {
           複製
         </button>
       </div>
-
-      <section className="card">
-        <h2>ルール検査</h2>
-        {issues.length === 0 ? (
-          <p>問題なし</p>
-        ) : (
-          <ul className="issues">
-            {issues.map((x, i) => (
-              <li key={i} className={x.level}>
-                {x.level === 'error' ? '✕' : '△'} {x.message}
-              </li>
-            ))}
-          </ul>
-        )}
-      </section>
 
       <ul className="party-grid">
         {party.members.map((m, i) => (
