@@ -70,3 +70,9 @@ button.danger { color: var(--error); margin-bottom: 24px; }
 .issues .error { color: var(--error); }
 .issues .warn { color: var(--sub); }
 textarea { width: 100%; font: 13px ui-monospace, monospace; color: var(--text); background: var(--bg); border: 1px solid var(--border); border-radius: 8px; padding: 8px; margin: 8px 0; }
+.field { margin-bottom: 8px; }
+.field-label { display: block; font-size: 0.8rem; color: var(--sub); margin-bottom: 4px; }
+.picker-current { background: var(--card); color: var(--text); border: 1px solid var(--border); text-align: left; display: flex; justify-content: space-between; }
+.picker-panel { border: 1px solid var(--border); border-radius: 8px; padding: 8px; margin-top: 4px; background: var(--bg); }
+.picker-list { list-style: none; margin: 8px 0 0; padding: 0; max-height: 320px; overflow-y: auto; }
+.picker-list button { background: transparent; color: var(--text); text-align: left; display: flex; justify-content: space-between; border-radius: 0; border-bottom: 1px solid var(--border); padding: 10px 4px; }

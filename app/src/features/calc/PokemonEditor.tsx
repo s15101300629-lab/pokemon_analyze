@@ -1,5 +1,5 @@
-import { useId } from 'react'
-import { abilities, items, natures, species, speciesById, typesJa } from '../../data'
+import { abilities, items, learnsets, natures, speciesById, typesJa, type Species } from '../../data'
+import { SpeciesPicker } from './SpeciesPicker'
 import { calcStats } from '../../engine/calc'
 import { SP_STAT_MAX, SP_TOTAL_MAX, type StatKey } from '../../engine/stats'
 import type { Preset } from '../../presets'
@@ -25,7 +25,6 @@ interface Props {
 }
 
 export function PokemonEditor({ title, value, onChange, showBoost }: Props) {
-  const listId = useId()
   const s = speciesById.get(value.speciesId)
   const set = (patch: Partial<Preset>) => onChange({ ...value, ...patch })
   const spTotal = Object.values(value.sp).reduce((a, b) => a + (b ?? 0), 0)
@@ -36,14 +35,13 @@ export function PokemonEditor({ title, value, onChange, showBoost }: Props) {
     stats = null
   }
 
-  const pickSpecies = (name: string) => {
-    const hit = species.find((x) => x.nameJa === name)
-    if (!hit) return
+  const pickSpecies = (hit: Species) => {
     const megaItem = hit.requiredItem ? Object.keys(items).find((k) => items[k].name === hit.requiredItem) : undefined
     set({
       speciesId: hit.id,
       label: hit.nameJa,
       ability: hit.abilities[0],
+      moves: value.moves.filter((m) => learnsets[hit.id]?.includes(m)),
       item: megaItem ?? (value.item && items[value.item]?.megaStone ? undefined : value.item),
     })
   }
@@ -53,21 +51,10 @@ export function PokemonEditor({ title, value, onChange, showBoost }: Props) {
   return (
     <section className="card">
       <h2>{title}</h2>
-      <label>
-        ポケモン
-        <input
-          list={listId}
-          defaultValue={s?.nameJa}
-          key={value.speciesId}
-          placeholder="名前で検索"
-          onChange={(e) => pickSpecies(e.target.value)}
-        />
-        <datalist id={listId}>
-          {species.map((x) => (
-            <option key={x.id} value={x.nameJa} />
-          ))}
-        </datalist>
-      </label>
+      <div className="field">
+        <span className="field-label">ポケモン</span>
+        <SpeciesPicker value={value.speciesId} onPick={pickSpecies} />
+      </div>
       {s && (
         <p className="sub">
           {s.types.map((t) => typesJa[t]).join('/')} ・ 種族値 {STAT_KEYS.map((k) => s.baseStats[k]).join('-')}
