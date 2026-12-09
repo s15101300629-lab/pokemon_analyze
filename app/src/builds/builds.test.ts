@@ -41,7 +41,7 @@ describe('エース相性', () => {
     const { aceCell } = await import('./ace')
     const { top20 } = await import('../presets')
     const b = builds[0]
-    const surf = { ...b.members[4], boosts: { spa: 2 } }
+    const surf = { ...b.members[5], boosts: { spa: 2 } }
     expect(aceCell(surf, top20[0], true).mark).toBe('◎')
   })
 })
