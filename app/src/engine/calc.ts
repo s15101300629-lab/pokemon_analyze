@@ -129,9 +129,29 @@ function roughKo(hp: number, min: number, max: number): string {
   return best === worst ? `確定${best}発` : `乱数${best}発〜確定${worst}発`
 }
 
+const pokeRound = (x: number) => (x % 1 > 0.5 ? Math.ceil(x) : Math.floor(x))
+/**
+ * @smogon/calc 0.12 の Champions 計算は M-D 追加の持ち物(こだわりハチマキ/メガネ・とつげきチョッキ)を
+ * 反映しないので、実数値に ×1.5 を掛けて補う(SV と同じ補正値)。
+ * calculate() 内で clone() されると実数値が計算し直されるため、clone 後にも掛け直す。
+ */
+function withMdItem(p: Pokemon, role: 'atk' | 'def'): Pokemon {
+  const stat = role === 'atk' ? (p.item === 'Choice Band' ? 'atk' : p.item === 'Choice Specs' ? 'spa' : null) : p.item === 'Assault Vest' ? 'spd' : null
+  if (!stat) return p
+  const orig = p.clone.bind(p)
+  p.clone = () => {
+    const c = orig()
+    c.rawStats[stat] = pokeRound(c.rawStats[stat] * 1.5)
+    c.stats[stat] = c.rawStats[stat]
+    c.clone = p.clone
+    return c
+  }
+  return p
+}
+
 export function calcDamage(attacker: PokemonSet, defender: PokemonSet, moveId: string, cond: Conditions = {}): CalcResult {
-  const a = toPokemon(attacker)
-  const d = toPokemon(defender)
+  const a = withMdItem(toPokemon(attacker), 'atk')
+  const d = withMdItem(toPokemon(defender), 'def')
   const field = new Field({
     gameType: 'Singles',
     weather: cond.weather,

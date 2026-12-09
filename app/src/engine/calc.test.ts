@@ -84,3 +84,27 @@ describe('特性による天候の自動適用', () => {
     expect(autoConditions(v3.charizardY, v3.corviknight, { weather: 'Rain' }).weather).toBe('Rain')
   })
 })
+
+describe('M-D 追加の持ち物(calc 未対応分を補正)', () => {
+  const prima: PokemonSet = { speciesId: 'primarina', nature: 'modest', sp: { hp: 32, spa: 27 } }
+  const latios: PokemonSet = { speciesId: 'latios', nature: 'timid', sp: { spa: 32, spe: 32 } }
+  const chomp: PokemonSet = { speciesId: 'garchomp', nature: 'jolly', sp: { atk: 32, spe: 32 } }
+  it('こだわりメガネで特殊技が約1.5倍', () => {
+    const n = calcDamage(prima, chomp, 'moonblast').max
+    const s = calcDamage({ ...prima, item: 'choicespecs' }, chomp, 'moonblast').max
+    expect(s / n).toBeGreaterThan(1.45)
+    expect(s / n).toBeLessThan(1.55)
+  })
+  it('こだわりハチマキで物理技が約1.5倍', () => {
+    const n = calcDamage(chomp, prima, 'earthquake').max
+    const b = calcDamage({ ...chomp, item: 'choiceband' }, prima, 'earthquake').max
+    expect(b / n).toBeGreaterThan(1.45)
+  })
+  it('とつげきチョッキで特殊技の被ダメが約2/3、物理は変わらない', () => {
+    const n = calcDamage(latios, prima, 'thunderbolt').max
+    const v = calcDamage(latios, { ...prima, item: 'assaultvest' }, 'thunderbolt').max
+    expect(v / n).toBeLessThan(0.7)
+    expect(calcDamage(chomp, { ...prima, item: 'assaultvest' }, 'earthquake').max).toBe(calcDamage(chomp, prima, 'earthquake').max)
+  })
+})
+
