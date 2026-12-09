@@ -37,11 +37,10 @@ describe('エース相性', () => {
     expect(rate(60, 70)).toBe('△')
     expect(rate(30, 70)).toBe('×')
   })
-  test('展開: +2サーフゴーはアシレーヌに◎', async () => {
+  test('展開: 珠ヒードランはメガグソクに◎(上から確1)', async () => {
     const { aceCell } = await import('./ace')
     const { top20 } = await import('../presets')
     const b = builds[0]
-    const surf = { ...b.members[5], boosts: { spa: 2 } }
-    expect(aceCell(surf, top20[0], false).mark).toBe('◎')
+    expect(aceCell(b.members[5], top20[1], false).mark).toBe('◎')
   })
 })
