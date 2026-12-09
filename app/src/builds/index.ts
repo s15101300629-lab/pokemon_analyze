@@ -4,6 +4,7 @@
  */
 import type { Preset } from '../presets'
 import { v3Team } from '../presets'
+import type { AceSpec } from './ace'
 
 export interface BuildMember extends Preset {
   role: string
@@ -21,6 +22,10 @@ export interface Build {
   howTo?: string[]
   picks: { vs: string; lead: string; back: string; mega: string }[]
   weak: { vs: string; plan: string }[]
+  /** 相手に合わせる: 候補(エース)と積み段階。screens=被ダメを両壁ありで計算 */
+  aces?: { list: AceSpec[]; screens: boolean; why: Record<number, string> }
+  /** 先発の切替: 相手にこのポケモン(top20 の speciesId)がいたら */
+  leads?: { default: string; rules: { ids: string[]; lead: string; why: string }[] }
 }
 
 const P = (label: string, role: string, p: Omit<BuildMember, 'label' | 'role'>): BuildMember => ({ label, role, ...p })
@@ -67,6 +72,28 @@ export const builds: Build[] = [
       { vs: 'かたやぶり・連続技・ねこだまし', plan: 'がんじょう/タスキ貫通 → 先発を変える' },
       { vs: 'グライオン(どくまも)', plan: 'ギャラ たきのぼり80-96%。後ろに回す' },
     ],
+    aces: {
+      screens: true,
+      list: [
+        { member: 2, boosts: { atk: 1, spe: 1 } },
+        { member: 3, boosts: { atk: 1, spe: 1 } },
+        { member: 4, boosts: { spa: 2 } },
+        { member: 5, boosts: { atk: 2 } },
+      ],
+      why: {
+        2: '壁下で最も硬い(D150・いかく)。ラティ兄妹・ドラン・ドラゴン・エレキ・リザに通る',
+        3: 'マルスケ+壁で一番積みやすい。ラムであくび無視、しんそくで先制。グソク・ゴリに強い',
+        4: '上位1位アシレ・3位グソクを見る特殊エース。おうごんのからだで あくび・ちょうはつ無効',
+        5: '電気の受け。ほけんでムンフォ・氷技を逆に起点にする',
+      },
+    },
+    leads: {
+      default: 'ブリジュラス',
+      rules: [
+        { ids: ['meowscarada', 'gyaradosmega'], lead: 'キラフロル', why: 'トリアク・かたやぶりで がんじょう貫通' },
+        { ids: ['hippowdon'], lead: 'キラフロル', why: 'あくび前にステロ+おきみやげ' },
+      ],
+    },
   },
   {
     id: 'm9-taimen-b',
@@ -97,6 +124,7 @@ export const builds: Build[] = [
       { vs: 'スカーフマスカーニャ', plan: 'キラ(タスキ→ヘドウェ確1)・ミミで受ける' },
       { vs: 'ミミロップの被弾', plan: 'アシ・マンダの前にミミを置かない' },
     ],
+    aces: { screens: false, list: [0, 1, 2, 3, 4, 5].map((member) => ({ member })), why: {} },
   },
   {
     id: 'm9-v3',
@@ -121,5 +149,6 @@ export const builds: Build[] = [
       { vs: '電気', plan: '打点なし → マスカ/ガブ/アシレで受ける' },
       { vs: 'メガグソク', plan: 'リザY必須・メガY固定' },
     ],
+    aces: { screens: false, list: [0, 1, 2, 3, 4, 5].map((member) => ({ member })), why: {} },
   },
 ]

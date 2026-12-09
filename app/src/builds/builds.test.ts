@@ -27,3 +27,21 @@ describe.each(builds.map((b) => [b.name, b] as const))('%s', (_name, b) => {
     expect(Math.max(...sp)).toBeLessThanOrEqual(32)
   })
 })
+
+describe('エース相性', () => {
+  test('rate', async () => {
+    const { rate } = await import('./ace')
+    expect(rate(120, 30)).toBe('◎')
+    expect(rate(120, 70)).toBe('○')
+    expect(rate(60, 40)).toBe('○')
+    expect(rate(60, 70)).toBe('△')
+    expect(rate(30, 70)).toBe('×')
+  })
+  test('展開: +2サーフゴーはアシレーヌに◎', async () => {
+    const { aceCell } = await import('./ace')
+    const { top20 } = await import('../presets')
+    const b = builds[0]
+    const surf = { ...b.members[4], boosts: { spa: 2 } }
+    expect(aceCell(surf, top20[0], true).mark).toBe('◎')
+  })
+})
