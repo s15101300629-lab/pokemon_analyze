@@ -34,13 +34,13 @@ function PresetSelect({ onPick }: { onPick: (p: Preset) => void }) {
   )
 }
 
-function ResultRow({ moveId, result, error }: { moveId: string; result?: CalcResult; error?: string }) {
+function Result({ moveId, result, error }: { moveId: string; result?: CalcResult; error?: string }) {
   const m = moves[moveId]
   if (!m) return null
   const pct = Math.min(100, result?.maxPct ?? 0)
   const minPct = Math.min(100, result?.minPct ?? 0)
   return (
-    <li className="result">
+    <div className="result">
       <div className="result-head">
         <strong>{m.nameJa}</strong>
         <span className="sub">
@@ -65,7 +65,7 @@ function ResultRow({ moveId, result, error }: { moveId: string; result?: CalcRes
           </p>
         </>
       )}
-    </li>
+    </div>
   )
 }
 
@@ -84,7 +84,14 @@ export function CalcPage() {
         .sort((a, b) => moves[a].nameJa.localeCompare(moves[b].nameJa, 'ja')),
     [attacker.speciesId],
   )
-  const slots = [0, 1, 2, 3].map((i) => attacker.moves[i] ?? '')
+  const isDamaging = (id: string) => !!moves[id] && moves[id].category !== 'Status'
+  // 登録技(プリセット/パーティの技4つ)のうち攻撃技 → ワンタップ選択用
+  const registered = attacker.moves.filter(isDamaging)
+  const moveId =
+    state.moveId && isDamaging(state.moveId) && (damaging.includes(state.moveId) || registered.includes(state.moveId))
+      ? state.moveId
+      : (registered[0] ?? '')
+  const pickMove = (id: string) => update({ moveId: id })
 
   const eff = autoConditions(attacker, defender, cond)
   const WEATHER_JA: Record<string, string> = { Sun: 'はれ', Rain: 'あめ', Sand: 'すなあらし', Snow: 'ゆき' }
@@ -93,25 +100,26 @@ export function CalcPage() {
     eff.auto.includes('weather') && `天候「${WEATHER_JA[eff.weather!]}」`,
     eff.auto.includes('terrain') && `${TERRAIN_JA[eff.terrain!]}フィールド`,
   ].filter(Boolean)
-  const results = slots.map((id) => {
-    if (!id || moves[id]?.category === 'Status') return { id: '' }
+  let result: CalcResult | undefined
+  let error: string | undefined
+  if (moveId) {
     try {
-      return { id, result: calcDamage(attacker, defender, id, eff) }
+      result = calcDamage(attacker, defender, moveId, eff)
     } catch (e) {
-      return { id, error: (e as Error).message }
+      error = (e as Error).message
     }
-  })
+  }
 
   return (
     <>
       <div className="presets">
         <label>
-          攻撃側 <PresetSelect onPick={(p) => update({ attacker: p })} />
+          攻撃側 <PresetSelect onPick={(p) => update({ attacker: p, moveId: undefined })} />
         </label>
         <label>
           防御側 <PresetSelect onPick={(p) => update({ defender: p })} />
         </label>
-        <button type="button" onClick={() => update({ attacker: defender, defender: attacker })}>
+        <button type="button" onClick={() => update({ attacker: defender, defender: attacker, moveId: undefined })}>
           攻守入れ替え
         </button>
       </div>
@@ -121,30 +129,43 @@ export function CalcPage() {
           {speciesById.get(attacker.speciesId)?.nameJa} → {speciesById.get(defender.speciesId)?.nameJa}
         </h2>
         {autoNote.length > 0 && <p className="sub">特性で自動: {autoNote.join('・')}(場の設定で上書き可)</p>}
-        <div className="row">
-          {slots.map((id, i) => (
-            <select
-              key={i}
-              value={id}
-              onChange={(e) => {
-                const next = [...slots]
-                next[i] = e.target.value
-                update({ attacker: { ...attacker, moves: next } })
-              }}
-            >
-              <option value="">技{i + 1}</option>
-              {id && !damaging.includes(id) && moves[id] && <option value={id}>{moves[id].nameJa}</option>}
-              {damaging.map((m) => (
-                <option key={m} value={m}>
-                  {moves[m].nameJa}
-                </option>
-              ))}
-            </select>
-          ))}
-        </div>
       </section>
 
-      <PokemonEditor title="攻撃側" value={attacker} showBoost="atk" onChange={(v) => update({ attacker: v })} />
+      <PokemonEditor title="攻撃側" value={attacker} showBoost="atk" onChange={(v) => update({ attacker: v })}>
+        <div className="field">
+          <span className="field-label">技</span>
+          <select value={moveId} onChange={(e) => pickMove(e.target.value)} aria-label="攻撃側の技">
+            <option value="">技を選ぶ</option>
+            {registered.length > 0 && (
+              <optgroup label="登録技">
+                {registered.map((m) => (
+                  <option key={m} value={m}>
+                    {moves[m].nameJa}
+                  </option>
+                ))}
+              </optgroup>
+            )}
+            <optgroup label="覚える攻撃技">
+              {damaging
+                .filter((m) => !registered.includes(m))
+                .map((m) => (
+                  <option key={m} value={m}>
+                    {moves[m].nameJa}
+                  </option>
+                ))}
+            </optgroup>
+          </select>
+        </div>
+        {registered.length > 0 && (
+          <div className="move-chips" role="group" aria-label="登録技から選ぶ">
+            {registered.map((m) => (
+              <button key={m} type="button" className={m === moveId ? 'on' : ''} aria-pressed={m === moveId} onClick={() => pickMove(m)}>
+                {moves[m].nameJa}
+              </button>
+            ))}
+          </div>
+        )}
+      </PokemonEditor>
       <PokemonEditor title="防御側" value={defender} showBoost="def" onChange={(v) => update({ defender: v })} />
 
       <section className="card">
@@ -204,10 +225,9 @@ export function CalcPage() {
       <p className="sub">計算: @smogon/calc(Champions)/データ: Showdown・PokeAPI。使用率上位の型は推測を含む。きあいのタスキ・ばけのかわ等の耐え判定は確定数に含まない。</p>
       <div className="result-spacer" aria-hidden />
       <aside className="result-bar" aria-label="ダメージ結果">
-        <ul className="results">
-          {results.map((r, i) => (r.id ? <ResultRow key={i} moveId={r.id} result={r.result} error={r.error} /> : null))}
-        </ul>
-        {results.every((r) => !r.id) && <p className="sub">技を選ぶと結果が出る</p>}
+        <div className="results">
+          {moveId ? <Result moveId={moveId} result={result} error={error} /> : <p className="sub">攻撃側の技を選ぶと結果が出る</p>}
+        </div>
       </aside>
     </>
   )
