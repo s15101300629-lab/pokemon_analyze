@@ -3,7 +3,7 @@
  * - 与ダメ: エースが積んだ後(boosts)の最大打点(最低乱数)
  * - 被ダメ: 相手の最大打点。展開構築は両壁ありで計算
  */
-import { calcDamage, type PokemonSet } from '../engine/calc'
+import { calcDamage, calcStats, type PokemonSet } from '../engine/calc'
 import type { Preset } from '../presets'
 
 export interface AceSpec {
@@ -44,8 +44,21 @@ export function rate(giveMin: number, takeMax: number): Mark {
   return '×'
 }
 
+const stageMult = (b = 0) => (b >= 0 ? (2 + b) / 2 : 2 / (2 - b))
+/** 実効素早さ(積み段階・スカーフ込み) */
+export function speedOf(p: PokemonSet & { item?: string }): number {
+  return Math.floor(calcStats(p).spe * stageMult(p.boosts?.spe) * (p.item === 'choicescarf' ? 1.5 : 1))
+}
+
+/**
+ * 素早さも考慮: 積んだ後に上から確1を取れる(積む1ターンは耐える)なら◎。
+ * 下から殴る場合、被弾50%以上なら1段階下げる。
+ */
 export function aceCell(ace: Preset & { boosts?: PokemonSet['boosts'] }, opp: Preset, screens: boolean): Cell {
   const give = best(ace, opp, ace.moves.filter((m) => !SETUP.has(m)))
   const take = best(opp, { ...ace, boosts: undefined }, opp.moves, screens ? { defenderSide: { reflect: true, lightScreen: true } } : {})
-  return { mark: rate(give.min, take.max), give, take }
+  const faster = speedOf(ace) > speedOf(opp)
+  let mark = faster && give.min >= 100 && take.max < 100 ? '◎' : rate(give.min, take.max)
+  if (!faster && take.max >= 50) mark = mark === '◎' ? '○' : mark === '○' ? '△' : '×'
+  return { mark, give, take }
 }
