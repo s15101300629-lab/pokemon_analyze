@@ -5,6 +5,7 @@ import { PartyCard } from '../party/PartyCard'
 import { loadParties, saveParties } from '../party/storage'
 import { sendToCalc } from '../calc/storage'
 import { PokeImage } from '../PokeImage'
+import { AceFinder } from './AceFinder'
 
 /** 構築資料の閲覧(展開・対面など)。パーティへの取り込みとダメ計送りもできる */
 export function BuildsPage({ onOpenCalc }: { onOpenCalc: () => void }) {
@@ -72,6 +73,8 @@ export function BuildsPage({ onOpenCalc }: { onOpenCalc: () => void }) {
           </li>
         ))}
       </ul>
+
+      <AceFinder key={b.id} build={b} />
 
       {b.howTo && (
         <section className="card">
