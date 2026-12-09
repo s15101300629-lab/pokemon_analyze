@@ -37,7 +37,7 @@ describe('エース相性', () => {
     expect(rate(60, 70)).toBe('△')
     expect(rate(30, 70)).toBe('×')
   })
-  test('展開: スカーフユキノオーはアシレーヌに◎(上から確1)', async () => {
+  test('展開: オオニューラはアシレーヌに◎(確1)', async () => {
     const { aceCell } = await import('./ace')
     const { top20 } = await import('../presets')
     const b = builds[0]
