@@ -59,7 +59,7 @@ button.step:active:not(:disabled) { background: var(--accent); color: #fff; }
 .checks { display: grid; grid-template-columns: 1fr 1fr; }
 .checks label { flex-direction: row; align-items: center; color: var(--text); font-size: 0.9rem; }
 .checks input { width: auto; }
-.tabs { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 0; margin-bottom: 12px; position: sticky; top: 0; z-index: 2; background: var(--bg); padding: 4px 0; }
+.tabs { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0; margin-bottom: 12px; position: sticky; top: 0; z-index: 2; background: var(--bg); padding: 4px 0; }
 .tabs button { border-radius: 0; background: var(--card); color: var(--sub); border: 1px solid var(--border); }
 .tabs button:first-child { border-radius: 8px 0 0 8px; }
 .tabs button:last-child { border-radius: 0 8px 8px 0; }
@@ -154,3 +154,25 @@ tr.mine th, tr.mine td { font-weight: 700; color: var(--accent); }
 .result-bar .result p { margin: 2px 0 0; font-size: 13px; }
 .result-bar .bar { height: 6px; margin: 2px 0; }
 .result-spacer { height: 250px; }
+
+/* 構築タブ */
+.pcard-actions.view { grid-template-columns: 1fr 1fr; }
+.build-tabs { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 6px; margin-bottom: 12px; }
+.build-tabs button { background: var(--card); color: var(--text); border: 1px solid var(--border); display: flex; flex-direction: column; align-items: flex-start; gap: 4px; padding: 6px; }
+.build-tabs button.active { border: 2px solid var(--accent); }
+.build-tab-icons { display: flex; flex-wrap: wrap; }
+.style-tag { display: inline-block; font-size: 11px; font-weight: 700; color: #fff; border-radius: 6px; padding: 1px 8px; }
+.s-展開 { background: #e08a2c; } .s-対面 { background: #d9608a; } .s-サイクル { background: #4b78c8; }
+.build-head h2 { margin: 6px 0 4px; font-size: 1.1rem; }
+.build-meta { display: flex; align-items: center; gap: 8px; }
+.build-meta .sub { margin: 0; }
+.build-axis { font-weight: 600; margin: 4px 0; }
+.build-summary, .build-steps { margin: 4px 0 8px; padding-left: 20px; font-size: 14px; }
+.build-summary li, .build-steps li { margin-bottom: 3px; }
+.role-tag { font-size: 11px; font-weight: 700; color: var(--sub); margin: 0 0 2px 4px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.build-table { font-size: 13px; }
+.build-table td { white-space: normal !important; text-align: left !important; }
+.lead { display: inline-flex; align-items: center; gap: 2px; font-weight: 600; }
+.build-weak { margin: 0; display: grid; gap: 6px; font-size: 14px; }
+.build-weak dt { font-weight: 700; }
+.build-weak dd { margin: 0 0 0 12px; color: var(--sub); }

@@ -32,10 +32,10 @@ const STATS: [StatKey, string][] = [['hp', 'H'], ['atk', 'A'], ['def', 'B'], ['s
 interface Props {
   member: Preset
   index: number
-  editing: boolean
-  onEdit: () => void
+  editing?: boolean
+  onEdit?: () => void
   onSend: (side: 'attacker' | 'defender') => void
-  onRemove: () => void
+  onRemove?: () => void
 }
 
 /** パーティのカード(名前・タイプ・特性・技・持ち物・能力P。背景にポケモン画像) */
@@ -86,19 +86,23 @@ export function PartyCard({ member: m, index, editing, onEdit, onSend, onRemove 
           ))}
         </div>
       </div>
-      <div className="pcard-actions">
-        <button type="button" onClick={onEdit}>
-          {editing ? '閉じる' : '編集'}
-        </button>
+      <div className={`pcard-actions${onEdit ? '' : ' view'}`}>
+        {onEdit && (
+          <button type="button" onClick={onEdit}>
+            {editing ? '閉じる' : '編集'}
+          </button>
+        )}
         <button type="button" onClick={() => onSend('attacker')} aria-label="攻撃側でダメ計">
           攻
         </button>
         <button type="button" onClick={() => onSend('defender')} aria-label="防御側でダメ計">
           防
         </button>
-        <button type="button" className="ghost" onClick={onRemove}>
-          外す
-        </button>
+        {onRemove && (
+          <button type="button" className="ghost" onClick={onRemove}>
+            外す
+          </button>
+        )}
       </div>
     </div>
   )
