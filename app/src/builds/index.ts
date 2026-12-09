@@ -186,12 +186,12 @@ export const builds: Build[] = [
     name: '中心構築 クッション入り(手持ちのみ)',
     style: 'サイクル',
     date: '2026-12-09',
-    status: 'v4・全員手持ち',
+    status: 'v5・採用候補(12/9)・全員手持ち',
     source: 'M9_中心構築_2026-12-09.md',
-    axis: 'カイリュー(クッション)→ アシレーヌ + メガガブZ or メガメタグロス / サーフゴー / リザードン',
+    axis: 'カイリュー(クッション)→ アシレーヌ + メガガブZ or メガメタグロス / サーフゴー / マスカーニャ',
     summary: [
       'v3: クッション役を全ポケモンから耐久で採点 → マルスケ・ずぶといカイリュー(土台と合わせて上位20全員を半分未満で受けられる)',
-      'v4: ドラゴン過多のためラティオスを外し、ドラゴン以外の手持ち採点1位おびリザードンに。上位20の穴なし',
+      'v5: 6体目はユーザー選択でスカーフマスカーニャ(S280でエレキ抜き、イダイ確1)。上位20の穴なし',
       '能力Pは素早さライン→確1を保つ最小火力→残りを耐久に総当たり(根拠は md)',
     ],
     members: [
@@ -200,7 +200,7 @@ export const builds: Build[] = [
       P('メガメタグロス', 'メガ候補2(ドラゴン・ミミ処理)', { speciesId: 'metagrossmega', nature: 'jolly', sp: { hp: 15, atk: 21, def: 2, spe: 28 }, item: 'metagrossite', ability: 'Tough Claws', moves: ['ironhead', 'icepunch', 'thunderpunch', 'earthquake'] }),
       P('カイリュー', 'クッション(でんじは・はねやすめ)', { speciesId: 'dragonite', nature: 'bold', sp: { hp: 32, def: 26, spd: 8 }, item: 'rockyhelmet', ability: 'Multiscale', moves: ['thunderwave', 'roost', 'dragontail', 'extremespeed'] }),
       P('サーフゴー', '珠・ラティ/ミミ/ブリジュ処理', { speciesId: 'gholdengo', nature: 'timid', sp: { hp: 9, def: 4, spa: 21, spe: 32 }, item: 'lifeorb', ability: 'Good as Gold', moves: ['makeitrain', 'shadowball', 'thunderbolt', 'surf'] }),
-      P('リザードン', 'おび・グソク/ゴリ/アマガ/ルカリオZ処理', { speciesId: 'charizard', nature: 'timid', sp: { hp: 24, def: 1, spa: 21, spe: 20 }, item: 'expertbelt', ability: 'Blaze', moves: ['overheat', 'dragonpulse', 'ancientpower', 'airslash'] }),
+      P('マスカーニャ', 'スカーフ(S280)・イダイ/ラティ/アシレ処理', { speciesId: 'meowscarada', nature: 'jolly', sp: { def: 14, atk: 25, spe: 27 }, item: 'choicescarf', ability: 'Protean', moves: ['flowertrick', 'playrough', 'thunderpunch', 'uturn'] }),
     ],
     howTo: [
       'カイリュー先発 → でんじは/ドラゴンテールで場を整える → アタッカーを安全に出す',
@@ -208,10 +208,10 @@ export const builds: Build[] = [
       'メガは選出で1体だけ(ガブZ or グロス)',
     ],
     picks: [
-      { vs: '結論パ', lead: 'カイリュー', back: 'メガメタグロス+リザードン', mega: 'グロス' },
+      { vs: '結論パ', lead: 'カイリュー', back: 'アシレーヌ+メガガブZ', mega: 'ガブZ' },
       { vs: 'ドラゴン多', lead: 'カイリュー', back: 'メガメタグロス+サーフゴー', mega: 'グロス' },
       { vs: '受け・サイクル', lead: 'カイリュー', back: 'アシレーヌ+サーフゴー', mega: 'なし' },
-      { vs: '速攻', lead: 'カイリュー', back: 'メガガブZ+リザードン', mega: 'ガブZ' },
+      { vs: '速攻', lead: 'カイリュー', back: 'アシレーヌ+メガガブZ', mega: 'ガブZ' },
     ],
     weak: [
       { vs: 'ヒードラン・メガギャラ', plan: '○止まり → ドラン=アシレ、ギャラ=カイリュー でんじは+ガブZ' },
