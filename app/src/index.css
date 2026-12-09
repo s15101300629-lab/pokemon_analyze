@@ -188,3 +188,6 @@ tr.mine th, tr.mine td { font-weight: 700; color: var(--accent); }
 .ace-table td.mk small { font-size: 10px; color: #333; line-height: 1.1; display: block; }
 .mk3 { background: #b8e6c6; color: #000; } .mk2 { background: #dff3e5; color: #000; } .mk1 { background: #fbf0cf; color: #000; } .mk0 { background: #fbdcdc; color: #000; }
 .ace-table tr.total td { font-weight: 700; }
+.move-chips { display: grid; grid-template-columns: repeat(2, 1fr); gap: 4px; margin-bottom: 8px; }
+.move-chips button { background: var(--card); color: var(--text); border: 1px solid var(--border); padding: 6px 4px; font-size: 13px; }
+.move-chips button.on { background: var(--accent); color: #fff; border-color: var(--accent); }
