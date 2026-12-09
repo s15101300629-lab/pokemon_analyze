@@ -7,6 +7,8 @@ export interface CalcState {
   attacker: Preset
   defender: Preset
   cond: Conditions
+  /** 攻撃側が使う技(1つ)。未設定なら登録技の先頭 */
+  moveId?: string
 }
 
 const initial: CalcState = { attacker: v3Team[0], defender: top20[0], cond: {} }

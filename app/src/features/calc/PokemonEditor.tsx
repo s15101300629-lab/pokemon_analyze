@@ -1,3 +1,4 @@
+import type { ReactNode } from 'react'
 import { abilities, items, learnsets, natures, speciesById, typesJa, type Species } from '../../data'
 import { SpeciesPicker } from './SpeciesPicker'
 import { calcStats } from '../../engine/calc'
@@ -22,9 +23,11 @@ interface Props {
   value: Preset
   onChange: (v: Preset) => void
   showBoost: 'atk' | 'def' | 'none'
+  /** ポケモン欄の直下に差し込む(攻撃側の技選択など) */
+  children?: ReactNode
 }
 
-export function PokemonEditor({ title, value, onChange, showBoost }: Props) {
+export function PokemonEditor({ title, value, onChange, showBoost, children }: Props) {
   const s = speciesById.get(value.speciesId)
   const set = (patch: Partial<Preset>) => onChange({ ...value, ...patch })
   const spTotal = Object.values(value.sp).reduce((a, b) => a + (b ?? 0), 0)
@@ -60,6 +63,7 @@ export function PokemonEditor({ title, value, onChange, showBoost }: Props) {
           {s.types.map((t) => typesJa[t]).join('/')} ・ 種族値 {STAT_KEYS.map((k) => s.baseStats[k]).join('-')}
         </p>
       )}
+      {children}
       <div className="row">
         <label>
           性格
