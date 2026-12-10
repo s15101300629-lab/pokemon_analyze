@@ -9,14 +9,20 @@ import { AceFinder } from './AceFinder'
 
 /** 構築資料の閲覧(展開・対面など)。パーティへの取り込みとダメ計送りもできる */
 export function BuildsPage({ onOpenCalc }: { onOpenCalc: () => void }) {
-  const [id, setId] = useState(() => localStorage.getItem('build') ?? builds[0].id)
+  const [id, setId] = useState(() => localStorage.getItem('build') ?? builds[0]?.id ?? '')
   const [msg, setMsg] = useState('')
-  const b: Build = builds.find((x) => x.id === id) ?? builds[0]
+  const b: Build | undefined = builds.find((x) => x.id === id) ?? builds[0]
   const pick = (x: string) => {
     localStorage.setItem('build', x)
     setId(x)
     setMsg('')
   }
+  if (!b)
+    return (
+      <section className="card">
+        <p className="sub">登録されている構築はありません。</p>
+      </section>
+    )
   const importToParty = () => {
     const s = loadParties()
     const name = `${b.style}: ${b.name}`

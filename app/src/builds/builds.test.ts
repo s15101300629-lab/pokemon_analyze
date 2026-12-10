@@ -7,7 +7,7 @@ const base = (id: string) => {
   return s.isMega ? [...speciesById.values()].find((x) => x.name === s.baseSpecies)!.id : id
 }
 
-describe.each(builds.map((b) => [b.name, b] as const))('%s', (_name, b) => {
+describe.skipIf(builds.length === 0).each(builds.map((b) => [b.name, b] as const))('%s', (_name, b) => {
   test('6体・ポケモン/持ち物の重複なし', () => {
     expect(b.members).toHaveLength(6)
     expect(new Set(b.members.map((m) => base(m.speciesId))).size).toBe(6)
@@ -40,7 +40,7 @@ describe('エース相性', () => {
   test('展開: オオニューラはアシレーヌに◎(確1)', async () => {
     const { aceCell } = await import('./ace')
     const { top20 } = await import('../presets')
-    const b = builds[0]
-    expect(aceCell(b.members[4], top20[0], false).mark).toBe('◎')
+    const sneasler = { label: 'オオニューラ', speciesId: 'sneasler', nature: 'jolly', sp: { hp: 32, atk: 30, def: 4 }, item: 'expertbelt', ability: 'Poison Touch', moves: ['closecombat', 'direclaw', 'rockslide', 'xscissor'] } as const
+    expect(aceCell(structuredClone(sneasler) as never, top20[0], false).mark).toBe('◎')
   })
 })

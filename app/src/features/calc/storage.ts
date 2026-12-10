@@ -1,5 +1,5 @@
 import type { Conditions } from '../../engine/calc'
-import { top20, v3Team, type Preset } from '../../presets'
+import { top20, type Preset } from '../../presets'
 
 export const CALC_KEY = 'calc-state-v1'
 
@@ -11,7 +11,7 @@ export interface CalcState {
   moveId?: string
 }
 
-const initial: CalcState = { attacker: v3Team[0], defender: top20[0], cond: {} }
+const initial: CalcState = { attacker: top20[1], defender: top20[0], cond: {} }
 
 export function loadCalc(): CalcState {
   try {
