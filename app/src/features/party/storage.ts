@@ -1,6 +1,8 @@
-import { v3Team, type Preset } from '../../presets'
+import type { Preset } from '../../presets'
 
-export const PARTY_KEY = 'parties-v1'
+/** v1 → v2 で登録パーティを全クリア(12/10 ユーザー依頼) */
+export const PARTY_KEY = 'parties-v2'
+const OLD_KEYS = ['parties-v1']
 
 export interface Party {
   name: string
@@ -13,14 +15,15 @@ export interface PartyStore {
 }
 
 export const emptyMembers = (): (Preset | null)[] => [null, null, null, null, null, null]
-const initial: PartyStore = { parties: [{ name: 'M-9 v3', members: structuredClone(v3Team) }], current: 0 }
+const initial = (): PartyStore => ({ parties: [{ name: 'パーティ1', members: emptyMembers() }], current: 0 })
 
 export function loadParties(): PartyStore {
   try {
+    for (const k of OLD_KEYS) localStorage.removeItem(k)
     const raw = localStorage.getItem(PARTY_KEY)
-    return raw ? JSON.parse(raw) : initial
+    return raw ? JSON.parse(raw) : initial()
   } catch {
-    return initial
+    return initial()
   }
 }
 

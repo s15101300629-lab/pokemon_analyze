@@ -2,11 +2,10 @@ import { useEffect, useMemo, useState } from 'react'
 import { learnsets, moves, speciesById, typesJa } from '../../data'
 import { autoConditions, calcDamage, type CalcResult, type Conditions } from '../../engine/calc'
 import { loadCalc, saveCalc, type CalcState as State } from './storage'
-import { top20, v3Team, type Preset } from '../../presets'
+import { top20, type Preset } from '../../presets'
 import { PokemonEditor } from './PokemonEditor'
 
 const presetGroups = [
-  { label: 'v3 構築', list: v3Team },
   { label: '使用率上位(型は推測含む)', list: top20 },
 ]
 
