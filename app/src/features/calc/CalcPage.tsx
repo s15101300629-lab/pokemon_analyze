@@ -33,7 +33,7 @@ function PresetSelect({ onPick }: { onPick: (p: Preset) => void }) {
   )
 }
 
-function Result({ moveId, result, error }: { moveId: string; result?: CalcResult; error?: string }) {
+export function Result({ moveId, result, error }: { moveId: string; result?: CalcResult; error?: string }) {
   const m = moves[moveId]
   if (!m) return null
   const pct = Math.min(100, result?.maxPct ?? 0)

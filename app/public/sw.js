@@ -1,7 +1,7 @@
 // POKE ANALYTICS service worker
 // - アプリ本体(HTML・JS・CSS・アイコン): インストール時に丸ごと保存。HTML は通信優先(最新を取り、だめなら保存分)
 // - ポケモン画像(PokeAPI sprites): 一度見たものを保存。次からは通信なしで表示
-const VERSION = 'v1'
+const VERSION = 'v2'
 const APP_CACHE = `app-${VERSION}`
 const IMG_CACHE = `img-${VERSION}`
 const SPRITE_HOST = 'raw.githubusercontent.com'
@@ -12,7 +12,7 @@ async function precache() {
   const res = await fetch(SCOPE, { cache: 'reload' })
   const html = await res.clone().text()
   await cache.put(SCOPE, res)
-  const urls = new Set(['manifest.webmanifest', 'logo.png', 'icon-192.png', 'icon-512.png', 'apple-touch-icon.png', 'favicon-32.png'])
+  const urls = new Set(['manifest.webmanifest', 'logo.png', 'logo-mark.png', 'icon-192.png', 'icon-512.png', 'apple-touch-icon.png', 'favicon-32.png'])
   for (const m of html.matchAll(/(?:src|href)="([^"]+)"/g)) {
     const u = new URL(m[1], SCOPE)
     if (u.origin === location.origin) urls.add(u.pathname.replace(new URL(SCOPE).pathname, ''))

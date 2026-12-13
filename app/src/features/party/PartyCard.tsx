@@ -32,20 +32,28 @@ const STATS: [StatKey, string][] = [['hp', 'H'], ['atk', 'A'], ['def', 'B'], ['s
 interface Props {
   member: Preset
   index: number
-  editing?: boolean
-  onEdit?: () => void
+  /** カード本体を押したとき(個別ページへ) */
+  onOpen?: () => void
   onSend: (side: 'attacker' | 'defender') => void
   onRemove?: () => void
 }
 
 /** パーティのカード(名前・タイプ・特性・技・持ち物・能力P。背景にポケモン画像) */
-export function PartyCard({ member: m, index, editing, onEdit, onSend, onRemove }: Props) {
+export function PartyCard({ member: m, index, onOpen, onSend, onRemove }: Props) {
   const s = speciesById.get(m.speciesId)
   if (!s) return null
   const nature = natures.find((n) => n.id === m.nature)
   const ability = m.ability ? (abilities[toId(m.ability)]?.nameJa ?? m.ability) : ''
   return (
-    <div className={`pcard${s.isMega ? ' mega' : ''}`} style={{ ['--tc' as string]: TYPE_COLOR[s.types[0]] }}>
+    <div
+      className={`pcard${s.isMega ? ' mega' : ''}${onOpen ? ' clickable' : ''}`}
+      style={{ ['--tc' as string]: TYPE_COLOR[s.types[0]] }}
+      role={onOpen ? 'link' : undefined}
+      tabIndex={onOpen ? 0 : undefined}
+      aria-label={onOpen ? `${s.nameJa}の個別ページを開く` : undefined}
+      onClick={onOpen}
+      onKeyDown={onOpen ? (e) => (e.key === 'Enter' || e.key === ' ') && (e.preventDefault(), onOpen()) : undefined}
+    >
       <PokeImage speciesId={s.id} size={120} />
       <div className="pcard-item">
         {m.item ? <ItemIcon itemId={m.item} size={45} /> : null}
@@ -86,10 +94,10 @@ export function PartyCard({ member: m, index, editing, onEdit, onSend, onRemove 
           ))}
         </div>
       </div>
-      <div className={`pcard-actions${onEdit ? '' : ' view'}`}>
-        {onEdit && (
-          <button type="button" onClick={onEdit}>
-            {editing ? '閉じる' : '編集'}
+      <div className={`pcard-actions${onOpen ? '' : ' view'}`} onClick={(e) => e.stopPropagation()} onKeyDown={(e) => e.stopPropagation()}>
+        {onOpen && (
+          <button type="button" onClick={onOpen}>
+            詳細
           </button>
         )}
         <button type="button" onClick={() => onSend('attacker')} aria-label="攻撃側でダメ計">

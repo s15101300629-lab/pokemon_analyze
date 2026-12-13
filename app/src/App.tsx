@@ -1,38 +1,29 @@
-import { useState } from 'react'
+import { useEffect } from 'react'
 import { CalcPage } from './features/calc/CalcPage'
 import { PartyPage } from './features/party/PartyPage'
 import { AnalysisPage } from './features/analysis/AnalysisPage'
 import { BuildsPage } from './features/builds/BuildsPage'
-
-type Tab = 'calc' | 'party' | 'builds' | 'analysis'
+import { HomePage } from './features/home/HomePage'
+import { Header } from './features/layout/Header'
+import { MemberPage } from './features/member/MemberPage'
+import { navigate, useRoute } from './router'
 
 export default function App() {
-  const [tab, setTab] = useState<Tab>(() => (localStorage.getItem('tab') as Tab) ?? 'calc')
-  const go = (t: Tab) => {
-    localStorage.setItem('tab', t)
-    setTab(t)
-    window.scrollTo(0, 0)
-  }
+  const route = useRoute()
+  // 旧タブ保存値は不要(ハッシュで画面を管理)
+  useEffect(() => localStorage.removeItem('tab'), [])
+  const openCalc = () => navigate('/calc')
   return (
-    <main>
-      <nav className="tabs">
-        <button type="button" className={tab === 'calc' ? 'active' : ''} onClick={() => go('calc')}>
-          ダメ計
-        </button>
-        <button type="button" className={tab === 'party' ? 'active' : ''} onClick={() => go('party')}>
-          パーティ
-        </button>
-        <button type="button" className={tab === 'builds' ? 'active' : ''} onClick={() => go('builds')}>
-          構築
-        </button>
-        <button type="button" className={tab === 'analysis' ? 'active' : ''} onClick={() => go('analysis')}>
-          分析
-        </button>
-      </nav>
-      {tab === 'calc' && <CalcPage />}
-      {tab === 'party' && <PartyPage onOpenCalc={() => go('calc')} />}
-      {tab === 'builds' && <BuildsPage onOpenCalc={() => go('calc')} />}
-      {tab === 'analysis' && <AnalysisPage />}
-    </main>
+    <>
+      <Header route={route} />
+      <main>
+        {route.name === 'home' && <HomePage />}
+        {route.name === 'calc' && <CalcPage />}
+        {route.name === 'party' && <PartyPage onOpenCalc={openCalc} />}
+        {route.name === 'member' && <MemberPage index={route.index} />}
+        {route.name === 'builds' && <BuildsPage onOpenCalc={openCalc} />}
+        {route.name === 'analysis' && <AnalysisPage />}
+      </main>
+    </>
   )
 }

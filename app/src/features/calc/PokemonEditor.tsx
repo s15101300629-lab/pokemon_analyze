@@ -25,9 +25,11 @@ interface Props {
   showBoost: 'atk' | 'def' | 'none'
   /** ポケモン欄の直下に差し込む(攻撃側の技選択など) */
   children?: ReactNode
+  /** 持ち物欄を出さない(個別ページは専用の持ち物選択を使う) */
+  hideItem?: boolean
 }
 
-export function PokemonEditor({ title, value, onChange, showBoost, children }: Props) {
+export function PokemonEditor({ title, value, onChange, showBoost, children, hideItem }: Props) {
   const s = speciesById.get(value.speciesId)
   const set = (patch: Partial<Preset>) => onChange({ ...value, ...patch })
   const spTotal = Object.values(value.sp).reduce((a, b) => a + (b ?? 0), 0)
@@ -86,6 +88,7 @@ export function PokemonEditor({ title, value, onChange, showBoost, children }: P
           </select>
         </label>
       </div>
+      {!hideItem && (
       <label>
         持ち物
         <select value={value.item ?? ''} onChange={(e) => set({ item: e.target.value || undefined })}>
@@ -97,6 +100,7 @@ export function PokemonEditor({ title, value, onChange, showBoost, children }: P
           ))}
         </select>
       </label>
+      )}
       <div className="sp">
         {STAT_KEYS.map((k) => {
           const cur = value.sp[k] ?? 0
