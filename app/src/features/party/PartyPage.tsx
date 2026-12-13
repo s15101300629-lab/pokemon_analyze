@@ -1,51 +1,16 @@
-import { Fragment, useEffect, useMemo, useState } from 'react'
-import { learnsets, moves, speciesById } from '../../data'
+import { useEffect, useState } from 'react'
+import { speciesById } from '../../data'
 import { exportParty, importParty } from '../../engine/showdown'
 import type { Preset } from '../../presets'
 import { emptyMembers as empty, loadParties as load, saveParties, type Party, type PartyStore as Store } from './storage'
-import { PokemonEditor } from '../calc/PokemonEditor'
 import { PartyCard } from './PartyCard'
 import { sendToCalc } from '../calc/storage'
+import { navigate } from '../../router'
 
 const blank: Preset = { label: 'ガブリアス', speciesId: 'garchomp', nature: 'jolly', sp: {}, moves: [], ability: 'Rough Skin' }
 
-function MoveSlots({ value, onChange }: { value: Preset; onChange: (v: Preset) => void }) {
-  const list = useMemo(
-    () => (learnsets[value.speciesId] ?? []).filter((m) => moves[m]).sort((a, b) => moves[a].nameJa.localeCompare(moves[b].nameJa, 'ja')),
-    [value.speciesId],
-  )
-  const slots = [0, 1, 2, 3].map((i) => value.moves[i] ?? '')
-  return (
-    <section className="card">
-      <h2>技</h2>
-      <div className="row">
-        {slots.map((id, i) => (
-          <select
-            key={i}
-            value={id}
-            onChange={(e) => {
-              const next = [...slots]
-              next[i] = e.target.value
-              onChange({ ...value, moves: next.filter(Boolean) })
-            }}
-          >
-            <option value="">技{i + 1}</option>
-            {id && !list.includes(id) && <option value={id}>{moves[id]?.nameJa ?? id}(覚えない)</option>}
-            {list.map((m) => (
-              <option key={m} value={m}>
-                {moves[m].nameJa}
-              </option>
-            ))}
-          </select>
-        ))}
-      </div>
-    </section>
-  )
-}
-
 export function PartyPage({ onOpenCalc }: { onOpenCalc: () => void }) {
   const [store, setStore] = useState<Store>(load)
-  const [editing, setEditing] = useState<number | null>(null)
   const [text, setText] = useState<string | null>(null)
   const [importMsg, setImportMsg] = useState<string[]>([])
   useEffect(() => saveParties(store), [store])
@@ -96,39 +61,34 @@ export function PartyPage({ onOpenCalc }: { onOpenCalc: () => void }) {
         </button>
       </div>
 
+      <p className="sub">カードを押すと個別ページ(能力P・技・持ち物・ダメ計)へ</p>
       <ul className="party-grid">
         {party.members.map((m, i) => (
-          <Fragment key={i}>
-            <li className="party-slot">
-              {m && speciesById.get(m.speciesId) ? (
-                <PartyCard
-                  member={m}
-                  index={i}
-                  editing={editing === i}
-                  onEdit={() => setEditing(editing === i ? null : i)}
-                  onSend={(side) => send(m, side)}
-                  onRemove={() => setMember(i, null)}
-                />
-              ) : (
-                <button
-                  type="button"
-                  className="ghost add-slot"
-                  onClick={() => {
-                    setMember(i, structuredClone(blank))
-                    setEditing(i)
-                  }}
-                >
-                  {i + 1}. ＋ 追加
-                </button>
-              )}
-            </li>
-            {editing === i && m && (
-              <li className="editor-row">
-                <PokemonEditor title={`${i + 1}. 個体の編集`} value={m} showBoost="none" onChange={(v) => setMember(i, v)} />
-                <MoveSlots value={m} onChange={(v) => setMember(i, v)} />
-              </li>
+          <li key={i} className="party-slot">
+            {m && speciesById.get(m.speciesId) ? (
+              <PartyCard
+                member={m}
+                index={i}
+                onOpen={() => navigate(`/party/${i}`)}
+                onSend={(side) => send(m, side)}
+                onRemove={() => setMember(i, null)}
+              />
+            ) : (
+              <button
+                type="button"
+                className="ghost add-slot"
+                onClick={() => {
+                  // 遷移先が読むので先に保存してから移動
+                  const next = { ...store, parties: store.parties.map((x, j) => (j === store.current ? { ...party, members: party.members.map((y, k) => (k === i ? structuredClone(blank) : y)) } : x)) }
+                  saveParties(next)
+                  setStore(next)
+                  navigate(`/party/${i}`)
+                }}
+              >
+                {i + 1}. ＋ 追加
+              </button>
             )}
-          </Fragment>
+          </li>
         ))}
       </ul>
 
