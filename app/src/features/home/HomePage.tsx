@@ -4,7 +4,6 @@ import { navigate } from '../../router'
 export function HomePage() {
   return (
     <div className="home">
-      <img className="home-logo" src={`${import.meta.env.BASE_URL}logo.png`} alt="POKE ANALYTICS" />
       <div className="home-main">
         <button type="button" className="home-btn calc" onClick={() => navigate('/calc')}>
           <span className="home-ico" aria-hidden>

@@ -211,9 +211,7 @@ tr.mine th, tr.mine td { font-weight: 700; color: var(--accent); }
 .menu button.active { background: color-mix(in srgb, var(--accent) 15%, transparent); color: var(--accent); font-weight: 700; }
 
 /* トップ */
-.home { display: grid; gap: 14px; padding-top: 4px; }
-.home-logo { width: min(260px, 70%); justify-self: center; height: auto; }
-@media (prefers-color-scheme: dark) { .home-logo { background: #fff; border-radius: 16px; padding: 8px 14px; } }
+.home { display: grid; gap: 14px; padding-top: 8px; }
 .home-main { display: grid; gap: 12px; }
 .home-btn { display: flex; align-items: center; gap: 14px; padding: 18px 16px; border-radius: 16px; text-align: left; box-shadow: 0 4px 14px rgba(0,0,0,.15); }
 .home-btn.calc { background: linear-gradient(135deg, #e0405a, #f08a3c); }
