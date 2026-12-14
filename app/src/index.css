@@ -228,12 +228,19 @@ button.small { flex: none; white-space: nowrap; width: auto; padding: 6px 14px; 
 .party-name-row input { font-weight: 700; }
 
 /* フッタータブ */
-:root { --tabbar-h: 58px; }
+:root { --tabbar-h: 68px; }
 main.with-tabbar { padding-bottom: calc(var(--tabbar-h) + 16px + env(safe-area-inset-bottom)); }
-.tabbar { position: fixed; left: 0; right: 0; bottom: 0; z-index: 25; display: grid; grid-template-columns: 1fr 1fr;
-  height: calc(var(--tabbar-h) + env(safe-area-inset-bottom)); padding-bottom: env(safe-area-inset-bottom); box-sizing: border-box;
+/* タブ1つ分(幅半分×高さ全体、iPhone のホームバー余白も含む)をまるごと押せる */
+.tabbar { position: fixed; left: 0; right: 0; bottom: 0; z-index: 25; display: flex; align-items: stretch;
+  height: calc(var(--tabbar-h) + env(safe-area-inset-bottom)); margin: 0; padding: 0; box-sizing: border-box;
   background: color-mix(in srgb, var(--card) 94%, transparent); backdrop-filter: blur(8px); border-top: 1px solid var(--border); }
-.tabbar button { background: transparent; color: var(--sub); border-radius: 0; display: grid; justify-items: center; align-content: center; gap: 2px; padding: 4px 0; font-size: 11px; font-weight: 600; }
+.tabbar button { flex: 1 1 0; height: 100%; margin: 0; background: transparent; color: var(--sub); border-radius: 0;
+  display: flex; flex-direction: column; align-items: center; justify-content: flex-start; gap: 3px;
+  padding: 10px 0 env(safe-area-inset-bottom); font-size: 12px; font-weight: 600;
+  touch-action: manipulation; -webkit-tap-highlight-color: transparent; user-select: none; -webkit-user-select: none; }
+.tabbar button > * { pointer-events: none; }
+.tabbar button svg { width: 28px; height: 28px; }
+.tabbar button:active { background: color-mix(in srgb, var(--accent) 12%, transparent); }
 .tabbar button.on { color: var(--accent); }
 
 /* パーティ: カード全体を押せる */
@@ -282,3 +289,13 @@ main.with-tabbar { padding-bottom: calc(var(--tabbar-h) + 16px + env(safe-area-i
 .inline-check { flex-direction: row; align-items: center; color: var(--text); font-size: 0.9rem; }
 .inline-check input { width: auto; }
 .item-grid .used { display: block; font-size: 10px; color: var(--error); font-weight: 400; }
+
+/* パーティ画面: 複製ボタンを右端に */
+.member-nav .copy { margin-left: auto; }
+
+/* 能力Pの振り方 */
+.spwhy-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.spwhy-head { display: flex; align-items: center; gap: 6px; }
+.spwhy-head .sub { margin-left: auto; font-size: 13px; }
+.spwhy { margin: 2px 0 0; padding-left: 20px; font-size: 14px; }
+.spwhy li { margin-bottom: 2px; }

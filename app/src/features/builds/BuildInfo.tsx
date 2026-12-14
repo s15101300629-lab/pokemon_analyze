@@ -1,25 +1,32 @@
-import type { Build } from '../../builds'
+import { spText, type Build } from '../../builds'
 import { speciesById } from '../../data'
 import { PokeImage } from '../PokeImage'
 import { AceFinder } from './AceFinder'
 
-/** 構築資料の見出し(戦略・軸・要点)。パーティのカード一覧の上に出す */
-export function BuildHead({ build: b }: { build: Build }) {
+/** 能力Pの振り方の意図(各ポケモン)。カード一覧の下に出す */
+export function SpWhyList({ build: b }: { build: Build }) {
+  if (!b.members.some((m) => m.spWhy?.length)) return null
   return (
-    <section className="card build-head">
-      <div className="build-meta">
-        <span className={`style-tag s-${b.style}`}>{b.style}</span>
-        <span className="sub">
-          {b.date} ・ {b.status}
-        </span>
-      </div>
-      <p className="build-axis">軸: {b.axis}</p>
-      <ul className="build-summary">
-        {b.summary.map((s) => (
-          <li key={s}>{s}</li>
-        ))}
+    <section className="card">
+      <h2>能力Pの振り方</h2>
+      <ul className="spwhy-list">
+        {b.members.map((m) =>
+          m.spWhy?.length ? (
+            <li key={m.speciesId}>
+              <div className="spwhy-head">
+                <PokeImage speciesId={m.speciesId} size={32} />
+                <b>{m.label}</b>
+                <span className="sub">{spText(m.sp)}</span>
+              </div>
+              <ul className="spwhy">
+                {m.spWhy.map((w) => (
+                  <li key={w}>{w}</li>
+                ))}
+              </ul>
+            </li>
+          ) : null,
+        )}
       </ul>
-      <p className="sub">資料: analysis/{b.source}</p>
     </section>
   )
 }
@@ -28,6 +35,7 @@ export function BuildHead({ build: b }: { build: Build }) {
 export function BuildDetails({ build: b }: { build: Build }) {
   return (
     <>
+      <SpWhyList build={b} />
       <AceFinder key={b.id} build={b} />
 
       {b.howTo && (

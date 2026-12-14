@@ -1,5 +1,5 @@
 import { describe, expect, test } from 'vitest'
-import { builds } from '.'
+import { builds, spText } from '.'
 import { items, learnsets, moves, speciesById } from '../data'
 
 const base = (id: string) => {
@@ -26,6 +26,9 @@ describe.skipIf(builds.length === 0).each(builds.map((b) => [b.name, b] as const
     expect(sp.reduce((a, x) => a + x, 0)).toBeLessThanOrEqual(66)
     expect(Math.max(...sp)).toBeLessThanOrEqual(32)
   })
+  test('全員に能力Pの意図がある', () => {
+    for (const m of b.members) expect(m.spWhy?.length, m.label).toBeGreaterThan(0)
+  })
 })
 
 describe('エース相性', () => {
@@ -43,4 +46,8 @@ describe('エース相性', () => {
     const sneasler = { label: 'オオニューラ', speciesId: 'sneasler', nature: 'jolly', sp: { hp: 32, atk: 30, def: 4 }, item: 'expertbelt', ability: 'Poison Touch', moves: ['closecombat', 'direclaw', 'rockslide', 'xscissor'] } as const
     expect(aceCell(structuredClone(sneasler) as never, top20[0], false).mark).toBe('◎')
   })
+})
+
+test('spText', () => {
+  expect(spText({ hp: 12, spa: 32, spe: 22 })).toBe('H12 C32 S22')
 })

@@ -25,7 +25,7 @@ const initial = (): PartyStore => ({ parties: [{ name: 'パーティ1', members:
 export const buildPartyName = (b: Build) => `${b.style}: ${b.name}`
 
 export function buildToParty(b: Build): Party {
-  return { name: buildPartyName(b), buildId: b.id, members: b.members.map(({ role: _role, ...m }) => structuredClone(m)) }
+  return { name: buildPartyName(b), buildId: b.id, members: b.members.map(({ role: _role, spWhy: _why, ...m }) => structuredClone(m)) }
 }
 
 /**

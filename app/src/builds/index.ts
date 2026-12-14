@@ -7,8 +7,42 @@ import type { AceSpec } from './ace'
 
 const P = (label: string, role: string, p: Omit<BuildMember, 'label' | 'role'>): BuildMember => ({ label, role, ...p })
 
+/** 能力Pの短い表記(例: H12 C32 S22) */
+const SP_LABEL = [['hp', 'H'], ['atk', 'A'], ['def', 'B'], ['spa', 'C'], ['spd', 'D'], ['spe', 'S']] as const
+export const spText = (sp: Preset['sp']) =>
+  SP_LABEL.filter(([k]) => sp[k]).map(([k, l]) => `${l}${sp[k]}`).join(' ')
+
+/** 両版で共通の5体の能力P意図(M9_ステロ展開_能力P持ち物_2026-12-13.md) */
+const WHY = {
+  salamence: [
+    'ユーザー指定。A32で火力最大(いじっぱりA216)',
+    'S23=163: 無補正最速メガメタグロス(162)抜き。りゅうのまい1回で244',
+    'H11: 残り',
+  ],
+  golisopod: [
+    'ユーザー指定。A32で火力最大、H31で耐久を確保',
+    'S2=62: 無振りメガグソクミラー(60)抜き(推測)。D1は端数',
+  ],
+  primarina: [
+    'C32: ステロ後に上位50の36型を確1(ラティオス・メガマンダ・ヒードラン等)',
+    'H32: 被確1を10型に抑える(S振りだと22型)',
+    'S2=82: バンギラス81・アシレ/ギルガルド80を抜く',
+  ],
+  hippowdon: [
+    'H32 D24: 1発で落ちるのは3型のみ。オボン込みで2発耐え35/51型',
+    'B10: 物理はほぼ元から2発耐え → 特殊側に厚く(H32 B32だと2発耐え21型)',
+  ],
+  garchomp: [
+    'S32=154: メガリザY・メガバシャーモ152、キラフロル151を抜く',
+    'A32いじっぱり: 確1が初手17型・ステロ後26型(ようきより4〜5型多い)',
+    'H2: 残り。タスキで1発は耐える前提',
+  ],
+}
+
 export interface BuildMember extends Preset {
   role: string
+  /** 能力Pの振り方の意図(素早さライン・確定数・耐える攻撃) */
+  spWhy?: string[]
 }
 export interface Build {
   id: string
@@ -46,12 +80,12 @@ export const builds: Build[] = [
       '弱点の一貫なし。氷はマンダ・ガブ(4倍)・カバの3体 → アシレ・グソクを残す',
     ],
     members: [
-      P('メガボーマンダ', 'エース(メガ・物理)', { speciesId: 'salamencemega', nature: 'adamant', sp: { hp: 11, atk: 32, spe: 23 }, item: 'salamencite', ability: 'Aerilate', moves: ['thrash', 'dragondance', 'flamethrower', 'earthquake'] }),
-      P('メガグソクムシャ', 'エース(メガ・物理)', { speciesId: 'golisopodmega', nature: 'adamant', sp: { hp: 31, atk: 32, spd: 1, spe: 2 }, item: 'golisopite', ability: 'Tough Claws', moves: ['ironhead', 'firstimpression', 'closecombat', 'drillrun'] }),
-      P('レジエレキ', '掃除(珠・S242)', { speciesId: 'regieleki', nature: 'modest', sp: { hp: 12, spa: 32, spe: 22 }, item: 'lifeorb', ability: 'Transistor', moves: ['thunderbolt', 'voltswitch', 'hyperbeam', 'thunderwave'] }),
-      P('アシレーヌ', 'エース(メガネ)', { speciesId: 'primarina', nature: 'modest', sp: { hp: 32, spa: 32, spe: 2 }, item: 'choicespecs', ability: 'Liquid Voice', moves: ['sparklingaria', 'moonblast', 'icebeam', 'energyball'] }),
-      P('カバルドン', '起点(ステロ・あくび)', { speciesId: 'hippowdon', nature: 'careful', sp: { hp: 32, def: 10, spd: 24 }, item: 'sitrusberry', ability: 'Sand Stream', moves: ['stealthrock', 'yawn', 'earthquake', 'slackoff'] }),
-      P('ガブリアス', '起点(タスキ・ステロ)', { speciesId: 'garchomp', nature: 'adamant', sp: { hp: 2, atk: 32, spe: 32 }, item: 'focussash', ability: 'Rough Skin', moves: ['stealthrock', 'earthquake', 'outrage', 'rocktomb'] }),
+      P('メガボーマンダ', 'エース(メガ・物理)', { speciesId: 'salamencemega', nature: 'adamant', sp: { hp: 11, atk: 32, spe: 23 }, item: 'salamencite', ability: 'Aerilate', moves: ['thrash', 'dragondance', 'flamethrower', 'earthquake'], spWhy: WHY.salamence }),
+      P('メガグソクムシャ', 'エース(メガ・物理)', { speciesId: 'golisopodmega', nature: 'adamant', sp: { hp: 31, atk: 32, spd: 1, spe: 2 }, item: 'golisopite', ability: 'Tough Claws', moves: ['ironhead', 'firstimpression', 'closecombat', 'drillrun'], spWhy: WHY.golisopod }),
+      P('レジエレキ', '掃除(珠・S242)', { speciesId: 'regieleki', nature: 'modest', sp: { hp: 12, spa: 32, spe: 22 }, item: 'lifeorb', ability: 'Transistor', moves: ['thunderbolt', 'voltswitch', 'hyperbeam', 'thunderwave'], spWhy: ['S22=242: スカーフイエッサン241・スカーフポリゴンZ234・メガガブZ/メガルカリオZ223を抜く', 'C32ひかえめ: ステロ後確1 10型(おくびょうだと9型)', 'H12: スカーフマスカーニャのトリックフラワーを耐える(83-98%。H2だと落ちうる)'] }),
+      P('アシレーヌ', 'エース(メガネ)', { speciesId: 'primarina', nature: 'modest', sp: { hp: 32, spa: 32, spe: 2 }, item: 'choicespecs', ability: 'Liquid Voice', moves: ['sparklingaria', 'moonblast', 'icebeam', 'energyball'], spWhy: WHY.primarina }),
+      P('カバルドン', '起点(ステロ・あくび)', { speciesId: 'hippowdon', nature: 'careful', sp: { hp: 32, def: 10, spd: 24 }, item: 'sitrusberry', ability: 'Sand Stream', moves: ['stealthrock', 'yawn', 'earthquake', 'slackoff'], spWhy: WHY.hippowdon }),
+      P('ガブリアス', '起点(タスキ・ステロ)', { speciesId: 'garchomp', nature: 'adamant', sp: { hp: 2, atk: 32, spe: 32 }, item: 'focussash', ability: 'Rough Skin', moves: ['stealthrock', 'earthquake', 'outrage', 'rocktomb'], spWhy: WHY.garchomp }),
     ],
     howTo: [
       '先発カバ(物理相手): ステロ → あくびで交代を強いる → じしん/なまけるで居座り、2回目の起点にする',
@@ -87,12 +121,12 @@ export const builds: Build[] = [
       'ゴールドラッシュは特攻が下がるので締めに使う。きあいだまは命中70(バンギラス・ドドゲザン・メガメタグロス用)',
     ],
     members: [
-      P('メガボーマンダ', 'エース(メガ・物理)', { speciesId: 'salamencemega', nature: 'adamant', sp: { hp: 11, atk: 32, spe: 23 }, item: 'salamencite', ability: 'Aerilate', moves: ['thrash', 'dragondance', 'flamethrower', 'earthquake'] }),
-      P('メガグソクムシャ', 'エース(メガ・物理)', { speciesId: 'golisopodmega', nature: 'adamant', sp: { hp: 31, atk: 32, spd: 1, spe: 2 }, item: 'golisopite', ability: 'Tough Claws', moves: ['ironhead', 'firstimpression', 'closecombat', 'drillrun'] }),
-      P('サーフゴー', '受け出し+エース(珠)', { speciesId: 'gholdengo', nature: 'modest', sp: { hp: 30, spa: 32, spe: 4 }, item: 'lifeorb', ability: 'Good as Gold', moves: ['shadowball', 'makeitrain', 'focusblast', 'thunderbolt'] }),
-      P('アシレーヌ', 'エース(メガネ)', { speciesId: 'primarina', nature: 'modest', sp: { hp: 32, spa: 32, spe: 2 }, item: 'choicespecs', ability: 'Liquid Voice', moves: ['sparklingaria', 'moonblast', 'icebeam', 'energyball'] }),
-      P('カバルドン', '起点(ステロ・あくび)', { speciesId: 'hippowdon', nature: 'careful', sp: { hp: 32, def: 10, spd: 24 }, item: 'sitrusberry', ability: 'Sand Stream', moves: ['stealthrock', 'yawn', 'earthquake', 'slackoff'] }),
-      P('ガブリアス', '起点(タスキ・ステロ)', { speciesId: 'garchomp', nature: 'adamant', sp: { hp: 2, atk: 32, spe: 32 }, item: 'focussash', ability: 'Rough Skin', moves: ['stealthrock', 'earthquake', 'outrage', 'rocktomb'] }),
+      P('メガボーマンダ', 'エース(メガ・物理)', { speciesId: 'salamencemega', nature: 'adamant', sp: { hp: 11, atk: 32, spe: 23 }, item: 'salamencite', ability: 'Aerilate', moves: ['thrash', 'dragondance', 'flamethrower', 'earthquake'], spWhy: WHY.salamence }),
+      P('メガグソクムシャ', 'エース(メガ・物理)', { speciesId: 'golisopodmega', nature: 'adamant', sp: { hp: 31, atk: 32, spd: 1, spe: 2 }, item: 'golisopite', ability: 'Tough Claws', moves: ['ironhead', 'firstimpression', 'closecombat', 'drillrun'], spWhy: WHY.golisopod }),
+      P('サーフゴー', '受け出し+エース(珠)', { speciesId: 'gholdengo', nature: 'modest', sp: { hp: 30, spa: 32, spe: 4 }, item: 'lifeorb', ability: 'Good as Gold', moves: ['shadowball', 'makeitrain', 'focusblast', 'thunderbolt'], spWhy: ['C32ひかえめ: ステロ後確1 33/51型(おくびょうだと29型)', 'S4=108: ゴリランダー107・ロトム106を抜く(S30でメガギャラ・カイリュー抜きも可だが被確1が16→25型に増える)', 'H30: 残りを耐久へ。被確1 16型'] }),
+      P('アシレーヌ', 'エース(メガネ)', { speciesId: 'primarina', nature: 'modest', sp: { hp: 32, spa: 32, spe: 2 }, item: 'choicespecs', ability: 'Liquid Voice', moves: ['sparklingaria', 'moonblast', 'icebeam', 'energyball'], spWhy: WHY.primarina }),
+      P('カバルドン', '起点(ステロ・あくび)', { speciesId: 'hippowdon', nature: 'careful', sp: { hp: 32, def: 10, spd: 24 }, item: 'sitrusberry', ability: 'Sand Stream', moves: ['stealthrock', 'yawn', 'earthquake', 'slackoff'], spWhy: WHY.hippowdon }),
+      P('ガブリアス', '起点(タスキ・ステロ)', { speciesId: 'garchomp', nature: 'adamant', sp: { hp: 2, atk: 32, spe: 32 }, item: 'focussash', ability: 'Rough Skin', moves: ['stealthrock', 'earthquake', 'outrage', 'rocktomb'], spWhy: WHY.garchomp }),
     ],
     howTo: [
       '先発カバ(物理相手): ステロ → あくび。カバに来る特殊アタッカー(ラティオス等)にはサーフゴーへ引く',
