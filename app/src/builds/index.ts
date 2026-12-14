@@ -46,7 +46,7 @@ export const builds: Build[] = [
       '弱点の一貫なし。氷はマンダ・ガブ(4倍)・カバの3体 → アシレ・グソクを残す',
     ],
     members: [
-      P('メガボーマンダ', 'エース(メガ・物理)', { speciesId: 'salamencemega', nature: 'serious', sp: { hp: 11, atk: 32, spe: 23 }, item: 'salamencite', ability: 'Aerilate', moves: ['thrash', 'dragondance', 'flamethrower', 'earthquake'] }),
+      P('メガボーマンダ', 'エース(メガ・物理)', { speciesId: 'salamencemega', nature: 'adamant', sp: { hp: 11, atk: 32, spe: 23 }, item: 'salamencite', ability: 'Aerilate', moves: ['thrash', 'dragondance', 'flamethrower', 'earthquake'] }),
       P('メガグソクムシャ', 'エース(メガ・物理)', { speciesId: 'golisopodmega', nature: 'adamant', sp: { hp: 31, atk: 32, spd: 1, spe: 2 }, item: 'golisopite', ability: 'Tough Claws', moves: ['ironhead', 'firstimpression', 'closecombat', 'drillrun'] }),
       P('レジエレキ', '掃除(珠・S242)', { speciesId: 'regieleki', nature: 'modest', sp: { hp: 12, spa: 32, spe: 22 }, item: 'lifeorb', ability: 'Transistor', moves: ['thunderbolt', 'voltswitch', 'hyperbeam', 'thunderwave'] }),
       P('アシレーヌ', 'エース(メガネ)', { speciesId: 'primarina', nature: 'modest', sp: { hp: 32, spa: 32, spe: 2 }, item: 'choicespecs', ability: 'Liquid Voice', moves: ['sparklingaria', 'moonblast', 'icebeam', 'energyball'] }),
