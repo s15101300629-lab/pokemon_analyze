@@ -2,10 +2,8 @@ import { useEffect, useState } from 'react'
 import { navigate, type Route } from '../../router'
 
 const MENU: { path: string; label: string; match: Route['name'][] }[] = [
-  { path: '/', label: 'トップ', match: ['home'] },
+  { path: '/party', label: 'パーティ', match: ['parties', 'party', 'member'] },
   { path: '/calc', label: 'ダメージ計算', match: ['calc'] },
-  { path: '/party', label: 'パーティ構築', match: ['party', 'member'] },
-  { path: '/builds', label: '構築資料', match: ['builds'] },
   { path: '/analysis', label: '分析', match: ['analysis'] },
 ]
 

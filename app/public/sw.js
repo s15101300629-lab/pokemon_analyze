@@ -1,7 +1,7 @@
 // POKE ANALYTICS service worker
 // - アプリ本体(HTML・JS・CSS・アイコン): インストール時に丸ごと保存。HTML は通信優先(最新を取り、だめなら保存分)
 // - ポケモン画像(PokeAPI sprites): 一度見たものを保存。次からは通信なしで表示
-const VERSION = 'v2'
+const VERSION = 'v3'
 const APP_CACHE = `app-${VERSION}`
 const IMG_CACHE = `img-${VERSION}`
 const SPRITE_HOST = 'raw.githubusercontent.com'

@@ -2,14 +2,14 @@ import { useEffect, useState } from 'react'
 
 /**
  * ハッシュルーティング(GitHub Pages で 404 にならない)
- * #/ トップ, #/calc, #/party, #/party/3(3番目=0始まりのメンバー), #/builds, #/analysis
+ * #/ トップ=パーティ一覧, #/party 同じ, #/party/view 選択中パーティのカード一覧,
+ * #/party/3(3番目=0始まりのメンバー), #/calc, #/analysis。#/builds は旧リンク→パーティ一覧
  */
 export type Route =
-  | { name: 'home' }
-  | { name: 'calc' }
+  | { name: 'parties' }
   | { name: 'party' }
   | { name: 'member'; index: number }
-  | { name: 'builds' }
+  | { name: 'calc' }
   | { name: 'analysis' }
 
 export function parseRoute(hash: string): Route {
@@ -18,15 +18,14 @@ export function parseRoute(hash: string): Route {
     case 'calc':
       return { name: 'calc' }
     case 'party': {
+      if (parts[1] === 'view') return { name: 'party' }
       const i = Number(parts[1])
-      return parts[1] !== undefined && Number.isInteger(i) && i >= 0 && i < 6 ? { name: 'member', index: i } : { name: 'party' }
+      return parts[1] !== undefined && Number.isInteger(i) && i >= 0 && i < 6 ? { name: 'member', index: i } : { name: 'parties' }
     }
-    case 'builds':
-      return { name: 'builds' }
     case 'analysis':
       return { name: 'analysis' }
     default:
-      return { name: 'home' }
+      return { name: 'parties' }
   }
 }
 

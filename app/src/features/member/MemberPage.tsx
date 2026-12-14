@@ -39,7 +39,7 @@ export function MemberPage({ index }: { index: number }) {
     return (
       <section className="card">
         <p>このスロットにポケモンがいない。</p>
-        <button type="button" onClick={() => navigate('/party')}>
+        <button type="button" onClick={() => navigate('/party/view')}>
           パーティへ戻る
         </button>
       </section>
@@ -50,7 +50,7 @@ export function MemberPage({ index }: { index: number }) {
   return (
     <div className="member">
       <div className="member-nav">
-        <button type="button" className="back" onClick={() => navigate('/party')}>
+        <button type="button" className="back" onClick={() => navigate('/party/view')}>
           ‹ {party.name}
         </button>
         <div className="member-switch" role="group" aria-label="メンバー切替">

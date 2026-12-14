@@ -141,7 +141,7 @@ tr.mine th, tr.mine td { font-weight: 700; color: var(--accent); }
 .pcard-actions button { padding: 4px 0; font-size: 12px; border-radius: 6px; }
 
 /* 結果: 画面下に固定 */
-.result-bar { position: fixed; left: 0; right: 0; bottom: 0; z-index: 20; padding: 6px 12px calc(6px + env(safe-area-inset-bottom)); background: var(--card, #1d1d24); border-top: 1px solid rgba(255,255,255,.15); box-shadow: 0 -4px 16px rgba(0,0,0,.4); }
+.result-bar { position: fixed; left: 0; right: 0; bottom: calc(var(--tabbar-h) + env(safe-area-inset-bottom)); z-index: 20; padding: 6px 12px; background: var(--card, #1d1d24); border-top: 1px solid rgba(255,255,255,.15); box-shadow: 0 -4px 16px rgba(0,0,0,.4); }
 .result-bar .results { margin: 0; padding: 0; list-style: none; max-width: 720px; margin-inline: auto; }
 .result-bar .result { padding: 4px 0; border: 0; }
 .result-bar .result + .result { border-top: 1px solid rgba(255,255,255,.1); }
@@ -156,7 +156,7 @@ tr.mine th, tr.mine td { font-weight: 700; color: var(--accent); }
 .build-tabs button { background: var(--card); color: var(--text); border: 1px solid var(--border); display: flex; flex-direction: column; align-items: flex-start; gap: 4px; padding: 6px; }
 .build-tabs button.active { border: 2px solid var(--accent); }
 .build-tab-icons { display: flex; flex-wrap: wrap; }
-.style-tag { display: inline-block; font-size: 11px; font-weight: 700; color: #fff; border-radius: 6px; padding: 1px 8px; }
+.style-tag { flex: none; white-space: nowrap; display: inline-block; font-size: 11px; font-weight: 700; color: #fff; border-radius: 6px; padding: 1px 8px; }
 .s-展開 { background: #e08a2c; } .s-対面 { background: #d9608a; } .s-サイクル { background: #4b78c8; }
 .build-head h2 { margin: 6px 0 4px; font-size: 1.1rem; }
 .build-meta { display: flex; align-items: center; gap: 8px; }
@@ -210,19 +210,31 @@ tr.mine th, tr.mine td { font-weight: 700; color: var(--accent); }
 .menu button { background: transparent; color: var(--text); text-align: left; padding: 12px; border-radius: 8px; }
 .menu button.active { background: color-mix(in srgb, var(--accent) 15%, transparent); color: var(--accent); font-weight: 700; }
 
-/* トップ */
-.home { display: grid; gap: 14px; padding-top: 8px; }
-.home-main { display: grid; gap: 12px; }
-.home-btn { display: flex; align-items: center; gap: 14px; padding: 18px 16px; border-radius: 16px; text-align: left; box-shadow: 0 4px 14px rgba(0,0,0,.15); }
-.home-btn.calc { background: linear-gradient(135deg, #e0405a, #f08a3c); }
-.home-btn.party { background: linear-gradient(135deg, #2f6fde, #3db4c8); }
-.home-btn:active { transform: scale(.98); }
-.home-ico { width: 56px; height: 56px; flex: none; display: grid; place-items: center; border-radius: 14px; background: rgba(255,255,255,.2); }
-.home-txt { display: grid; gap: 4px; }
-.home-txt b { font-size: 20px; }
-.home-txt small { font-size: 12px; opacity: .9; }
-.home-sub { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
-.home-sub button { background: var(--card); color: var(--text); border: 1px solid var(--border); }
+/* トップ=パーティ一覧 */
+.page-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin: 4px 0 10px; }
+.page-head h1 { margin: 0; font-size: 1.25rem; }
+button.small { flex: none; white-space: nowrap; width: auto; padding: 6px 14px; font-size: 14px; }
+.party-list { list-style: none; margin: 0 0 12px; padding: 0; display: grid; gap: 8px; }
+.party-list button { display: grid; gap: 6px; text-align: left; background: var(--card); color: var(--text); border: 1px solid var(--border); border-radius: 12px; padding: 10px 12px; }
+.party-list button.current { border-color: var(--accent); }
+.party-list button:active { transform: scale(.99); }
+.party-list-head { display: flex; align-items: center; gap: 6px; min-width: 0; }
+.party-list-head .style-tag { flex: none; white-space: nowrap; }
+.party-list-name { font-weight: 700; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.party-list-count { margin-left: auto; flex: none; color: var(--sub); font-size: 13px; }
+.party-list-icons { display: grid; grid-template-columns: repeat(6, 1fr); justify-items: center; }
+.party-list-empty { width: 40px; height: 40px; border: 1px dashed var(--border); border-radius: 50%; box-sizing: border-box; transform: scale(.6); }
+.party-name-row { display: flex; gap: 8px; margin-bottom: 10px; }
+.party-name-row input { font-weight: 700; }
+
+/* フッタータブ */
+:root { --tabbar-h: 58px; }
+main.with-tabbar { padding-bottom: calc(var(--tabbar-h) + 16px + env(safe-area-inset-bottom)); }
+.tabbar { position: fixed; left: 0; right: 0; bottom: 0; z-index: 25; display: grid; grid-template-columns: 1fr 1fr;
+  height: calc(var(--tabbar-h) + env(safe-area-inset-bottom)); padding-bottom: env(safe-area-inset-bottom); box-sizing: border-box;
+  background: color-mix(in srgb, var(--card) 94%, transparent); backdrop-filter: blur(8px); border-top: 1px solid var(--border); }
+.tabbar button { background: transparent; color: var(--sub); border-radius: 0; display: grid; justify-items: center; align-content: center; gap: 2px; padding: 4px 0; font-size: 11px; font-weight: 600; }
+.tabbar button.on { color: var(--accent); }
 
 /* パーティ: カード全体を押せる */
 .pcard.clickable { cursor: pointer; transition: transform .1s; }
@@ -231,8 +243,9 @@ tr.mine th, tr.mine td { font-weight: 700; color: var(--accent); }
 
 /* 個別ページ */
 .member-nav { display: flex; align-items: center; gap: 8px; margin-bottom: 10px; }
-.member-nav .back { width: auto; flex: none; background: transparent; color: var(--accent); padding: 6px 4px; font-weight: 600; max-width: 40%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-.member-switch { display: flex; gap: 4px; margin-left: auto; }
+.member-nav .back { width: auto; flex: 0 1 auto; min-width: 0; background: transparent; color: var(--accent); padding: 6px 4px; font-weight: 600; max-width: 40%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.member-switch { display: flex; gap: 4px; margin-left: auto; min-width: 0; overflow-x: auto; }
+.member-switch button { flex: none; }
 .member-switch button { width: 38px; height: 38px; padding: 3px; background: var(--card); border: 1px solid var(--border); border-radius: 10px; }
 .member-switch button.on { border: 2px solid var(--accent); }
 .member-hero { position: relative; overflow: hidden; border: 1px solid var(--border); border-radius: 16px; padding: 12px; margin-bottom: 12px; min-height: 170px;
