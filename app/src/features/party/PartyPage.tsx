@@ -4,7 +4,7 @@ import { speciesById } from '../../data'
 import { exportParty } from '../../engine/showdown'
 import type { Preset } from '../../presets'
 import { navigate } from '../../router'
-import { BuildDetails, BuildHead } from '../builds/BuildInfo'
+import { BuildDetails } from '../builds/BuildInfo'
 import { sendToCalc } from '../calc/storage'
 import { PartyCard } from './PartyCard'
 import { loadParties as load, saveParties, type Party, type PartyStore as Store } from './storage'
@@ -34,12 +34,9 @@ export function PartyPage({ onOpenCalc }: { onOpenCalc: () => void }) {
         <button type="button" className="back" onClick={() => navigate('/party')}>
           ‹ パーティ一覧
         </button>
-      </div>
-      <div className="party-name-row">
-        <input aria-label="パーティ名" value={party.name} onChange={(e) => setParty({ ...party, name: e.target.value })} />
         <button
           type="button"
-          className="small"
+          className="small copy"
           onClick={() =>
             setStore((s) => ({
               ...s,
@@ -51,8 +48,6 @@ export function PartyPage({ onOpenCalc }: { onOpenCalc: () => void }) {
           複製
         </button>
       </div>
-
-      {build && <BuildHead build={build} />}
 
       <p className="sub">カードを押すと個別ページ(能力P・技・持ち物・ダメ計)へ</p>
       <ul className="party-grid">
@@ -109,7 +104,7 @@ export function PartyPage({ onOpenCalc }: { onOpenCalc: () => void }) {
           type="button"
           className="ghost danger"
           onClick={() => {
-            if (window.confirm(`「${party.name}」を削除しますか?`)) {
+            if (window.confirm("このパーティを削除しますか?")) {
               const next = { ...store, parties: store.parties.filter((_, i) => i !== store.current), current: 0 }
               saveParties(next)
               setStore(next)

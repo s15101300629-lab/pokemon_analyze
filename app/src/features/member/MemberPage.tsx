@@ -3,6 +3,7 @@ import { abilities, items, learnsets, moves, speciesById, typesJa, type Species 
 import { autoConditions, calcDamage, type CalcResult } from '../../engine/calc'
 import { top20, type Preset } from '../../presets'
 import { navigate } from '../../router'
+import { builds, spText } from '../../builds'
 import { PokemonEditor } from '../calc/PokemonEditor'
 import { Result } from '../calc/CalcPage'
 import { SpeciesPicker } from '../calc/SpeciesPicker'
@@ -46,12 +47,15 @@ export function MemberPage({ index }: { index: number }) {
     )
   }
 
+  // 構築資料の能力P意図(配分と性格が資料どおりの時だけ出す)
+  const bm = party.buildId ? builds.find((b) => b.id === party.buildId)?.members.find((x) => x.speciesId === member.speciesId) : undefined
+  const why = bm?.spWhy && bm.nature === member.nature && spText(bm.sp) === spText(member.sp) ? bm.spWhy : undefined
   const ability = member.ability ? (abilities[toId(member.ability)]?.nameJa ?? member.ability) : ''
   return (
     <div className="member">
       <div className="member-nav">
         <button type="button" className="back" onClick={() => navigate('/party/view')}>
-          ‹ {party.name}
+          ‹ パーティ
         </button>
         <div className="member-switch" role="group" aria-label="メンバー切替">
           {party.members.map((m, i) =>
@@ -116,6 +120,16 @@ export function MemberPage({ index }: { index: number }) {
         ))}
       </nav>
 
+      {section === 'sp' && why && (
+        <section className="card">
+          <h2>能力Pの振り方</h2>
+          <ul className="spwhy">
+            {why.map((w) => (
+              <li key={w}>{w}</li>
+            ))}
+          </ul>
+        </section>
+      )}
       {section === 'sp' && <PokemonEditor title="ポケモン・性格・特性・能力P" value={member} showBoost="none" hideItem onChange={set} />}
       {section === 'moves' && <MovePicker value={member} onChange={set} />}
       {section === 'item' && (

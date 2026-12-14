@@ -43,7 +43,6 @@ export function PartiesPage() {
               <button type="button" className={i === store.current ? 'current' : ''} onClick={() => open(i)}>
                 <span className="party-list-head">
                   {b && <span className={`style-tag s-${b.style}`}>{b.style}</span>}
-                  <span className="party-list-name">{b ? p.name.replace(/^.+?: /, '') : p.name}</span>
                   <span className="party-list-count">{n}/6 ›</span>
                 </span>
                 <span className="party-list-icons">
