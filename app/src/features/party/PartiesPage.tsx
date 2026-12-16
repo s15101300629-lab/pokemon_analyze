@@ -3,7 +3,7 @@ import { builds } from '../../builds'
 import { importParty } from '../../engine/showdown'
 import { navigate } from '../../router'
 import { PokeImage } from '../PokeImage'
-import { emptyMembers as empty, loadParties, saveParties, type PartyStore } from './storage'
+import { emptyMembers as empty, loadParties, nextDefaultName, saveParties, type PartyStore } from './storage'
 
 /** トップ: パーティ一覧(構築資料もここに入る)。押すとそのパーティのカード一覧へ */
 export function PartiesPage() {
@@ -20,7 +20,7 @@ export function PartiesPage() {
     navigate('/party/view')
   }
   const addNew = () => {
-    const next = { ...store, parties: [...store.parties, { name: `パーティ${store.parties.length + 1}`, members: empty() }] }
+    const next = { ...store, parties: [...store.parties, { name: nextDefaultName(store.parties), members: empty() }] }
     saveParties(next)
     setStore(next)
     open(next.parties.length - 1)
@@ -43,6 +43,7 @@ export function PartiesPage() {
               <button type="button" className={i === store.current ? 'current' : ''} onClick={() => open(i)}>
                 <span className="party-list-head">
                   {b && <span className={`style-tag s-${b.style}`}>{b.style}</span>}
+                  <span className="party-list-name">{p.name}</span>
                   <span className="party-list-count">{n}/6 ›</span>
                 </span>
                 <span className="party-list-icons">
@@ -73,7 +74,7 @@ export function PartiesPage() {
                 setImportMsg(r.errors)
                 if (r.sets.length) {
                   const members = empty().map((_, i) => r.sets[i] ?? null)
-                  setStore((s) => ({ ...s, parties: [...s.parties, { name: `読み込み${s.parties.length + 1}`, members }] }))
+                  setStore((s) => ({ ...s, parties: [...s.parties, { name: nextDefaultName(s.parties), members }] }))
                   setText(null)
                 }
               }}
