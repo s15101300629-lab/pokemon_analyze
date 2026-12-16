@@ -7,7 +7,7 @@ import { navigate } from '../../router'
 import { BuildDetails } from '../builds/BuildInfo'
 import { sendToCalc } from '../calc/storage'
 import { PartyCard } from './PartyCard'
-import { loadParties as load, saveParties, type Party, type PartyStore as Store } from './storage'
+import { loadParties as load, nextDefaultName, saveParties, type Party, type PartyStore as Store } from './storage'
 
 const blank: Preset = { label: 'ガブリアス', speciesId: 'garchomp', nature: 'jolly', sp: {}, moves: [], ability: 'Rough Skin' }
 
@@ -40,13 +40,36 @@ export function PartyPage({ onOpenCalc }: { onOpenCalc: () => void }) {
           onClick={() =>
             setStore((s) => ({
               ...s,
-              parties: [...s.parties, { name: `${party.name} のコピー`, members: structuredClone(party.members) }],
+              parties: [
+                ...s.parties,
+                party.nameSet
+                  ? { name: `${party.name} のコピー`, nameSet: true, members: structuredClone(party.members) }
+                  : { name: nextDefaultName(s.parties), members: structuredClone(party.members) },
+              ],
               current: s.parties.length,
             }))
           }
         >
           複製
         </button>
+      </div>
+
+      <div className="party-name-row">
+        <input
+          aria-label="パーティ名"
+          value={party.name}
+          placeholder={nextDefaultName(store.parties.filter((x) => x !== party))}
+          enterKeyHint="done"
+          onKeyDown={(e) => e.key === 'Enter' && e.currentTarget.blur()}
+          onChange={(e) => setParty({ ...party, name: e.target.value, nameSet: true })}
+          onBlur={() => {
+            const name = party.name.trim()
+            const others = store.parties.filter((x) => x !== party)
+            // 空にしたら「パーティX」に戻す。「パーティX」と打った場合も未設定扱い
+            if (!name || /^パーティ\d+$/.test(name)) setParty({ ...party, name: name || nextDefaultName(others), nameSet: false })
+            else if (name !== party.name) setParty({ ...party, name })
+          }}
+        />
       </div>
 
       <p className="sub">カードを押すと個別ページ(能力P・技・持ち物・ダメ計)へ</p>
